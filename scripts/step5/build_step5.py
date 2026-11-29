@@ -261,7 +261,7 @@ Equal-opportunity baseline (query endpoint only, identical coverage rules): Atla
 {H['baseline']['bgsu_atlas_group'][1]} agreements (Atlas covers few of these structures); Rfam motif {H['baseline']['rfam_motif'][0]} vs
 {H['baseline']['rfam_motif'][1]}; BGSU loop {H['baseline']['bgsu_loop'][0]} vs {H['baseline']['bgsu_loop'][1]}. Descriptive only — not an enrichment test.</p>
 <h2>Downloads</h2><p><a href="data/rfamalign3d.sqlite">rfamalign3d.sqlite</a> (all tables; provenance table lists source files and SHA-256).</p>"""
-    open(os.path.join(site, "index.html"), "w").write(page(f"RfamAlign3D {LABEL['v'].lower()} results", body))
+    open(os.path.join(site, "index.html"), "w").write(page(f"RNA 3D Structure-Guided Refinement of Rfam Alignments {LABEL['v'].lower()} results", body))
     shutil.copy2(os.path.join(out, "rfamalign3d.sqlite"), os.path.join(site, "data", "rfamalign3d.sqlite"))
     # ---------- family pages
     for f, fid, n, v, ns in H["fam"]:
@@ -448,7 +448,7 @@ def report(db, H, out, site):
                           for r in sorted(fo, key=lambda r: -int(r["pairs"])))
         md = f"""# Where RNA sequence and structural alignments agree—and where they differ
 
-*RfamAlign3D results. Every number is a query on the study database. Prepared by an AI research agent; not yet reviewed by a person.*
+*RNA 3D Structure-Guided Refinement of Rfam Alignments results. Every number is a query on the study database. Prepared by an AI research agent; not yet reviewed by a person.*
 
 **Question.** We compared the nucleotide correspondences implied by two original Rfam 15.1 seed rows with those computed by original STAR3D v1.2 from the experimental structures, over the whole family interval, for verified natural RNAs from different species.
 
@@ -477,7 +477,7 @@ The percentages use different denominators and are not complements.
         open(os.path.join(out, "results_report.md"), "w").write(md)
         shutil.copy2(os.path.join(out, "results_report.md"), os.path.join(site, "data", "results_report.md"))
         return
-    md = f"""# RfamAlign3D — {LABEL['v'].lower()} results (cohort `{os.path.basename(out)}`)
+    md = f"""# RNA 3D Structure-Guided Refinement of Rfam Alignments — {LABEL['v'].lower()} results (cohort `{os.path.basename(out)}`)
 
 **{LABEL['v']}.** Generated from `rfamalign3d.sqlite`. {LABEL.get('text', '')} Prepared by an AI agent; not yet reviewed by a person.
 
@@ -517,7 +517,7 @@ The percentages use different denominators and are not complements.
             lines.append(f"<h1>{l[2:]}</h1>")
         elif l.strip():
             lines.append(f"<p>{l}</p>")
-    open(os.path.join(site, "report.html"), "w").write(page("RfamAlign3D report", "\n".join(lines)))
+    open(os.path.join(site, "report.html"), "w").write(page("RNA 3D Structure-Guided Refinement of Rfam Alignments report", "\n".join(lines)))
     shutil.copy2(os.path.join(out, "results_report.md"), os.path.join(site, "data", "results_report.md"))
 
 

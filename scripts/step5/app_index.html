@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>RfamAlign3D Results Explorer</title>
+<title>RNA 3D Structure-Guided Refinement of Rfam Alignments — Results Explorer</title>
 <style>
 :root{--bg:#f6f7f4;--surface:#ffffff;--surface2:#f0f2ee;--fg:#1b2125;--mut:#5f6b73;--line:#dfe3df;--acc:#1f6f8b;--acc2:#e0eef2;
 --same:#009E73;--diff:#E69F00;--rfo:#56B4E9;--sto:#CC79A7;--none:#CFD3D6;--lshared:#5c636a;--warnbg:#fff3e2;--warnfg:#8a4b0f;--shadow:0 1px 2px rgba(0,0,0,.05),0 4px 14px rgba(0,0,0,.05)}
@@ -73,7 +73,7 @@ footer{color:var(--mut);font-size:.8rem;text-align:center;padding:30px}
 </head>
 <body>
 <header><div class="bar">
-<div class="brand">RfamAlign3D <small>Rfam seed vs original STAR3D</small></div><span class="pill" id="pill">Final dataset</span>
+<div class="brand">RNA 3D Structure-Guided Refinement of Rfam Alignments <small>Rfam seed vs original STAR3D</small></div><span class="pill" id="pill">Final dataset</span>
 <nav id="nav"><a href="#/overview">Overview</a><a href="#/why">Difference patterns</a><a href="#/evidence">Structural evidence</a><a href="#/families">Families</a><a href="#/pairs">Pair explorer</a><a href="#/example">Correction example</a><a href="#/method">Methods &amp; limitations</a></nav>
 <button id="theme" title="toggle theme">◐</button>
 </div></header>
@@ -582,7 +582,7 @@ async function route(){
  else if(v==="pair"){app.innerHTML='<p class="mut">Loading pair…</p>';await pairView(decodeURIComponent(arg))} else if(v==="example"){app.innerHTML='<p class="mut">Loading…</p>';await example();if(location.hash.includes("selftest"))await selftest()}
  else if(v==="method")app.innerHTML=method(); else if(v==="evidence")app.innerHTML=evidence(); else if(v==="breakdown")app.innerHTML=breakdown(); else app.innerHTML=overview();
 }
-(async()=>{S=await (await fetch("data/summary.json?t="+Date.now(),{cache:"no-store"})).json();BUILD=S.build||"";IDX=await (await fetch("data/pairs_index.json?b="+BUILD,{cache:"no-store"})).json();$("#cohortline").textContent="Results from cohort "+S.cohort+".";$("#pill").textContent=S.label==="FINAL"?"Final dataset":(S.label||"INTERIM");document.title="RfamAlign3D Results Explorer ("+(S.label||"INTERIM")+")";window.addEventListener("hashchange",route);route()})();
+(async()=>{S=await (await fetch("data/summary.json?t="+Date.now(),{cache:"no-store"})).json();BUILD=S.build||"";IDX=await (await fetch("data/pairs_index.json?b="+BUILD,{cache:"no-store"})).json();$("#cohortline").textContent="Results from cohort "+S.cohort+".";$("#pill").textContent=S.label==="FINAL"?"Final dataset":(S.label||"INTERIM");document.title="RNA 3D Structure-Guided Refinement of Rfam Alignments — Results Explorer ("+(S.label||"INTERIM")+")";window.addEventListener("hashchange",route);route()})();
 </script>
 </body>
 </html>

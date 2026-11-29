@@ -1,10 +1,10 @@
-# RfamAlign3D
+# RNA 3D Structure-Guided Refinement of Rfam Alignments
 
 **Testing Rfam seed-alignment correspondences against 3D structural alignment.**
 
 Rfam seed alignments are curated multiple sequence alignments of RNA families. They are guided by a consensus
 secondary structure, and Rfam has begun to revise families with 3D structures (65 in Rfam 15.0), but most seed
-alignments have not been checked against 3D structure. RfamAlign3D links Rfam 15.1 seed rows to experimentally
+alignments have not been checked against 3D structure. This project links Rfam 15.1 seed rows to experimentally
 determined, natural RNA structures, aligns pairs of those structures from different species with the 3D aligner
 STAR3D, and compares the two sets of nucleotide correspondences. Where they disagree, it asks which correspondence
 preserves the base pairs, canonical and noncanonical, annotated by two independent tools (MC-Annotate and FR3D),
@@ -43,7 +43,7 @@ headline ones from the raw tables.
 ```bash
 python3 scripts/verify.py        # checksums + independent recount; standard library only
 ```
-**Interactive browser:** <https://rakib-hasan-rahad.github.io/RfamAlign3D/> (all 570 pairs, 3D superpositions, the structural evidence page and the SQLite database; deployed from the v1.1.0 release archive by [`.github/workflows/pages.yml`](.github/workflows/pages.yml)).
+**Interactive browser:** <https://rakib-hasan-rahad.github.io/RNA-3D-Structure-Guided-Refinement-of-Rfam-Alignments/> (all 570 pairs, 3D superpositions, the structural evidence page and the SQLite database; deployed from the v1.1.0 release archive by [`.github/workflows/pages.yml`](.github/workflows/pages.yml)).
 
 See [`docs/REPRODUCE.md`](docs/REPRODUCE.md) for the release archives, the interactive browser and full reruns.
 

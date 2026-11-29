@@ -1,6 +1,6 @@
 # Where RNA sequence and structural alignments agree—and where they differ
 
-*RfamAlign3D results. Every number is a query on the study database. Prepared by an AI research agent; not yet reviewed by a person.*
+*RNA 3D Structure-Guided Refinement of Rfam Alignments results. Every number is a query on the study database. Prepared by an AI research agent; not yet reviewed by a person.*
 
 **Question.** We compared the nucleotide correspondences implied by two original Rfam 15.1 seed rows with those computed by original STAR3D v1.2 from the experimental structures, over the whole family interval, for verified natural RNAs from different species.
 

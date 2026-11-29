@@ -4,7 +4,7 @@ Three levels, from a five-minute check to a full rerun.
 
 ## 1. Check the published results (no installation)
 ```bash
-git clone https://github.com/Rakib-Hasan-Rahad/RfamAlign3D.git && cd RfamAlign3D
+git clone https://github.com/Rakib-Hasan-Rahad/RNA-3D-Structure-Guided-Refinement-of-Rfam-Alignments.git && cd RNA-3D-Structure-Guided-Refinement-of-Rfam-Alignments
 python3 scripts/verify.py
 ```
 Needs only Python 3 (standard library). It verifies the sha256 of every file in the Step 2 snapshot and recounts the
@@ -14,7 +14,7 @@ unpack them (section 2); a skipped check is never counted as passed.
 ## 2. Add the large files (release archives)
 Download the archives and unpack them in the repository root. `browser_and_database.tar.gz` comes from release
 v1.1.0 (rebuilt with the step 6 evidence); the other four are unchanged and come from release v1.0.0. Each release
-lists the sha256 of its archives in `SHA256SUMS.txt`. The browser is also online at <https://rakib-hasan-rahad.github.io/RfamAlign3D/>; that copy is published from the same v1.1.0 archive after its checksum is verified (`.github/workflows/pages.yml`, run manually; update `TAG` and `SHA256` there when a new browser archive is released).
+lists the sha256 of its archives in `SHA256SUMS.txt`. The browser is also online at <https://rakib-hasan-rahad.github.io/RNA-3D-Structure-Guided-Refinement-of-Rfam-Alignments/>; that copy is published from the same v1.1.0 archive after its checksum is verified (`.github/workflows/pages.yml`, run manually; update `TAG` and `SHA256` there when a new browser archive is released).
 
 | Archive | Contents | Unpacks to |
 |---|---|---|
