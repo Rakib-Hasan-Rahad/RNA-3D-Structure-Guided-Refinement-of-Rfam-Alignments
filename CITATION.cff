@@ -1,11 +1,11 @@
 cff-version: 1.2.0
 message: "If you use this software or data, please cite it as below."
-title: "RfamAlign3D: testing Rfam seed-alignment correspondences against 3D structural alignment"
+title: "RNA 3D Structure-Guided Refinement of Rfam Alignments: testing Rfam seed-alignment correspondences against 3D structural alignment"
 type: software
 authors:
   - family-names: Rahad
     given-names: Rakib Hasan
-repository-code: "https://github.com/Rakib-Hasan-Rahad/RfamAlign3D"
+repository-code: "https://github.com/Rakib-Hasan-Rahad/RNA-3D-Structure-Guided-Refinement-of-Rfam-Alignments"
 license: MIT
 version: "1.1.0"
 date-released: "2026-11-25"
