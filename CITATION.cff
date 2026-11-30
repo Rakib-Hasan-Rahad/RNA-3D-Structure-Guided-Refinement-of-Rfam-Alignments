@@ -7,6 +7,6 @@ authors:
     given-names: Rakib Hasan
 repository-code: "https://github.com/Rakib-Hasan-Rahad/RNA-3D-Structure-Guided-Refinement-of-Rfam-Alignments"
 license: MIT
-version: "1.1.0"
-date-released: "2026-11-25"
+version: "1.2.0"
+date-released: "2026-11-29"
 keywords: [Rfam, RNA, multiple sequence alignment, RNA 3D structure, STAR3D, noncanonical base pairs]

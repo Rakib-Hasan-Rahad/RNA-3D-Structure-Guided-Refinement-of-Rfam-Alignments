@@ -1,10 +1,10 @@
 # Where RNA sequence and structural alignments agree—and where they differ
 
-*RNA 3D Structure-Guided Refinement of Rfam Alignments results. Every number is a query on the study database. Prepared by an AI research agent; not yet reviewed by a person.*
+*RNA 3D Structure-Guided Refinement of Rfam Alignments: results summary. Every number is a query on the study database (`rfamalign3d.sqlite`).*
 
 **Question.** We compared the nucleotide correspondences implied by two original Rfam 15.1 seed rows with those computed by original STAR3D v1.2 from the experimental structures, over the whole family interval, for verified natural RNAs from different species.
 
-**Study scope.** The study screened 4,227 Rfam families and obtained usable structural comparisons in 10 families (538 usable alignments of 570 attempted; 32 pairs gave “No similar stacks”). Comparisons reuse RNAs, and tRNA and 5S rRNA dominate the dataset (552 of 570 pairs). Alignment differences identify candidates for investigation; they do not establish which method is correct.
+**Study scope.** The study screened 4,227 Rfam families; 11 families contributed RNA pairs, 10 of them with at least one STAR3D alignment (538 usable alignments of 570 attempted; 32 pairs gave “No similar stacks”). Comparisons reuse RNAs, and tRNA and 5S rRNA dominate the dataset (552 of 570 pairs). Alignment differences identify candidates for investigation; they do not establish which method is correct.
 
 **Main results.**
 - STAR3D reproduces **39,059/46,857 (83.4%)** assessable Rfam consensus correspondences.
@@ -31,20 +31,22 @@ The percentages use different denominators and are not complements.
 
 **Motif evidence** (different-partner observations, any of three endpoints, counted once): Rfam computational motif span 1,217; BGSU Atlas group 15; both 32; BGSU structural loop only 3,021; consensus loop context only 54; no documented record 286; Rfam coverage unknown with no other record 51. Rfam scan coverage is established per family, not per row; a missing record is not a confirmed absence. Descriptive only.
 
-**Structural evidence: base-pair preservation at disagreements** (step 6). For each base pair of RNA A that touches a disagreement and whose two nucleotides are mapped under both methods, does each method's counterpart pair carry the same Leontis-Westhof class (compared in mapped order)? Two annotators: MC-Annotate (the file STAR3D itself uses for scoring) and FR3D (independent). Rfam vs STAR3D:
+**Structural evidence: base-pair preservation at disagreements** (step 6). For each base pair of RNA A that touches a disagreement and whose two nucleotides are mapped under both methods, does each method's counterpart pair carry the same Leontis-Westhof class (compared in mapped order)? Two annotators: FR3D (primary; run independently on the deposited structures) and MC-Annotate (the file STAR3D itself uses for scoring). Rfam vs STAR3D:
 
-| Interaction, family | MC-Annotate | FR3D |
+| Interaction, family | FR3D | MC-Annotate |
 |---|---|---|
-| canonical A-U/G-C, 5S rRNA | 43.2% vs 49.2% (n=577) | 42.6% vs 46.7% (n=561) |
-| canonical A-U/G-C, tRNA | 57.4% vs 48.6% (n=627) | 56.3% vs 44.2% (n=616) |
-| canonical A-U/G-C, other families | 45.3% vs 54.7% (n=86) | 47.6% vs 53.6% (n=84) |
-| canonical A-U/G-C, pooled | 50.2% vs 49.3% (n=1,290) | 49.6% vs 45.9% (n=1,261) |
-| noncanonical, 5S rRNA | 11.9% vs 43.7% (n=293) | 10.8% vs 50.6% (n=259) |
-| noncanonical, tRNA | 18.0% vs 8.8% (n=250) | 21.5% vs 13.1% (n=274) |
-| noncanonical, other families | 2.2% vs 26.7% (n=45) | 11.1% vs 36.1% (n=36) |
-| noncanonical, pooled | 13.8% vs 27.6% (n=588) | 16.0% vs 31.6% (n=569) |
+| canonical A-U/G-C, 5S rRNA | 42.6% vs 46.7% (n=561) | 43.2% vs 49.2% (n=577) |
+| canonical A-U/G-C, tRNA | 56.3% vs 44.2% (n=616) | 57.4% vs 48.6% (n=627) |
+| canonical A-U/G-C, other families | 47.6% vs 53.6% (n=84) | 45.3% vs 54.7% (n=86) |
+| canonical A-U/G-C, pooled | 49.6% vs 45.9% (n=1,261) | 50.2% vs 49.3% (n=1,290) |
+| noncanonical, 5S rRNA | 10.8% vs 50.6% (n=259) | 11.9% vs 43.7% (n=293) |
+| noncanonical, tRNA | 21.5% vs 13.1% (n=274) | 18.0% vs 8.8% (n=250) |
+| noncanonical, other families | 11.1% vs 36.1% (n=36) | 2.2% vs 26.7% (n=45) |
+| noncanonical, pooled | 16.0% vs 31.6% (n=569) | 13.8% vs 27.6% (n=588) |
 
-The pooled noncanonical difference (+13.8 points) is not robust once shared sequences are resampled (95% interval -4.2 to 32.2); the effect is family specific: STAR3D's correspondences preserve noncanonical pairs far more often in 5S rRNA, and Rfam's do better in tRNA.
+The pooled noncanonical difference (FR3D, +15.6 points) is not robust once shared sequences are resampled (95% interval -4.0 to 34.1). The effect is family specific: in 5S rRNA STAR3D keeps more noncanonical pairs (+39.8 points; 95% interval 17.2 to 54.6); in tRNA the seed alignment keeps more canonical pairs (-12.2 points; 95% interval -25.7 to -0.6), and its noncanonical difference (-8.4 points; 95% interval -32.5 to 8.4) is not robust.
+
+**How many inconsistencies involve noncanonical base pairs** (FR3D; association, not cause). Nucleotides: 1,442 of the 8,996 inconsistently aligned nucleotides (16.0%; sequence-bootstrap 95% interval 12.4 to 21.0%) are in at least one noncanonical base pair; relative to their numbers, they are aligned differently more often than nucleotides in canonical pairs only (17.0% vs 13.3%; rate ratio 1.27, interval 0.99 to 1.73). Base pairs: 1,183 of 4,704 noncanonical pairs (25.1%) have a nucleotide aligned differently, against 17.6% of canonical pairs; noncanonical pairs are 33.2% of affected pairs, and 341 of 538 aligned RNA pairs contain one. Regions: noncanonical pairs alone decide 72 of 218 STAR3D-favoured regions and 29 of 208 Rfam-favoured regions. Tables: `outputs/06_audit/step2_r8/noncanonical_attribution/`.
 
 **Disagreement regions** (1,155): interaction evidence agreed between both annotators in favour of STAR3D in 218 regions (74 strong) and of Rfam in 208 (55 strong); 295 had no pair eligible under both methods and 271 showed no difference. C1' distances are measured in STAR3D's own superposition and never decide.
 

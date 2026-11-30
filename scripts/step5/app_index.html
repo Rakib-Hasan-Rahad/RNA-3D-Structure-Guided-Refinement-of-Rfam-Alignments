@@ -4,7 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>RNA 3D Structure-Guided Refinement of Rfam Alignments — Results Explorer</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='4' fill='%231f6f8b'/%3E%3Cpath d='M4 4v8M12 4v8M4 6h8M4 10h8' stroke='%23fff' stroke-width='1.4'/%3E%3C/svg%3E">
 <style>
+.wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
 :root{--bg:#f6f7f4;--surface:#ffffff;--surface2:#f0f2ee;--fg:#1b2125;--mut:#5f6b73;--line:#dfe3df;--acc:#1f6f8b;--acc2:#e0eef2;
 --same:#009E73;--diff:#E69F00;--rfo:#56B4E9;--sto:#CC79A7;--none:#CFD3D6;--lshared:#5c636a;--warnbg:#fff3e2;--warnfg:#8a4b0f;--shadow:0 1px 2px rgba(0,0,0,.05),0 4px 14px rgba(0,0,0,.05)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121619;--surface:#1a2024;--surface2:#222a2f;--fg:#e8ecee;--mut:#9aa7ae;--line:#2e383e;
@@ -78,7 +80,7 @@ footer{color:var(--mut);font-size:.8rem;text-align:center;padding:30px}
 <button id="theme" title="toggle theme">◐</button>
 </div></header>
 <main id="app"><p class="mut">Loading…</p></main>
-<footer><span id="cohortline">Results from cohort step2_r8.</span> Every number on this site is a query on the <a href="data/rfamalign3d.sqlite">SQLite database</a>. Prepared by an AI research agent, not yet reviewed by a person.</footer>
+<footer><span id="cohortline">Results from cohort step2_r8.</span> Every number on this site is a query on the <a href="data/rfamalign3d.sqlite">SQLite database</a>. Results browser for <i>RNA 3D Structure-Guided Refinement of Rfam Alignments</i>; code and data on <a href="https://github.com/Rakib-Hasan-Rahad/RNA-3D-Structure-Guided-Refinement-of-Rfam-Alignments">GitHub</a>.</footer>
 <script src="lib/3Dmol-min.js"></script>
 <script>
 const $=s=>document.querySelector(s), E=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -97,7 +99,7 @@ async function getPair(id){if(!PAIRS[id]){const r=await fetch(`data/pairs/${enco
 
 /* ---------------- overview */
 const nf=(n,d)=>`${fmt(n)} / ${fmt(d)}`;
-function scopeNote(d){return `<div class="scope"><b>Study scope.</b> The study screened ${fmt(d.families_screened)} Rfam families and obtained usable structural comparisons in ${d.families_valid} families. Comparisons reuse RNAs, and tRNA and 5S rRNA dominate the dataset (${d.trna_5s} of ${d.pairs} pairs). Alignment differences identify candidates for investigation; they do not establish which method is correct.</div>`}
+function scopeNote(d){return `<div class="scope"><b>Study scope.</b> The study screened ${fmt(d.families_screened)} Rfam families. ${d.families_with_pairs} families contributed RNA pairs, and ${d.families_valid} of them have at least one STAR3D alignment${d.families_with_pairs-d.families_valid?` (the single pair of the remaining family, tmRNA, did not align)`:""}. Comparisons reuse RNAs, and tRNA and 5S rRNA dominate the dataset (${d.trna_5s} of ${d.pairs} pairs). Alignment differences identify candidates for investigation; they do not establish which method is correct.</div>`}
 function overview(){
  const d=S, o=d.overall.overall, off=d.overall.offsets, cons=d.cons;
  const cr=(100*cons[0]/cons[1]).toFixed(1), rate=(100*o.rate).toFixed(1), offr=pct(off.one_position,off.different_partner_observations);
@@ -113,7 +115,7 @@ function overview(){
  <tr><td>A12</td><td>B23</td><td>Unmapped</td><td><span class="sw rfam_only"></span> Rfam only</td></tr></table>
  <p class="sm mut">Correspondence between RNAs is different from a physical base-pair interaction within an RNA.</p></div>
  <div class="grid g4 cards">
-  <a class="card kpi" href="#/pairs"><div class="v">${fmt(d.valid)}</div><div class="l">usable structural alignments</div><div class="s">${d.pairs} attempted · ${d.no_stacks} “No similar stacks” · ${d.families_valid} compared families</div>
+  <a class="card kpi" href="#/pairs"><div class="v">${fmt(d.valid)}</div><div class="l">usable structural alignments</div><div class="s">${d.pairs} attempted · ${d.no_stacks} “No similar stacks” · ${d.families_with_pairs} families, ${d.families_valid} with an alignment</div>
    <details onclick="event.stopPropagation()"><summary>What does this mean?</summary><p class="sm">Each selected RNA pair was aligned once with STAR3D. “No similar stacks” means STAR3D found no shared helices to anchor an alignment; those pairs have no scores (NA, not zero).</p></details></a>
   <a class="card kpi" href="#/families"><div class="v">${cr}%</div><div class="l">consensus correspondence recovery</div><div class="s">${nf(cons[0],cons[1])} assessable Rfam consensus correspondences</div>
    <details onclick="event.stopPropagation()"><summary>What does this mean?</summary><p class="sm">Of the residue pairs Rfam places in the same consensus (non-insert) column, with both residues observed in 3D, this share is also proposed by STAR3D.</p></details></a>
@@ -126,7 +128,7 @@ function overview(){
  ${S.step6?evTeaser():""}
  <div class="actions"><a class="btn" href="#/families">Explore families →</a><a class="btn" href="#/example">Inspect an example →</a><a class="btn" href="data/rfamalign3d_tables.zip">Download report and tables ↓</a></div>
  <h2>From all Rfam families to compared pairs</h2>
- <div class="steps">${[[fmt(d.families_screened),"families screened"],[d.families_with_pairs,"families with selected pairs"],[d.pairs,"pairs attempted"],[d.valid,"usable alignments"],[d.families_valid,"families compared"]].map((s,i)=>`${i?'<span class="arrow">→</span>':''}<div class="step"><b>${s[0]}</b><span class="mut sm">${s[1]}</span></div>`).join("")}</div>
+ <div class="steps">${[[fmt(d.families_screened),"families screened"],[d.families_with_pairs,"families with selected pairs"],[d.pairs,"pairs attempted"],[d.valid,"usable alignments"],[d.families_valid,"families with an alignment"]].map((s,i)=>`${i?'<span class="arrow">→</span>':''}<div class="step"><b>${s[0]}</b><span class="mut sm">${s[1]}</span></div>`).join("")}</div>
  <p class="sm mut">Most families had no pair of verified natural structures from different species; see <a href="#/method">Methods &amp; limitations</a>.</p>
  ${famChart()}`;
 }
@@ -188,7 +190,7 @@ function why(){
  <div class="card"><h3 style="margin-top:0">Patterns among ${fmt(tot)} different-partner observations <span class="mut sm">(mutually exclusive)</span></h3>
  ${ord.map(k=>`<div class="hbar"><div>${E(d.patterns[k][0])}</div><div class="t"><i style="width:${100*(P[k]||0)/tot}%;background:${col[k]}"></i></div><div class="num r sm">${fmt(P[k]||0)}/${fmt(tot)}<br>${pct(P[k]||0,tot)}</div></div>`).join("")}</div>
  <div class="card"><h3 style="margin-top:0">How far apart are the two partners?</h3><p class="sm mut">Offset = position of STAR3D's partner minus position of Rfam's partner, counted along RNA B's ungapped sequence via the Step 2 crosswalk (insertion codes preserved; not a subtraction of PDB author numbers: 3W3S G47B and U47C are positions 52 and 53).</p>
- <svg viewBox="0 0 420 170" width="100%">${Object.entries(ab).map(([k,v],i)=>`<g><rect x="${20+i*39}" y="${140-120*v/maxab}" width="30" height="${120*v/maxab}" rx="4" fill="${k==="1"?css("--diff"):css("--rfo")}"><title>${k==="10"?"≥10":k} positions: ${fmt(v)}</title></rect><text x="${35+i*39}" y="158" text-anchor="middle" font-size="11" fill="${css("--mut")}">${k==="10"?"≥10":k}</text><text x="${35+i*39}" y="${134-120*v/maxab}" text-anchor="middle" font-size="10" fill="${css("--mut")}">${v>40?fmt(v):""}</text></g>`).join("")}</svg>
+ <svg viewBox="0 0 420 170" width="100%">${Object.entries(ab).map(([k,v],i)=>`<g><rect x="${20+i*39}" y="${140-120*v/maxab}" width="30" height="${120*v/maxab}" rx="4" fill="${k==="1"?css("--diff"):css("--rfo")}"><title>${k==="10"?"≥10":k} positions: ${fmt(v)}</title></rect><text x="${35+i*39}" y="158" text-anchor="middle" font-size="11" fill="${css("--mut")}">${k==="10"?"≥10":k}</text><text x="${35+i*39}" y="${134-120*v/maxab}" text-anchor="middle" font-size="10" fill="${css("--mut")}">${v?fmt(v):""}</text></g>`).join("")}</svg>
  <p class="sm"><b>${fmt(ab["1"])}/${fmt(tot)} (${pct(ab["1"],tot)})</b> of different-partner observations are one nucleotide apart.</p></div></div>
  <h2>What each pattern means</h2><div class="card">${ord.map(k=>`<div class="whyrow"><div><span class="sw" style="background:${col[k]}"></span> <b>${E(d.patterns[k][0])}</b><div class="mut sm">${fmt(P[k]||0)}/${fmt(tot)} (${pct(P[k]||0,tot)})</div></div><div class="sm">${E(d.patterns[k][1])}${k==="global_misregistration"&&d.audit_q7.pairwide_modal_offset_share?`<div class="mut" style="margin-top:4px">Audit: ${d.audit_q7.pairwide_pairs} pairs; only ${d.audit_q7.pairwide_modal_offset_share} of these observations share their pair's most common offset, so this is not one constant offset.</div>`:""}</div></div>`).join("")}</div>
  <h2>Are gaps enough to explain them?</h2>
@@ -226,12 +228,12 @@ function bgsuCard(d){const b=d.bgsu_ctx;if(!b)return"";const r=v=>{const[n,m]=v.
  ${Object.entries(b.exclusive_share).filter(([,v])=>r(v.disagreements)[0]+r(v.agreements)[0]).map(([k,v])=>{const[dn,dm]=r(v.disagreements),[an,am]=r(v.agreements);return `<div class="hbar"><div>${X[k]}</div><div>${bar(v.disagreements,"var(--diff)")}<div style="height:3px"></div>${bar(v.agreements,"var(--same)")}</div><div class="num r sm">${pct(dn,dm)}<br>${pct(an,am)}</div></div>`}).join("")}
  <div class="legend"><span><i class="sw" style="background:var(--diff)"></i>disagreements</span><span><i class="sw" style="background:var(--same)"></i>agreements</span></div>
  <p class="sm mut">Loop type comes from the BGSU loop ID (HL_, IL_, J3_/J4_…) for the exact PDB, model 1, chain and unit ID. Coverage unknown = the chain has no residue in any loop of that structure's loop file. Descriptive only — not an enrichment test.</p></div></div>
- <div class="card" style="margin-top:14px;padding:4px 8px"><table><tr><th>Family</th><th class="r">in hairpin loop</th><th class="r">in internal loop</th><th class="r">in junction</th><th class="r">no BGSU loop</th><th class="r">all</th></tr>
+ <div class="card wrap" style="margin-top:14px;padding:4px 8px"><table><tr><th>Family</th><th class="r">in hairpin loop</th><th class="r">in internal loop</th><th class="r">in junction</th><th class="r">no BGSU loop</th><th class="r">all</th></tr>
  ${b.by_family.map(f=>`<tr><td><b>${E(f.name)}</b> <span class="mut sm">${f.family}</span></td>${["hairpin","internal","junction","no_loop","total"].map(k=>{const[n,m]=r(f[k]);return `<td class="r">${m?`${fmt(n)}/${fmt(m)}<br><span class="mut sm">${pct(n,m)}</span>`:"–"}</td>`}).join("")}</tr>`).join("")}</table>
  <p class="sm mut" style="padding:0 6px">Different / jointly assessable observations per family and BGSU loop type (membership; rows can overlap across columns except "no BGSU loop").</p></div>`}
 
 /* ---------------- families */
-function families(){return `<h1>Families</h1><p class="lede">The ${S.families_valid} families with usable structural comparisons.</p>${famChart()}`}
+function families(){return `<h1>Families</h1><p class="lede">The ${S.families_valid} families with at least one STAR3D alignment${S.families_with_pairs-S.families_valid?` (of ${S.families_with_pairs} families with pairs; the single tmRNA pair did not align)`:""}.</p>${famChart()}`}
 /* ---------------- pairs list */
 function pairs(fam){
  const opts=[...new Set(IDX.map(p=>p.family))];
@@ -243,7 +245,7 @@ function pairs(fam){
  return `<h1>Pair explorer</h1><p class="lede">Every selected pair, run once in its frozen direction (A → B). Click a pair to see each residue's two partners.</p>
  <div class="controls"><select id="ff"><option value="">all families</option>${opts.map(o=>`<option ${o===fam?"selected":""} value="${o}">${o} ${E(IDX.find(p=>p.family===o).fname)}</option>`).join("")}</select>
  <input id="ft" placeholder="search PDB, species…" style="min-width:220px"><select id="fs"><option value="diff">sort: most disagreement</option><option value="len">sort: most residues</option><option value="id">sort: id</option></select><span id="cnt" class="mut sm"></span></div>
- <div class="card" style="padding:4px 8px"><table><tr><th>Pair (A → B)</th><th>Family</th><th>A-side different / both mapped</th><th class="r">shared / Rfam pairs</th><th>main pattern</th></tr><tbody id="pl"></tbody></table></div>`;
+ <div class="card wrap" style="padding:4px 8px"><table><tr><th>Pair (A → B)</th><th>Family</th><th>A-side different / both mapped</th><th class="r">shared / Rfam pairs</th><th>main pattern</th></tr><tbody id="pl"></tbody></table></div>`;
 }
 
 /* ---------------- pair view */
@@ -511,26 +513,47 @@ function tierCell(r){if(!r.tier)return r.side==="B"?'<span class="mut">RNA A reg
  return `<span style="color:${c};font-weight:600">${TIER[r.tier]||r.tier}</span>${r.g?`<div class="mut" title="base pairs kept only under STAR3D / only under Rfam">MC-Annotate ${r.g[0]}/${r.g[1]} · FR3D ${r.g[2]}/${r.g[3]}</div>`:""}`}
 function ev6(ann,scope,type,fam){return (S.step6.fam||[]).find(r=>r.annotator===ann&&r.scope===scope&&r.type===type&&r.family===fam)}
 function rp(r,m){return r&&+r.common_eligible?(100*(+r[m+"_class"])/(+r.common_eligible)).toFixed(1)+"%":"NA"}
-function evTeaser(){const a=ev6("MC-Annotate","disagreement","noncanonical","RF00001"),b=ev6("MC-Annotate","disagreement","noncanonical","RF00005");
+function ncNt(a,s){const N=S.step6&&S.step6.nc;return N&&N.nt.find(r=>r.annotator===a&&r.status===s)}
+function ncBp(a,g,t){const N=S.step6&&S.step6.nc;return N&&N.bp.find(r=>r.annotator===a&&r.group===g&&r.type===t)}
+function evTeaser(){const f=(t,g)=>ev6("FR3D","disagreement",t,g),a=f("noncanonical","RF00001"),b=f("canonical_WC","RF00005"),p=f("noncanonical","ALL");
+ const nt=ncNt("FR3D","noncanonical"),nb=ncBp("FR3D","all","noncanonical"),cb=ncBp("FR3D","all","canonical_WC"),tot=S.overall.overall.differences;
  return `<div class="card" style="border-left:5px solid var(--sto);margin-top:14px"><h3 style="margin-top:0">Which correspondence keeps the 3D interactions?</h3>
- <p>Where the two alignments disagree, both keep canonical Watson–Crick pairs at similar rates. Noncanonical pairs separate them, and the direction depends on the family: in <b>5S rRNA</b> STAR3D's correspondences keep the class of noncanonical pairs far more often (${rp(a,"star3d")} vs ${rp(a,"rfam")} for Rfam), while in <b>tRNA</b> the seed alignment does better (${rp(b,"rfam")} vs ${rp(b,"star3d")}). An independent annotator (FR3D) gives the same picture.</p>
+ ${nt&&nb&&cb?`<p><b>${fmt(+nt.inconsistent)}</b> of the ${fmt(tot)} inconsistently aligned nucleotides (${pct(+nt.inconsistent,tot)}) are in at least one noncanonical base pair, and ${pct(+nb.inconsistent_pairs,+nb.source_pairs)} of noncanonical base pairs have a nucleotide aligned differently, against ${pct(+cb.inconsistent_pairs,+cb.source_pairs)} of canonical pairs (FR3D). This is an association, not proof that the pairs cause the differences.</p>`:""}
+ <p>Where the two alignments disagree, STAR3D's correspondences keep the Leontis–Westhof class of more noncanonical pairs (${rp(p,"star3d")} vs ${rp(p,"rfam")} for Rfam, FR3D), but the direction depends on the family: in <b>5S rRNA</b> STAR3D keeps far more of them (${rp(a,"star3d")} vs ${rp(a,"rfam")}), while in <b>tRNA</b> the seed alignment keeps more canonical pairs (${rp(b,"rfam")} vs ${rp(b,"star3d")}). MC-Annotate, the annotator STAR3D itself uses, points the same way.</p>
  <div class="actions"><a class="btn" href="#/evidence">Structural evidence →</a><a class="btn" href="#/example">Correction example →</a></div></div>`}
 function evidence(){const X=S.step6;if(!X)return "<h1>Structural evidence</h1><p class='mut'>Not available for this cohort.</p>";
  const groups=[["5S rRNA","RF00001"],["tRNA","RF00005"],["other families","ALL_excl_tRNA_5S"],["pooled","ALL"]],
   types=[["canonical_WC","Canonical A–U / G–C"],["GU_wobble","G·U wobble"],["noncanonical","Noncanonical"]];
  const row=(t,tl,g,gl)=>{const m=ev6("MC-Annotate","disagreement",t,g),f=ev6("FR3D","disagreement",t,g);if(!m||!+m.common_eligible)return"";
   const cell=r=>r&&+r.common_eligible?`<span style="color:var(--rfo)"><b>${rp(r,"rfam")}</b></span> vs <span style="color:var(--sto)"><b>${rp(r,"star3d")}</b></span> <span class="mut sm">n=${fmt(+r.common_eligible)}</span>`:"NA";
-  return `<tr><td>${tl}</td><td>${gl}</td><td>${cell(m)}</td><td>${cell(f)}</td></tr>`};
+  const b=ncBp("FR3D",{RF00001:"5S rRNA",RF00005:"tRNA",ALL_excl_tRNA_5S:"other families",ALL:"all"}[g],t),cs=b&&b.ci95_diff_kept_sequence_bootstrap?JSON.parse(b.ci95_diff_kept_sequence_bootstrap):null;
+  const ciT=b&&cs?`${(100*b.diff_kept_star3d_minus_rfam)>=0?"+":"−"}${Math.abs(100*b.diff_kept_star3d_minus_rfam).toFixed(1)} <span class="mut sm">(${(100*cs[0]).toFixed(1)} to ${(100*cs[1]).toFixed(1)})</span>`:"–";
+  return `<tr><td>${tl}</td><td>${gl}</td><td>${cell(f)}</td><td class="r">${ciT}</td><td>${cell(m)}</td></tr>`};
+ const N=X.nc;let ncHtml="";
+ if(N){const ST=[["noncanonical","In at least one noncanonical pair"],["canonical_WC","Canonical A–U / G–C pairs only"],["GU_wobble","G·U wobble (no noncanonical pair)"],["unpaired","No base pair"]],
+   BT=[["canonical_WC","Canonical A–U / G–C"],["GU_wobble","G·U wobble"],["noncanonical","Noncanonical"]],
+   tot=a=>N.nt.filter(r=>r.annotator===a).reduce((s,r)=>s+(+r.inconsistent),0),T=tot("FR3D"),reg=N.regions.find(r=>r.group==="all"),
+   sh=N.ci.FR3D_noncanonical_share_of_inconsistencies_ci95,rr=N.ci.FR3D_rate_ratio_noncanonical_vs_canonical_ci95,mc=ncNt("MC-Annotate","noncanonical");
+  ncHtml=`<h2>How many inconsistencies involve noncanonical base pairs?</h2>
+ <div class="card wrap"><p class="sm">Counted with FR3D in three separate units, which are not added together. A differently aligned nucleotide or base pair that involves a noncanonical interaction is <i>associated</i> with it; this does not show that the interaction caused the difference.</p>
+ <table><tr><th>Nucleotides of RNA A, by pairing status</th><th class="r">assessable</th><th class="r">inconsistent</th><th class="r">rate</th><th class="r">share of inconsistent</th><th class="r">rate ratio vs canonical</th></tr>
+ ${ST.map(([s,l])=>{const r=ncNt("FR3D",s);return r?`<tr><td>${l}</td><td class="r">${fmt(+r.assessable)}</td><td class="r">${fmt(+r.inconsistent)}</td><td class="r">${pct(+r.inconsistent,+r.assessable)}</td><td class="r"><b>${pct(+r.inconsistent,T)}</b></td><td class="r">${(+r.rate_ratio_vs_canonical).toFixed(2)}</td></tr>`:""}).join("")}
+ <tr><th>All inconsistent nucleotides</th><th></th><th class="r">${fmt(T)}</th><th></th><th class="r">100%</th><th></th></tr></table>
+ <p class="sm mut">Pairing status in the nucleotide's own structure, in this order: any noncanonical pair, then G·U, then canonical only, then none. Sequence-bootstrap 95% intervals: noncanonical share ${(100*sh.sequence_bootstrap[0]).toFixed(1)} to ${(100*sh.sequence_bootstrap[1]).toFixed(1)}%; rate ratio ${rr.sequence_bootstrap[0].toFixed(2)} to ${rr.sequence_bootstrap[1].toFixed(2)}. MC-Annotate: ${fmt(+mc.inconsistent)} noncanonical nucleotides (${pct(+mc.inconsistent,tot("MC-Annotate"))} of inconsistencies).</p>
+ <table><tr><th>Base pairs of RNA A (both nucleotides observed)</th><th class="r">base pairs</th><th class="r">with a nucleotide aligned differently</th><th class="r">rate</th><th class="r">share of affected pairs</th><th class="r">RNA pairs affected</th></tr>
+ ${BT.map(([t,l])=>{const r=ncBp("FR3D","all",t);return r?`<tr><td>${l}</td><td class="r">${fmt(+r.source_pairs)}</td><td class="r">${fmt(+r.inconsistent_pairs)}</td><td class="r"><b>${pct(+r.inconsistent_pairs,+r.source_pairs)}</b></td><td class="r">${(100*r.share_of_inconsistent_pairs).toFixed(1)}%</td><td class="r">${r.rna_pairs_with_inconsistent} / ${r.rna_pairs_aligned}</td></tr>`:""}).join("")}</table>
+ ${reg?`<p class="sm">In the disagreement regions that both annotators assign to one method, noncanonical pairs alone decide <b>${reg.favour_STAR3D_noncanonical_decided} of ${reg.favour_STAR3D}</b> regions favouring STAR3D, against <b>${reg.favour_Rfam_noncanonical_decided} of ${reg.favour_Rfam}</b> favouring Rfam, which are mostly decided by canonical and G·U pairs (${reg.favour_Rfam_canonical_decided}).</p>`:""}</div>`}
  const ci=(a,t)=>{const c=X.ci[`${a}|disagreement|${t}`];return c&&c.pair?`${(100*c.diff).toFixed(1)} pts; pairs ${(100*c.pair[0]).toFixed(1)} to ${(100*c.pair[1]).toFixed(1)}; sequences ${(100*c.seq[0]).toFixed(1)} to ${(100*c.seq[1]).toFixed(1)}`:"NA"};
  const tb=X.regions.interaction_tiers_by_family, fams=Object.keys(tb), tg=[["5S rRNA",["RF00001"]],["tRNA",["RF00005"]],["other",fams.filter(f=>f!=="RF00001"&&f!=="RF00005")]],
   tsum=(fl,k)=>fl.reduce((a,f)=>a+(tb[f][k]||0),0), it=X.regions.interaction_tiers, w=(a,t)=>{const r=ev6(a,"whole",t,"ALL");return r?`${rp(r,"rfam")} vs ${rp(r,"star3d")}`:"NA"};
  return `<h1>Structural evidence</h1>
  <p class="lede">For every base pair of RNA A, we ask whether each method's counterparts in RNA B form a base pair of the <b>same Leontis–Westhof class</b> (compared in mapped order). Only pairs whose two nucleotides are mapped under <b>both</b> methods are compared, so unmapped nucleotides never count for or against either method. Neither alignment is treated as ground truth.</p>
- <div class="scope"><b>Two annotators.</b> MC-Annotate is the annotation STAR3D itself uses to score loops, so it is not independent of STAR3D. FR3D is run separately on the deposited structures. Results agreeing between both are the ones we rely on.</div>
+ <div class="scope"><b>Two annotators.</b> FR3D, run separately on the deposited structures, is the primary annotator. MC-Annotate is the annotation STAR3D itself uses to score loops, so it is not independent of STAR3D and is shown as a check. The two annotators point the same way for every difference whose interval excludes zero.</div>
+ ${ncHtml}
  <h2>Base pairs kept at disagreements <span class="mut sm">(Rfam vs STAR3D, RNA A → RNA B)</span></h2>
- <div class="card wrap"><table><tr><th>Interaction</th><th>Family</th><th>MC-Annotate</th><th>FR3D</th></tr>${types.map(([t,tl])=>groups.map(([gl,g])=>row(t,tl,g,gl)).join("")).join("")}</table>
- <p class="sm mut">Across the whole compared interval (not only disagreements) the methods are close: canonical ${w("MC-Annotate","canonical_WC")}, noncanonical ${w("MC-Annotate","noncanonical")} (MC-Annotate).</p>
- <details><summary class="sm"><b>Uncertainty</b></summary><p class="sm">Pooled STAR3D − Rfam difference with 95% intervals from 2,000 bootstrap replicates, resampling RNA pairs and, because one sequence enters many pairs, resampling sequences. Noncanonical, MC-Annotate: ${ci("MC-Annotate","noncanonical")}. FR3D: ${ci("FR3D","noncanonical")}. Canonical, MC-Annotate: ${ci("MC-Annotate","canonical_WC")}. The pooled noncanonical difference is not robust to shared sequences; the family results above are the finding.</p></details></div>
+ <div class="card wrap"><table><tr><th>Interaction</th><th>Family</th><th>FR3D (primary)</th><th class="r">STAR3D − Rfam, points (95% CI)</th><th>MC-Annotate</th></tr>${types.map(([t,tl])=>groups.map(([gl,g])=>row(t,tl,g,gl)).join("")).join("")}</table>
+ <p class="sm mut"><span style="color:var(--rfo)"><b>Rfam</b></span> vs <span style="color:var(--sto)"><b>STAR3D</b></span>: share of base pairs whose counterparts form a pair of the same class. Intervals: sequence bootstrap (FR3D); a difference counts as robust only when its interval excludes zero. Across the whole compared interval (not only disagreements) the methods are close: canonical ${w("FR3D","canonical_WC")}, noncanonical ${w("FR3D","noncanonical")} (FR3D; MC-Annotate ${w("MC-Annotate","canonical_WC")} and ${w("MC-Annotate","noncanonical")}).</p>
+ <details><summary class="sm"><b>Uncertainty</b></summary><p class="sm">Pooled STAR3D − Rfam difference with 95% intervals from 2,000 bootstrap replicates, resampling RNA pairs and, because one sequence enters many pairs, resampling sequences. Noncanonical, FR3D: ${ci("FR3D","noncanonical")}. MC-Annotate: ${ci("MC-Annotate","noncanonical")}. Canonical, FR3D: ${ci("FR3D","canonical_WC")}. The pooled noncanonical difference is not robust to shared sequences; the family results above are the finding.</p></details></div>
  <h2>Disagreement regions</h2>
  <div class="card wrap"><p class="sm">A region favours a method when base pairs kept only under that method outnumber those kept only under the other, under both annotators (<b>strong</b>: at least 2 more under both and none for the other method). C1′ distances in STAR3D's superposition favour STAR3D by construction and never decide.</p>
  <table><tr><th>Family</th><th class="r">favours STAR3D (strong)</th><th class="r">favours Rfam (strong)</th><th class="r">one annotator S / R</th><th class="r">no difference</th><th class="r">not assessable</th></tr>
@@ -542,7 +565,7 @@ function evidence(){const X=S.step6;if(!X)return "<h1>Structural evidence</h1><p
  <div class="actions"><a class="btn" href="#/example">Inspect in 3D →</a><a class="btn" href="data/step6/RF00001.seed.proposed_core.diff">Diff ↓</a><a class="btn" href="data/step6/RF00001.seed.proposed_core.sto">Stockholm ↓</a><a class="btn" href="data/step6/interaction_column_support.tsv">Support per base pair ↓</a></div></div>
  <h2>Natural-origin checks</h2>
  <div class="card sm"><p>All ${X.origin.keys_in_current_queue} sequence–species searches finished: ${Object.entries(X.origin.current_outcomes).map(([k,v])=>`${E(k.replace(/_/g," "))} ${v}`).join(" · ")}. Only chains with an exact whole-chain match in an independent record are used. The ${X.origin.cohort_chains} cohort chains rest on a genome assembly (${X.origin.cohort_chain_evidence.genome_assembly}), a record at least 50 nt longer than the chain (${X.origin.cohort_chain_evidence["long_record(>=chain+50nt)"]}) or only a record older than the structure (${X.origin.cohort_chain_evidence.older_record_only}).</p></div>
- <h2>Downloads</h2><div class="card sm"><a href="data/tables/interaction_preservation_by_family.tsv">Interaction preservation by family</a> · <a href="data/tables/region_support_audit.tsv">Region evidence</a> · <a href="data/tables/origin_check_reconciliation.tsv">Origin checks</a> · <a href="data/tables/claim_evidence.tsv">Claims and their evidence</a> · <a href="data/results_report.md">One-page report</a></div>`}
+ <h2>Downloads</h2><div class="card sm"><a href="data/tables/interaction_preservation_by_family.tsv">Interaction preservation by family</a> · <a href="data/tables/region_support_audit.tsv">Region evidence</a> · <a href="data/tables/origin_check_reconciliation.tsv">Origin checks</a> · <a href="data/tables/claim_evidence.tsv">Claims and their evidence</a>${X.nc?` · Noncanonical attribution: <a href="data/tables/noncanonical_nucleotide_level.tsv">nucleotides</a>, <a href="data/tables/noncanonical_basepair_level.tsv">base pairs</a>, <a href="data/tables/noncanonical_region_level.tsv">regions</a>`:""} · <a href="data/results_report.md">One-page report</a></div>`}
 
 /* ---------------- method */
 function method(){

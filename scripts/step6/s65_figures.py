@@ -139,9 +139,9 @@ for g, (lbl, fams) in enumerate(grp):
         x = g + (k - 1.5) * .2
         ax.bar(x, v, .19, color=c, alpha=a_)
         ax.text(x, v + 2, str(v), ha="center", fontsize=4.8)
-ax.set_xticks(range(3), [x[0] for x in grp], fontsize=5.8); ax.set_ylim(0, 150); ax.set_ylabel("disagreement regions", fontsize=6)
+ax.set_xticks(range(3), [x[0] for x in grp], fontsize=5.8); ax.set_ylim(0, 185); ax.set_ylabel("disagreement regions", fontsize=6)
 from matplotlib.patches import Patch  # noqa: E402
-ax.legend(handles=[Patch(color=c, alpha=a_, label=t.replace("_", " ")) for t, c, a_ in tiers], frameon=False, fontsize=5, loc="upper center")
+ax.legend(handles=[Patch(color=c, alpha=a_, label=t.replace("_", " ")) for t, c, a_ in tiers], frameon=False, fontsize=5, loc="upper center", ncol=2, columnspacing=.8)
 it = rsum["interaction_tiers"]
 ax.set_title(f"d  Regions favoured by interactions\n    (both annotators agree; {rsum['regions']:,} regions)", loc="left", fontsize=7)
 save(fig, "fig2_results")
@@ -190,8 +190,8 @@ nref = json.load(open(f"{D}/patch_check.json"))["core"]["reference_rows"]
 ax.barh([i + .18 for i in y], [int(r["rows_supporting_original"]) for r in ics], .34, color=RF, label="seed placement")
 ax.barh([i - .18 for i in y], [int(r["rows_supporting_proposed"]) for r in ics], .34, color=ST, label="proposed")
 ax.set_yticks(list(y), [f"{r['u1']}-{r['u2']} {r['fr3d_class']}" for r in ics], fontsize=5.4)
-ax.invert_yaxis(); ax.set_xlim(0, nref); ax.set_xlabel(f"other 5S rows with the same pair\nat these columns (of {nref})", fontsize=5.6)
-ax.legend(frameon=False, fontsize=5, loc="lower right")
+ax.invert_yaxis(); ax.set_xlim(0, nref); ax.set_xlabel(f"other 5S rows with this pair at these columns (of {nref})", fontsize=5.4, labelpad=6)
+ax.legend(frameon=False, fontsize=4.6, loc="upper center", bbox_to_anchor=(.5, -.3), ncol=2)
 ax.set_title("b  FR3D pairs of 7KGB B (PDB numbering)", loc="left", fontsize=6.3, weight="bold")
 # (c) STAR3D votes along the segment, both mycobacterial rows
 ax = fig.add_axes([.6, .26, .38, .30])

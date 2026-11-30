@@ -12,9 +12,9 @@ concurrency:
   group: pages
   cancel-in-progress: false
 env:
-  TAG: v1.1.0
+  TAG: v1.2.0
   ASSET: browser_and_database.tar.gz
-  SHA256: 4cad4f1b15418fef19c9a85a709a11619b9a9574b1865cf0103c236d688a971c
+  SHA256: d9ad3198c21fc8417519d6b9bdc6239c4d4e98cfc676b7efab3fd525091e6d30
 jobs:
   deploy:
     runs-on: ubuntu-latest
