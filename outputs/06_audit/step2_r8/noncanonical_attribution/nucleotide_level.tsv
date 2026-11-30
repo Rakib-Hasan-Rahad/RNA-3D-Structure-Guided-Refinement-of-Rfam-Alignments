@@ -1,0 +1,33 @@
+group	annotator	status	assessable	inconsistent	different_partner	rfam_only	star3d_only	rate	share_of_inconsistencies	share_of_assessable	rate_ratio_vs_canonical	rate_ratio_vs_unpaired	excess_over_canonical_rate	noncanonical_only	noncanonical_only_inconsistent	noncanonical_and_canonical	noncanonical_and_canonical_inconsistent
+all	FR3D	noncanonical	8495	1442	797	378	267	0.1697	0.1603	0.1755	1.272	0.592	308.6	7261	1343	1234	99
+all	FR3D	GU_wobble	1695	204	106	33	65	0.1204	0.0227	0.035	0.902	0.42	-22.2				
+all	FR3D	canonical_WC	23504	3136	1968	954	214	0.1334	0.3486	0.4856	1.0	0.466	0.0				
+all	FR3D	unpaired	14705	4214	1805	1869	540	0.2866	0.4684	0.3038	2.148	1.0	2252.0				
+all	MC-Annotate	noncanonical	8537	1572	884	443	245	0.1841	0.1747	0.1764	1.365	0.66	420.6	7211	1472	1326	100
+all	MC-Annotate	GU_wobble	2142	303	182	50	71	0.1415	0.0337	0.0443	1.049	0.507	14.1				
+all	MC-Annotate	canonical_WC	23629	3187	2014	952	221	0.1349	0.3543	0.4882	1.0	0.483	0.0				
+all	MC-Annotate	unpaired	14091	3934	1596	1789	549	0.2792	0.4373	0.2911	2.07	1.0	2033.5				
+5S rRNA	FR3D	noncanonical	4132	637	380	87	170	0.1542	0.2257	0.2094	1.385	0.792	177.0	3437	619	695	18
+5S rRNA	FR3D	GU_wobble	1077	142	77	6	59	0.1318	0.0503	0.0546	1.184	0.678	22.1				
+5S rRNA	FR3D	canonical_WC	9413	1048	798	122	128	0.1113	0.3714	0.477	1.0	0.572	0.0				
+5S rRNA	FR3D	unpaired	5113	995	566	266	163	0.1946	0.3526	0.2591	1.748	1.0	425.7				
+5S rRNA	MC-Annotate	noncanonical	4466	768	442	141	185	0.172	0.2721	0.2263	1.501	1.019	256.4	3672	760	794	8
+5S rRNA	MC-Annotate	GU_wobble	1305	210	130	16	64	0.1609	0.0744	0.0661	1.405	0.953	60.5				
+5S rRNA	MC-Annotate	canonical_WC	9462	1084	827	127	130	0.1146	0.3841	0.4795	1.0	0.679	0.0				
+5S rRNA	MC-Annotate	unpaired	4502	760	422	197	141	0.1688	0.2693	0.2281	1.474	1.0	244.2				
+tRNA	FR3D	noncanonical	3765	718	359	282	77	0.1907	0.1322	0.1508	1.298	0.545	165.0	3305	642	460	76
+tRNA	FR3D	GU_wobble	445	38	20	18	0	0.0854	0.007	0.0178	0.581	0.244	-27.4				
+tRNA	FR3D	canonical_WC	12739	1871	1021	793	57	0.1469	0.3444	0.5102	1.0	0.42	0.0				
+tRNA	FR3D	unpaired	8020	2806	1044	1432	330	0.3499	0.5165	0.3212	2.382	1.0	1628.1				
+tRNA	MC-Annotate	noncanonical	3330	683	366	281	36	0.2051	0.1257	0.1334	1.391	0.602	191.9	2891	601	439	82
+tRNA	MC-Annotate	GU_wobble	640	64	38	25	1	0.1	0.0118	0.0256	0.678	0.293	-30.4				
+tRNA	MC-Annotate	canonical_WC	12782	1885	1038	787	60	0.1475	0.347	0.5119	1.0	0.433	0.0				
+tRNA	MC-Annotate	unpaired	8217	2801	1002	1432	367	0.3409	0.5156	0.3291	2.311	1.0	1589.2				
+other families	FR3D	noncanonical	598	87	58	9	20	0.1455	0.1174	0.1618	0.906	0.554	-9.0	519	82	79	5
+other families	FR3D	GU_wobble	173	24	9	9	6	0.1387	0.0324	0.0468	0.864	0.528	-3.8				
+other families	FR3D	canonical_WC	1352	217	149	39	29	0.1605	0.2928	0.3659	1.0	0.611	0.0				
+other families	FR3D	unpaired	1572	413	195	171	47	0.2627	0.5574	0.4254	1.637	1.0	160.7				
+other families	MC-Annotate	noncanonical	741	121	76	21	24	0.1633	0.1633	0.2005	1.037	0.601	4.4	648	111	93	10
+other families	MC-Annotate	GU_wobble	197	29	14	9	6	0.1472	0.0391	0.0533	0.935	0.541	-2.0				
+other families	MC-Annotate	canonical_WC	1385	218	149	38	31	0.1574	0.2942	0.3748	1.0	0.579	0.0				
+other families	MC-Annotate	unpaired	1372	373	172	160	41	0.2719	0.5034	0.3713	1.727	1.0	157.0				

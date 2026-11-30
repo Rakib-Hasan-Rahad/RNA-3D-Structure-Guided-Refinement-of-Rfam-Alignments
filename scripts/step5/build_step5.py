@@ -392,21 +392,43 @@ def step6_md(cohort):
             return "NA"
         n = int(r["common_eligible"])
         return f"{100 * int(r['rfam_class']) / n:.1f}% vs {100 * int(r['star3d_class']) / n:.1f}% (n={n:,})"
-    rows = "\n".join(f"| {lbl} | {cell('MC-Annotate', t, f)} | {cell('FR3D', t, f)} |"
+    rows = "\n".join(f"| {lbl} | {cell('FR3D', t, f)} | {cell('MC-Annotate', t, f)} |"
                       for t, tl in (("canonical_WC", "canonical A-U/G-C"), ("noncanonical", "noncanonical")) for f, fl in
                       (("RF00001", "5S rRNA"), ("RF00005", "tRNA"), ("ALL_excl_tRNA_5S", "other families"), ("ALL", "pooled"))
                       for lbl in [f"{tl}, {fl}"])
-    nc = S["MC-Annotate|A->B|disagreement|noncanonical"]
+    nc = S["FR3D|A->B|disagreement|noncanonical"]
     it = RS["interaction_tiers"]
     s_ = lambda k: it.get(k, 0)  # noqa: E731
-    return f"""**Structural evidence: base-pair preservation at disagreements** (step 6). For each base pair of RNA A that touches a disagreement and whose two nucleotides are mapped under both methods, does each method's counterpart pair carry the same Leontis-Westhof class (compared in mapped order)? Two annotators: MC-Annotate (the file STAR3D itself uses for scoring) and FR3D (independent). Rfam vs STAR3D:
+    # family-level differences with sequence-bootstrap intervals, and the noncanonical attribution (s67), when present
+    na = os.path.join(d, "noncanonical_attribution")
+    attrib, famci = "", ""
+    if os.path.exists(os.path.join(na, "summary.json")):
+        bp = {(r["annotator"], r["group"], r["type"]): r for r in tsv(os.path.join(na, "basepair_level.tsv"))}
+        nt = {(r["annotator"], r["status"]): r for r in tsv(os.path.join(na, "nucleotide_level.tsv")) if r["group"] == "all"}
+        rg = next(r for r in tsv(os.path.join(na, "region_level.tsv")) if r["group"] == "all")
+        ns = json.load(open(os.path.join(na, "summary.json")))
 
-| Interaction, family | MC-Annotate | FR3D |
+        def fd(g, t):
+            r = bp[("FR3D", g, t)]
+            lo, hi = json.loads(r["ci95_diff_kept_sequence_bootstrap"])
+            return f"{100 * float(r['diff_kept_star3d_minus_rfam']):+.1f} points; 95% interval {100 * lo:.1f} to {100 * hi:.1f}"
+        famci = (f" The effect is family specific: in 5S rRNA STAR3D keeps more noncanonical pairs ({fd('5S rRNA', 'noncanonical')}); "
+                 f"in tRNA the seed alignment keeps more canonical pairs ({fd('tRNA', 'canonical_WC')}), and its noncanonical difference "
+                 f"({fd('tRNA', 'noncanonical')}) is not robust.")
+        tot = sum(int(r["inconsistent"]) for k, r in nt.items() if k[0] == "FR3D")
+        n_, c_, b_, bc = nt[("FR3D", "noncanonical")], nt[("FR3D", "canonical_WC")], bp[("FR3D", "all", "noncanonical")], bp[("FR3D", "all", "canonical_WC")]
+        sh, rr = ns["FR3D_noncanonical_share_of_inconsistencies_ci95"]["sequence_bootstrap"], ns["FR3D_rate_ratio_noncanonical_vs_canonical_ci95"]["sequence_bootstrap"]
+        attrib = f"""
+**How many inconsistencies involve noncanonical base pairs** (FR3D; association, not cause). Nucleotides: {int(n_['inconsistent']):,} of the {tot:,} inconsistently aligned nucleotides ({100 * int(n_['inconsistent']) / tot:.1f}%; sequence-bootstrap 95% interval {100 * sh[0]:.1f} to {100 * sh[1]:.1f}%) are in at least one noncanonical base pair; relative to their numbers, they are aligned differently more often than nucleotides in canonical pairs only ({100 * int(n_['inconsistent']) / int(n_['assessable']):.1f}% vs {100 * int(c_['inconsistent']) / int(c_['assessable']):.1f}%; rate ratio {float(n_['rate_ratio_vs_canonical']):.2f}, interval {rr[0]:.2f} to {rr[1]:.2f}). Base pairs: {int(b_['inconsistent_pairs']):,} of {int(b_['source_pairs']):,} noncanonical pairs ({100 * int(b_['inconsistent_pairs']) / int(b_['source_pairs']):.1f}%) have a nucleotide aligned differently, against {100 * int(bc['inconsistent_pairs']) / int(bc['source_pairs']):.1f}% of canonical pairs; noncanonical pairs are {100 * float(b_['share_of_inconsistent_pairs']):.1f}% of affected pairs, and {b_['rna_pairs_with_inconsistent']} of {b_['rna_pairs_aligned']} aligned RNA pairs contain one. Regions: noncanonical pairs alone decide {rg['favour_STAR3D_noncanonical_decided']} of {rg['favour_STAR3D']} STAR3D-favoured regions and {rg['favour_Rfam_noncanonical_decided']} of {rg['favour_Rfam']} Rfam-favoured regions. Tables: `outputs/06_audit/{cohort}/noncanonical_attribution/`.
+"""
+    return f"""**Structural evidence: base-pair preservation at disagreements** (step 6). For each base pair of RNA A that touches a disagreement and whose two nucleotides are mapped under both methods, does each method's counterpart pair carry the same Leontis-Westhof class (compared in mapped order)? Two annotators: FR3D (primary; run independently on the deposited structures) and MC-Annotate (the file STAR3D itself uses for scoring). Rfam vs STAR3D:
+
+| Interaction, family | FR3D | MC-Annotate |
 |---|---|---|
 {rows}
 
-The pooled noncanonical difference ({nc['diff_class'] * 100:+.1f} points) is not robust once shared sequences are resampled (95% interval {nc['ci95_diff_class_sequence_vertex_bootstrap'][0] * 100:.1f} to {nc['ci95_diff_class_sequence_vertex_bootstrap'][1] * 100:.1f}); the effect is family specific: STAR3D's correspondences preserve noncanonical pairs far more often in 5S rRNA, and Rfam's do better in tRNA.
-
+The pooled noncanonical difference (FR3D, {nc['diff_class'] * 100:+.1f} points) is not robust once shared sequences are resampled (95% interval {nc['ci95_diff_class_sequence_vertex_bootstrap'][0] * 100:.1f} to {nc['ci95_diff_class_sequence_vertex_bootstrap'][1] * 100:.1f}).{famci}
+{attrib}
 **Disagreement regions** ({RS['regions']:,}): interaction evidence agreed between both annotators in favour of STAR3D in {s_('STAR3D_strong') + s_('STAR3D_moderate')} regions ({s_('STAR3D_strong')} strong) and of Rfam in {s_('Rfam_strong') + s_('Rfam_moderate')} ({s_('Rfam_strong')} strong); {s_('unassessable')} had no pair eligible under both methods and {s_('no_interaction_difference')} showed no difference. C1' distances are measured in STAR3D's own superposition and never decide.
 
 **Candidate correction (for curator review).** RF00001 seed rows X75601.1/91-203 (*M. tuberculosis*) and X55251.1/3-116 (*M. smegmatis*), helix IV: STAR3D places the same segment in the same alternative columns against most of the 18 partners. Moving {pc['residues_moved']['X75601.1/91-203']} and {pc['residues_moved']['X55251.1/3-116']} residues (sequences unchanged) places the six helix IV cWW pairs and the noncanonical pairs U76-A95 (tWH) and A77-A94 (tHS) of 7KGB chain B at columns where 11-16 of {pc['reference_rows']} other structures have the same FR3D pair, against 0-1 now. Conflicting evidence: fewer canonical pairs at SS_cons-paired columns (30 to 27), but SS_cons in this window departs from the 3D structures. Proposed Stockholm file: `outputs/06_audit/{cohort}/correction_case/`.
@@ -448,11 +470,11 @@ def report(db, H, out, site):
                           for r in sorted(fo, key=lambda r: -int(r["pairs"])))
         md = f"""# Where RNA sequence and structural alignments agree—and where they differ
 
-*RNA 3D Structure-Guided Refinement of Rfam Alignments results. Every number is a query on the study database. Prepared by an AI research agent; not yet reviewed by a person.*
+*RNA 3D Structure-Guided Refinement of Rfam Alignments: results summary. Every number is a query on the study database (`rfamalign3d.sqlite`).*
 
 **Question.** We compared the nucleotide correspondences implied by two original Rfam 15.1 seed rows with those computed by original STAR3D v1.2 from the experimental structures, over the whole family interval, for verified natural RNAs from different species.
 
-**Study scope.** The study screened {H['families_screened']:,} Rfam families and obtained usable structural comparisons in {H['families_valid']} families ({H['valid']} usable alignments of {H['pairs']} attempted; {H['no_stacks']} pairs gave “No similar stacks”). Comparisons reuse RNAs, and tRNA and 5S rRNA dominate the dataset ({tr5} of {H['pairs']} pairs). Alignment differences identify candidates for investigation; they do not establish which method is correct.
+**Study scope.** The study screened {H['families_screened']:,} Rfam families; {H['families_with_pairs']} families contributed RNA pairs, {H['families_valid']} of them with at least one STAR3D alignment ({H['valid']} usable alignments of {H['pairs']} attempted; {H['no_stacks']} pairs gave “No similar stacks”). Comparisons reuse RNAs, and tRNA and 5S rRNA dominate the dataset ({tr5} of {H['pairs']} pairs). Alignment differences identify candidates for investigation; they do not establish which method is correct.
 
 **Main results.**
 - STAR3D reproduces **{cons[0]:,}/{cons[1]:,} ({100 * cons[0] / cons[1]:.1f}%)** assessable Rfam consensus correspondences.

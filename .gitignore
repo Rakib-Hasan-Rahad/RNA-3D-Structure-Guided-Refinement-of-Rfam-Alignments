@@ -24,3 +24,7 @@ work/
 # manuscript drafts are kept private until submission
 paper/
 outputs/05_results/*/site/
+
+# Word drafts of the manuscript (private)
+*.docx
+~$*

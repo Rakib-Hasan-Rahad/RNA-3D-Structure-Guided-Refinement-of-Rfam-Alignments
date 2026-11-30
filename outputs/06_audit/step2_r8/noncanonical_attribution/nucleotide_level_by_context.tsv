@@ -1,0 +1,65 @@
+annotator	group	context	status	assessable	inconsistent	rate
+FR3D	all	SS_cons paired	noncanonical	2296	291	0.1267
+FR3D	all	SS_cons paired	GU_wobble	1395	100	0.0717
+FR3D	all	SS_cons paired	canonical_WC	21048	2684	0.1275
+FR3D	all	SS_cons paired	unpaired	2781	736	0.2647
+FR3D	all	SS_cons unpaired	noncanonical	6199	1151	0.1857
+FR3D	all	SS_cons unpaired	GU_wobble	300	104	0.3467
+FR3D	all	SS_cons unpaired	canonical_WC	2456	452	0.184
+FR3D	all	SS_cons unpaired	unpaired	11924	3478	0.2917
+FR3D	5S rRNA	SS_cons paired	noncanonical	1519	148	0.0974
+FR3D	5S rRNA	SS_cons paired	GU_wobble	797	49	0.0615
+FR3D	5S rRNA	SS_cons paired	canonical_WC	7657	798	0.1042
+FR3D	5S rRNA	SS_cons paired	unpaired	1327	247	0.1861
+FR3D	5S rRNA	SS_cons unpaired	noncanonical	2613	489	0.1871
+FR3D	5S rRNA	SS_cons unpaired	GU_wobble	280	93	0.3321
+FR3D	5S rRNA	SS_cons unpaired	canonical_WC	1756	250	0.1424
+FR3D	5S rRNA	SS_cons unpaired	unpaired	3786	748	0.1976
+FR3D	tRNA	SS_cons paired	noncanonical	616	123	0.1997
+FR3D	tRNA	SS_cons paired	GU_wobble	441	38	0.0862
+FR3D	tRNA	SS_cons paired	canonical_WC	12176	1702	0.1398
+FR3D	tRNA	SS_cons paired	unpaired	1229	419	0.3409
+FR3D	tRNA	SS_cons unpaired	noncanonical	3149	595	0.1889
+FR3D	tRNA	SS_cons unpaired	GU_wobble	4	0	0.0
+FR3D	tRNA	SS_cons unpaired	canonical_WC	563	169	0.3002
+FR3D	tRNA	SS_cons unpaired	unpaired	6791	2387	0.3515
+FR3D	other families	SS_cons paired	noncanonical	161	20	0.1242
+FR3D	other families	SS_cons paired	GU_wobble	157	13	0.0828
+FR3D	other families	SS_cons paired	canonical_WC	1215	184	0.1514
+FR3D	other families	SS_cons paired	unpaired	225	70	0.3111
+FR3D	other families	SS_cons unpaired	noncanonical	437	67	0.1533
+FR3D	other families	SS_cons unpaired	GU_wobble	16	11	0.6875
+FR3D	other families	SS_cons unpaired	canonical_WC	137	33	0.2409
+FR3D	other families	SS_cons unpaired	unpaired	1347	343	0.2546
+MC-Annotate	all	SS_cons paired	noncanonical	2536	415	0.1636
+MC-Annotate	all	SS_cons paired	GU_wobble	1815	193	0.1063
+MC-Annotate	all	SS_cons paired	canonical_WC	21013	2683	0.1277
+MC-Annotate	all	SS_cons paired	unpaired	2156	520	0.2412
+MC-Annotate	all	SS_cons unpaired	noncanonical	6001	1157	0.1928
+MC-Annotate	all	SS_cons unpaired	GU_wobble	327	110	0.3364
+MC-Annotate	all	SS_cons unpaired	canonical_WC	2616	504	0.1927
+MC-Annotate	all	SS_cons unpaired	unpaired	11935	3414	0.286
+MC-Annotate	5S rRNA	SS_cons paired	noncanonical	1651	199	0.1205
+MC-Annotate	5S rRNA	SS_cons paired	GU_wobble	1004	113	0.1125
+MC-Annotate	5S rRNA	SS_cons paired	canonical_WC	7693	818	0.1063
+MC-Annotate	5S rRNA	SS_cons paired	unpaired	952	112	0.1176
+MC-Annotate	5S rRNA	SS_cons unpaired	noncanonical	2815	569	0.2021
+MC-Annotate	5S rRNA	SS_cons unpaired	GU_wobble	301	97	0.3223
+MC-Annotate	5S rRNA	SS_cons unpaired	canonical_WC	1769	266	0.1504
+MC-Annotate	5S rRNA	SS_cons unpaired	unpaired	3550	648	0.1825
+MC-Annotate	tRNA	SS_cons paired	noncanonical	687	177	0.2576
+MC-Annotate	tRNA	SS_cons paired	GU_wobble	633	63	0.0995
+MC-Annotate	tRNA	SS_cons paired	canonical_WC	12075	1679	0.139
+MC-Annotate	tRNA	SS_cons paired	unpaired	1067	363	0.3402
+MC-Annotate	tRNA	SS_cons unpaired	noncanonical	2643	506	0.1914
+MC-Annotate	tRNA	SS_cons unpaired	GU_wobble	7	1	0.1429
+MC-Annotate	tRNA	SS_cons unpaired	canonical_WC	707	206	0.2914
+MC-Annotate	tRNA	SS_cons unpaired	unpaired	7150	2438	0.341
+MC-Annotate	other families	SS_cons paired	noncanonical	198	39	0.197
+MC-Annotate	other families	SS_cons paired	GU_wobble	178	17	0.0955
+MC-Annotate	other families	SS_cons paired	canonical_WC	1245	186	0.1494
+MC-Annotate	other families	SS_cons paired	unpaired	137	45	0.3285
+MC-Annotate	other families	SS_cons unpaired	noncanonical	543	82	0.151
+MC-Annotate	other families	SS_cons unpaired	GU_wobble	19	12	0.6316
+MC-Annotate	other families	SS_cons unpaired	canonical_WC	140	32	0.2286
+MC-Annotate	other families	SS_cons unpaired	unpaired	1235	328	0.2656

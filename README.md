@@ -43,7 +43,7 @@ headline ones from the raw tables.
 ```bash
 python3 scripts/verify.py        # checksums + independent recount; standard library only
 ```
-**Interactive browser:** <https://rakib-hasan-rahad.github.io/RNA-3D-Structure-Guided-Refinement-of-Rfam-Alignments/> (all 570 pairs, 3D superpositions, the structural evidence page and the SQLite database; deployed from the v1.1.0 release archive by [`.github/workflows/pages.yml`](.github/workflows/pages.yml)).
+**Interactive browser:** <https://rakib-hasan-rahad.github.io/RNA-3D-Structure-Guided-Refinement-of-Rfam-Alignments/> (all 570 pairs, 3D superpositions, the structural evidence page and the SQLite database; deployed from the v1.2.0 release archive by [`.github/workflows/pages.yml`](.github/workflows/pages.yml)).
 
 See [`docs/REPRODUCE.md`](docs/REPRODUCE.md) for the release archives, the interactive browser and full reruns.
 

@@ -1,0 +1,239 @@
+{
+ "cohort": "step2_r8",
+ "direction": "A->B",
+ "bootstrap": {
+  "replicates": 2000,
+  "seed": 20261125,
+  "level": 0.95
+ },
+ "FR3D_noncanonical_share_of_inconsistencies_ci95": {
+  "pair_bootstrap": [
+   0.1471,
+   0.1738
+  ],
+  "sequence_bootstrap": [
+   0.1244,
+   0.2102
+  ]
+ },
+ "FR3D_rate_ratio_noncanonical_vs_canonical_ci95": {
+  "pair_bootstrap": [
+   1.161,
+   1.4013
+  ],
+  "sequence_bootstrap": [
+   0.9901,
+   1.725
+  ]
+ },
+ "FR3D_rate_ratio_noncanonical_vs_unpaired_ci95": {
+  "pair_bootstrap": [
+   0.5439,
+   0.6473
+  ],
+  "sequence_bootstrap": [
+   0.4545,
+   0.7417
+  ]
+ },
+ "MC-Annotate_noncanonical_share_of_inconsistencies_ci95": {
+  "pair_bootstrap": [
+   0.1622,
+   0.1882
+  ],
+  "sequence_bootstrap": [
+   0.1316,
+   0.2315
+  ]
+ },
+ "MC-Annotate_rate_ratio_noncanonical_vs_canonical_ci95": {
+  "pair_bootstrap": [
+   1.2515,
+   1.4936
+  ],
+  "sequence_bootstrap": [
+   1.0657,
+   1.8617
+  ]
+ },
+ "MC-Annotate_rate_ratio_noncanonical_vs_unpaired_ci95": {
+  "pair_bootstrap": [
+   0.6074,
+   0.7163
+  ],
+  "sequence_bootstrap": [
+   0.512,
+   0.827
+  ]
+ },
+ "FR3D_pairs_kept_by_exactly_one_method": {
+  "total": 863,
+  "noncanonical": 247,
+  "noncanonical_share": 0.2862
+ },
+ "MC-Annotate_pairs_kept_by_exactly_one_method": {
+  "total": 831,
+  "noncanonical": 187,
+  "noncanonical_share": 0.225
+ },
+ "headline": {
+  "FR3D|noncanonical": {
+   "assessable": 8495,
+   "inconsistent": 1442,
+   "rate": 0.1697,
+   "share_of_inconsistencies": 0.1603,
+   "rate_ratio_vs_canonical": 1.272,
+   "rate_ratio_vs_unpaired": 0.592,
+   "excess_over_canonical_rate": 308.6
+  },
+  "FR3D|GU_wobble": {
+   "assessable": 1695,
+   "inconsistent": 204,
+   "rate": 0.1204,
+   "share_of_inconsistencies": 0.0227,
+   "rate_ratio_vs_canonical": 0.902,
+   "rate_ratio_vs_unpaired": 0.42,
+   "excess_over_canonical_rate": -22.2
+  },
+  "FR3D|canonical_WC": {
+   "assessable": 23504,
+   "inconsistent": 3136,
+   "rate": 0.1334,
+   "share_of_inconsistencies": 0.3486,
+   "rate_ratio_vs_canonical": 1.0,
+   "rate_ratio_vs_unpaired": 0.466,
+   "excess_over_canonical_rate": 0.0
+  },
+  "FR3D|unpaired": {
+   "assessable": 14705,
+   "inconsistent": 4214,
+   "rate": 0.2866,
+   "share_of_inconsistencies": 0.4684,
+   "rate_ratio_vs_canonical": 2.148,
+   "rate_ratio_vs_unpaired": 1.0,
+   "excess_over_canonical_rate": 2252.0
+  },
+  "MC-Annotate|noncanonical": {
+   "assessable": 8537,
+   "inconsistent": 1572,
+   "rate": 0.1841,
+   "share_of_inconsistencies": 0.1747,
+   "rate_ratio_vs_canonical": 1.365,
+   "rate_ratio_vs_unpaired": 0.66,
+   "excess_over_canonical_rate": 420.6
+  },
+  "MC-Annotate|GU_wobble": {
+   "assessable": 2142,
+   "inconsistent": 303,
+   "rate": 0.1415,
+   "share_of_inconsistencies": 0.0337,
+   "rate_ratio_vs_canonical": 1.049,
+   "rate_ratio_vs_unpaired": 0.507,
+   "excess_over_canonical_rate": 14.1
+  },
+  "MC-Annotate|canonical_WC": {
+   "assessable": 23629,
+   "inconsistent": 3187,
+   "rate": 0.1349,
+   "share_of_inconsistencies": 0.3543,
+   "rate_ratio_vs_canonical": 1.0,
+   "rate_ratio_vs_unpaired": 0.483,
+   "excess_over_canonical_rate": 0.0
+  },
+  "MC-Annotate|unpaired": {
+   "assessable": 14091,
+   "inconsistent": 3934,
+   "rate": 0.2792,
+   "share_of_inconsistencies": 0.4373,
+   "rate_ratio_vs_canonical": 2.07,
+   "rate_ratio_vs_unpaired": 1.0,
+   "excess_over_canonical_rate": 2033.5
+  }
+ },
+ "regions": [
+  {
+   "group": "all",
+   "regions": 1155,
+   "contain_nucleotide_in_noncanonical_pair_FR3D": 465,
+   "contain_nucleotide_in_noncanonical_pair_both_annotators": 378,
+   "favour_STAR3D": 218,
+   "favour_STAR3D_noncanonical_decided": 72,
+   "favour_Rfam": 208,
+   "favour_Rfam_canonical_decided": 150,
+   "strong_Rfam": 55,
+   "strong_Rfam_canonical_decided": 45,
+   "strong_STAR3D": 74,
+   "strong_STAR3D_noncanonical_decided": 27,
+   "favour_STAR3D_canonical_decided": 135,
+   "strong_STAR3D_canonical_decided": 41,
+   "favour_Rfam_mixed": 29,
+   "favour_Rfam_noncanonical_decided": 29,
+   "strong_Rfam_noncanonical_decided": 4,
+   "favour_STAR3D_mixed": 11,
+   "strong_STAR3D_mixed": 6,
+   "strong_Rfam_mixed": 6
+  },
+  {
+   "group": "5S rRNA",
+   "regions": 448,
+   "contain_nucleotide_in_noncanonical_pair_FR3D": 202,
+   "contain_nucleotide_in_noncanonical_pair_both_annotators": 185,
+   "favour_STAR3D": 135,
+   "favour_STAR3D_noncanonical_decided": 57,
+   "favour_Rfam": 78,
+   "favour_Rfam_canonical_decided": 60,
+   "strong_Rfam": 42,
+   "strong_Rfam_canonical_decided": 34,
+   "strong_STAR3D": 60,
+   "strong_STAR3D_noncanonical_decided": 21,
+   "favour_STAR3D_canonical_decided": 75,
+   "strong_STAR3D_canonical_decided": 37,
+   "favour_Rfam_mixed": 10,
+   "favour_Rfam_noncanonical_decided": 8,
+   "strong_Rfam_noncanonical_decided": 2,
+   "favour_STAR3D_mixed": 3,
+   "strong_STAR3D_mixed": 2,
+   "strong_Rfam_mixed": 6
+  },
+  {
+   "group": "tRNA",
+   "regions": 621,
+   "contain_nucleotide_in_noncanonical_pair_FR3D": 235,
+   "contain_nucleotide_in_noncanonical_pair_both_annotators": 169,
+   "favour_Rfam": 120,
+   "favour_Rfam_canonical_decided": 81,
+   "favour_Rfam_mixed": 18,
+   "favour_Rfam_noncanonical_decided": 21,
+   "favour_STAR3D": 67,
+   "favour_STAR3D_noncanonical_decided": 9,
+   "favour_STAR3D_canonical_decided": 52,
+   "strong_Rfam": 10,
+   "strong_Rfam_canonical_decided": 8,
+   "strong_Rfam_noncanonical_decided": 2,
+   "favour_STAR3D_mixed": 6,
+   "strong_STAR3D": 5,
+   "strong_STAR3D_mixed": 2,
+   "strong_STAR3D_noncanonical_decided": 2,
+   "strong_STAR3D_canonical_decided": 1
+  },
+  {
+   "group": "other families",
+   "regions": 86,
+   "contain_nucleotide_in_noncanonical_pair_FR3D": 28,
+   "contain_nucleotide_in_noncanonical_pair_both_annotators": 24,
+   "favour_Rfam": 10,
+   "favour_Rfam_canonical_decided": 9,
+   "strong_Rfam": 3,
+   "strong_Rfam_canonical_decided": 3,
+   "favour_STAR3D": 16,
+   "favour_STAR3D_noncanonical_decided": 6,
+   "strong_STAR3D": 9,
+   "strong_STAR3D_noncanonical_decided": 4,
+   "favour_STAR3D_canonical_decided": 8,
+   "favour_STAR3D_mixed": 2,
+   "strong_STAR3D_mixed": 2,
+   "strong_STAR3D_canonical_decided": 3,
+   "favour_Rfam_mixed": 1
+  }
+ ]
+}

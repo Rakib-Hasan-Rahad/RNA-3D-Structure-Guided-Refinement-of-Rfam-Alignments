@@ -1,0 +1,5 @@
+group	regions	contain_nucleotide_in_noncanonical_pair_FR3D	contain_nucleotide_in_noncanonical_pair_both_annotators	favour_STAR3D	favour_STAR3D_noncanonical_decided	favour_Rfam	favour_Rfam_canonical_decided	strong_Rfam	strong_Rfam_canonical_decided	strong_STAR3D	strong_STAR3D_noncanonical_decided	favour_STAR3D_canonical_decided	strong_STAR3D_canonical_decided	favour_Rfam_mixed	favour_Rfam_noncanonical_decided	strong_Rfam_noncanonical_decided	favour_STAR3D_mixed	strong_STAR3D_mixed	strong_Rfam_mixed
+all	1155	465	378	218	72	208	150	55	45	74	27	135	41	29	29	4	11	6	6
+5S rRNA	448	202	185	135	57	78	60	42	34	60	21	75	37	10	8	2	3	2	6
+tRNA	621	235	169	67	9	120	81	10	8	5	2	52	1	18	21	2	6	2	
+other families	86	28	24	16	6	10	9	3	3	9	4	8	3	1			2	2	

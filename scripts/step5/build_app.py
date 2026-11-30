@@ -24,7 +24,7 @@ PATTERN_TEXT = {
     "isolated_shift_at_gap": ("Single residue next to a seed gap",
                               "Rule: a one-residue region within two columns of a seed gap."),
     "global_misregistration": ("Pair-wide difference (≥50% of residues)",
-                               "Rule: in this pair, at least half of the residues mapped by both methods have different partners. This is not necessarily one constant offset (see the audit figure shown below)."),
+                               "Rule: in this pair, at least half of the residues mapped by both methods have different partners. This is not necessarily one constant offset (see the audit note below)."),
     "loop_rearrangement": ("Varying offsets in a loop or insert column",
                            "Rule: offsets differ within the region and the residue lies in a consensus loop (SS_cons) or an RF insert column."),
     "other": ("Other", "Rule: none of the above applies."),
@@ -338,6 +338,21 @@ def build(cohort):
                      example="RF00001__rf00001_7kgb_Bu_2_114__vs__rf00001_9qt5_2d_1_117",
                      contrast="RF00005__rf00005_7o7y_AuTu_1_73__vs__rf00005_8asw_Xu_1_73")
         step6["origin"].pop("cohort_chains_older_record_only", None)
+        # how many inconsistencies involve noncanonical base pairs (s67); optional
+        na = os.path.join(s6, "noncanonical_attribution")
+        if os.path.exists(os.path.join(na, "summary.json")):
+            for f in ("nucleotide_level.tsv", "basepair_level.tsv", "region_level.tsv"):
+                shutil.copy2(os.path.join(na, f), os.path.join(tdir, "noncanonical_" + f))
+            ns = json.load(open(os.path.join(na, "summary.json")))
+            nk = ("annotator", "status", "assessable", "inconsistent", "rate", "share_of_inconsistencies", "rate_ratio_vs_canonical")
+            bk = ("annotator", "group", "type", "source_pairs", "inconsistent_pairs", "share_of_inconsistent_pairs", "rna_pairs_aligned",
+                  "rna_pairs_with_inconsistent", "common_eligible", "kept_rfam", "kept_star3d", "kept_only_by_star3d", "kept_only_by_rfam",
+                  "diff_kept_star3d_minus_rfam", "ci95_diff_kept_sequence_bootstrap")
+            step6["nc"] = dict(
+                nt=[{k: r[k] for k in nk} for r in B.tsv(os.path.join(na, "nucleotide_level.tsv")) if r["group"] == "all"],
+                bp=[{k: r[k] for k in bk} for r in B.tsv(os.path.join(na, "basepair_level.tsv"))],
+                regions=B.tsv(os.path.join(na, "region_level.tsv")),
+                ci={k: v for k, v in ns.items() if k.endswith("_ci95")})
     prov = os.path.join(ROOT, "outputs", "03_star3d", cohort, "returned", "run_provenance.tsv")
     if os.path.exists(prov):
         shutil.copy2(prov, os.path.join(tdir, "star3d_run_provenance.tsv"))
