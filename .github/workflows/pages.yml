@@ -15,7 +15,7 @@ concurrency:
 env:
   TAG: v2.0.0
   ASSET: results_browser.tar.gz
-  SHA256: 8ca1d341b57b28abae27523d4f237c4cad2380ccedc523e69874edb3fca43bfd
+  SHA256: 79f97aa5fe195a47a21bdf326228bf606c162d908670b68538ff19130b8e8aa0
 jobs:
   deploy:
     runs-on: ubuntu-latest
