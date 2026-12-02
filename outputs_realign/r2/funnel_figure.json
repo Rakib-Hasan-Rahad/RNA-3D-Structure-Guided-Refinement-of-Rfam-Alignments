@@ -1,0 +1,63 @@
+{
+ "rfam": {
+  "families": 4227,
+  "seed_rows": 109390
+ },
+ "candidates": {
+  "families": 170,
+  "chains": 13043,
+  "entries": 4098
+ },
+ "with_3d": {
+  "families": 118,
+  "sequences": 294,
+  "chains": 2299,
+  "entries": 1542
+ },
+ "wild_type": {
+  "families": 105,
+  "sequences": 242,
+  "chains": 2143,
+  "entries": 1435
+ },
+ "usable": {
+  "families": 49,
+  "sequences": 125,
+  "chains": 1117,
+  "entries": 835
+ },
+ "excluded": {
+  "eligible": 1122,
+  "seed_row_not_assignable": 14,
+  "match_not_confirmed_in_structure": 2,
+  "structure_unusable": 9,
+  "documented_engineering": 30,
+  "seed_row_synthetic": 126,
+  "unknown_or_abasic_residue": 0,
+  "modified_nucleotide_in_region": 419,
+  "unobserved_residue_in_region": 589,
+  "species_unknown": 22
+ },
+ "failing": {
+  "documented_engineering": 30,
+  "seed_row_synthetic": 133,
+  "unknown_or_abasic_residue": 0,
+  "modified_nucleotide_in_region": 433,
+  "unobserved_residue_in_region": 780,
+  "species_unknown": 186
+ },
+ "reassigned": {
+  "assigned": 390,
+  "eligible": 260,
+  "full_length_unique": 319,
+  "identical_rows": 71
+ },
+ "pairs": {
+  "pairs": 458,
+  "families": 10
+ },
+ "aligned": {
+  "pairs": 429,
+  "families": 10
+ }
+}

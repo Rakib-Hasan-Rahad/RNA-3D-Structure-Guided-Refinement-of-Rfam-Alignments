@@ -1,0 +1,30 @@
+STAR3D default (minimum stack size 3; main results) vs minimum stack size 2 (supplementary), same selected pairs
+Disagreement = differing / (consistent + differing) residue correspondences
+
+                                                                 default  stack size 2
+pairs aligned                                                        429           434
+pairs without alignment                                               29            24
+consistent correspondences                                         28535         30117
+differing correspondences                                          13498         12806
+  of which no shared residue                                        2416          1656
+disagreement (%)                                                    32.1          29.8
+disagreement, STAR3D coverage >= 90% (%)                            22.8          24.5
+pairs with STAR3D coverage >= 90%                                    347           382
+FR3D canonical at a disagreement kept, Rfam (%)                     54.4          42.0
+FR3D canonical at a disagreement kept, STAR3D (%)                   38.7          53.9
+FR3D noncanonical at a disagreement kept, Rfam (%)                  19.1          12.7
+FR3D noncanonical at a disagreement kept, STAR3D (%)                21.9          26.7
+refinement candidates (STAR3D partner closer in both frames)          5548          6218
+
+By family: pairs aligned, disagreement (%), median STAR3D coverage
+family                           default                  stack size 2
+RF00001                 120 / 24.0 / 1.0              120 / 23.8 / 1.0
+RF00002                10 / 27.4 / 0.984             10 / 23.8 / 0.984
+RF00005               272 / 31.3 / 0.986            275 / 31.2 / 0.986
+RF00023                1 / 100.0 / 0.104              3 / 96.5 / 0.193
+RF00029                 1 / 49.4 / 0.836              1 / 49.4 / 0.836
+RF00162                15 / 100.0 / 0.29             15 / 19.9 / 0.978
+RF00169                 2 / 37.2 / 0.986               2 / 83.3 / 0.97
+RF00522                   1 / 66.7 / 1.0                1 / 66.7 / 1.0
+RF00622                    1 / 0.0 / 1.0                 1 / 0.0 / 1.0
+RF01852                 6 / 39.1 / 0.964              6 / 41.2 / 0.947

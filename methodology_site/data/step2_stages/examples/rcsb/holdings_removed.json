@@ -1,0 +1,862 @@
+{
+ "8Q4F": {
+  "rcsb_id": "8Q4F",
+  "rcsb_repository_holdings_removed": {
+   "audit_authors": [
+    "Majumdar, S.",
+    "Parajuli, N.P.",
+    "Ge, X.",
+    "Emmerich, A.",
+    "Sanyal, S."
+   ],
+   "deposit_date": "2023-08-06T00:00:00.000+00:00",
+   "id_codes_replaced_by": [
+    "9MKK"
+   ],
+   "release_date": "2024-08-14T00:00:00.000+00:00",
+   "remove_date": "2026-02-25T00:00:00.000+00:00",
+   "repository_content_types": [
+    "entry PDBML",
+    "entry mmCIF"
+   ],
+   "title": "Structure of arbekacin bound Escherichia coli 70S ribosome"
+  },
+  "rcsb_repository_holdings_removed_audit_author": [
+   {
+    "audit_author": "Majumdar, S.",
+    "ordinal_id": 1
+   },
+   {
+    "audit_author": "Parajuli, N.P.",
+    "ordinal_id": 2
+   },
+   {
+    "audit_author": "Ge, X.",
+    "ordinal_id": 3
+   },
+   {
+    "audit_author": "Emmerich, A.",
+    "ordinal_id": 4
+   },
+   {
+    "audit_author": "Sanyal, S.",
+    "ordinal_id": 5
+   }
+  ],
+  "rcsb_repository_holdings_removed_entry_container_identifiers": {
+   "entry_id": "8Q4F",
+   "rcsb_id": "8Q4F",
+   "update_id": "2026_45"
+  }
+ },
+ "8UIK": {
+  "rcsb_id": "8UIK",
+  "rcsb_repository_holdings_removed": {
+   "audit_authors": [
+    "Wei, Z.",
+    "Yong, X."
+   ],
+   "deposit_date": "2023-10-10T00:00:00.000+00:00",
+   "details": "Obsoleted at the author's request, as the model is outdated and not described in any publication",
+   "release_date": "2025-04-30T00:00:00.000+00:00",
+   "remove_date": "2026-05-13T00:00:00.000+00:00",
+   "repository_content_types": [
+    "entry PDBML",
+    "entry mmCIF"
+   ],
+   "title": "In situ HHT and CHX treated human 80S ribosome with EBP1 (consensus map)"
+  },
+  "rcsb_repository_holdings_removed_audit_author": [
+   {
+    "audit_author": "Wei, Z.",
+    "ordinal_id": 1
+   },
+   {
+    "audit_author": "Yong, X.",
+    "ordinal_id": 2
+   }
+  ],
+  "rcsb_repository_holdings_removed_entry_container_identifiers": {
+   "entry_id": "8UIK",
+   "rcsb_id": "8UIK",
+   "update_id": "2026_45"
+  }
+ },
+ "8UIY": {
+  "rcsb_id": "8UIY",
+  "rcsb_repository_holdings_removed": {
+   "audit_authors": [
+    "Wei, Z.",
+    "Yong, X."
+   ],
+   "deposit_date": "2023-10-10T00:00:00.000+00:00",
+   "id_codes_replaced_by": [
+    "9P6Z"
+   ],
+   "release_date": "2025-04-09T00:00:00.000+00:00",
+   "remove_date": "2025-12-24T00:00:00.000+00:00",
+   "repository_content_types": [
+    "entry PDBML",
+    "entry mmCIF"
+   ],
+   "title": "In situ human P-Z state 80S ribosome"
+  },
+  "rcsb_repository_holdings_removed_audit_author": [
+   {
+    "audit_author": "Wei, Z.",
+    "ordinal_id": 1
+   },
+   {
+    "audit_author": "Yong, X.",
+    "ordinal_id": 2
+   }
+  ],
+  "rcsb_repository_holdings_removed_entry_container_identifiers": {
+   "entry_id": "8UIY",
+   "rcsb_id": "8UIY",
+   "update_id": "2026_45"
+  }
+ },
+ "8UIZ": {
+  "rcsb_id": "8UIZ",
+  "rcsb_repository_holdings_removed": {
+   "audit_authors": [
+    "Wei, Z.",
+    "Yong, X."
+   ],
+   "deposit_date": "2023-10-10T00:00:00.000+00:00",
+   "id_codes_replaced_by": [
+    "9P72"
+   ],
+   "release_date": "2025-04-09T00:00:00.000+00:00",
+   "remove_date": "2025-12-24T00:00:00.000+00:00",
+   "repository_content_types": [
+    "entry PDBML",
+    "entry mmCIF"
+   ],
+   "title": "In situ human P-E state 80S ribosome"
+  },
+  "rcsb_repository_holdings_removed_audit_author": [
+   {
+    "audit_author": "Wei, Z.",
+    "ordinal_id": 1
+   },
+   {
+    "audit_author": "Yong, X.",
+    "ordinal_id": 2
+   }
+  ],
+  "rcsb_repository_holdings_removed_entry_container_identifiers": {
+   "entry_id": "8UIZ",
+   "rcsb_id": "8UIZ",
+   "update_id": "2026_45"
+  }
+ },
+ "8UJ9": {
+  "rcsb_id": "8UJ9",
+  "rcsb_repository_holdings_removed": {
+   "audit_authors": [
+    "Wei, Z.",
+    "Yong, X."
+   ],
+   "deposit_date": "2023-10-11T00:00:00.000+00:00",
+   "id_codes_replaced_by": [
+    "9PKG"
+   ],
+   "release_date": "2025-04-16T00:00:00.000+00:00",
+   "remove_date": "2025-12-24T00:00:00.000+00:00",
+   "repository_content_types": [
+    "entry PDBML",
+    "entry mmCIF"
+   ],
+   "title": "In situ human P state 80S ribosome"
+  },
+  "rcsb_repository_holdings_removed_audit_author": [
+   {
+    "audit_author": "Wei, Z.",
+    "ordinal_id": 1
+   },
+   {
+    "audit_author": "Yong, X.",
+    "ordinal_id": 2
+   }
+  ],
+  "rcsb_repository_holdings_removed_entry_container_identifiers": {
+   "entry_id": "8UJ9",
+   "rcsb_id": "8UJ9",
+   "update_id": "2026_45"
+  }
+ },
+ "8UJB": {
+  "rcsb_id": "8UJB",
+  "rcsb_repository_holdings_removed": {
+   "audit_authors": [
+    "Wei, Z.",
+    "Yong, X."
+   ],
+   "deposit_date": "2023-10-11T00:00:00.000+00:00",
+   "id_codes_replaced_by": [
+    "9PA7"
+   ],
+   "release_date": "2025-04-30T00:00:00.000+00:00",
+   "remove_date": "2025-12-24T00:00:00.000+00:00",
+   "repository_content_types": [
+    "entry PDBML",
+    "entry mmCIF"
+   ],
+   "title": "In situ human 80S ribosome with EBP1 (consensus map)"
+  },
+  "rcsb_repository_holdings_removed_audit_author": [
+   {
+    "audit_author": "Wei, Z.",
+    "ordinal_id": 1
+   },
+   {
+    "audit_author": "Yong, X.",
+    "ordinal_id": 2
+   }
+  ],
+  "rcsb_repository_holdings_removed_entry_container_identifiers": {
+   "entry_id": "8UJB",
+   "rcsb_id": "8UJB",
+   "update_id": "2026_45"
+  }
+ },
+ "8UJC": {
+  "rcsb_id": "8UJC",
+  "rcsb_repository_holdings_removed": {
+   "audit_authors": [
+    "Wei, Z.",
+    "Yong, X."
+   ],
+   "deposit_date": "2023-10-11T00:00:00.000+00:00",
+   "details": "Superseded by new deposition",
+   "id_codes_replaced_by": [
+    "9P9J"
+   ],
+   "release_date": "2025-04-16T00:00:00.000+00:00",
+   "remove_date": "2025-12-24T00:00:00.000+00:00",
+   "repository_content_types": [
+    "entry PDBML",
+    "entry mmCIF"
+   ],
+   "title": "In situ human 60S ribosome"
+  },
+  "rcsb_repository_holdings_removed_audit_author": [
+   {
+    "audit_author": "Wei, Z.",
+    "ordinal_id": 1
+   },
+   {
+    "audit_author": "Yong, X.",
+    "ordinal_id": 2
+   }
+  ],
+  "rcsb_repository_holdings_removed_entry_container_identifiers": {
+   "entry_id": "8UJC",
+   "rcsb_id": "8UJC",
+   "update_id": "2026_45"
+  }
+ },
+ "8UJD": {
+  "rcsb_id": "8UJD",
+  "rcsb_repository_holdings_removed": {
+   "audit_authors": [
+    "Wei, Z.",
+    "Yong, X."
+   ],
+   "deposit_date": "2023-10-11T00:00:00.000+00:00",
+   "details": "Superseded by new deposition",
+   "id_codes_replaced_by": [
+    "9P9K"
+   ],
+   "release_date": "2025-04-16T00:00:00.000+00:00",
+   "remove_date": "2025-12-24T00:00:00.000+00:00",
+   "repository_content_types": [
+    "entry PDBML",
+    "entry mmCIF"
+   ],
+   "title": "In situ human 60S ribosome with eIF6"
+  },
+  "rcsb_repository_holdings_removed_audit_author": [
+   {
+    "audit_author": "Wei, Z.",
+    "ordinal_id": 1
+   },
+   {
+    "audit_author": "Yong, X.",
+    "ordinal_id": 2
+   }
+  ],
+  "rcsb_repository_holdings_removed_entry_container_identifiers": {
+   "entry_id": "8UJD",
+   "rcsb_id": "8UJD",
+   "update_id": "2026_45"
+  }
+ },
+ "8UJJ": {
+  "rcsb_id": "8UJJ",
+  "rcsb_repository_holdings_removed": {
+   "audit_authors": [
+    "Wei, Z.",
+    "Yong, X."
+   ],
+   "deposit_date": "2023-10-11T00:00:00.000+00:00",
+   "details": "Superseded by new deposition",
+   "id_codes_replaced_by": [
+    "8UJJ"
+   ],
+   "release_date": "2025-04-16T00:00:00.000+00:00",
+   "remove_date": "2025-12-24T00:00:00.000+00:00",
+   "repository_content_types": [
+    "entry PDBML",
+    "entry mmCIF"
+   ],
+   "title": "In situ HHT and CHX treated A-P state 80S ribosome"
+  },
+  "rcsb_repository_holdings_removed_audit_author": [
+   {
+    "audit_author": "Wei, Z.",
+    "ordinal_id": 1
+   },
+   {
+    "audit_author": "Yong, X.",
+    "ordinal_id": 2
+   }
+  ],
+  "rcsb_repository_holdings_removed_entry_container_identifiers": {
+   "entry_id": "8UJJ",
+   "rcsb_id": "8UJJ",
+   "update_id": "2026_45"
+  },
+  "rcsb_repository_holdings_superseded": {
+   "id_codes_superseded": [
+    "8UJJ"
+   ]
+  }
+ },
+ "8UJK": {
+  "rcsb_id": "8UJK",
+  "rcsb_repository_holdings_removed": {
+   "audit_authors": [
+    "Wei, Z.",
+    "Yong, X."
+   ],
+   "deposit_date": "2023-10-11T00:00:00.000+00:00",
+   "details": "Superseded by new deposition",
+   "id_codes_replaced_by": [
+    "9P7G"
+   ],
+   "release_date": "2025-04-16T00:00:00.000+00:00",
+   "remove_date": "2025-12-24T00:00:00.000+00:00",
+   "repository_content_types": [
+    "entry PDBML",
+    "entry mmCIF"
+   ],
+   "title": "In situ HHT and CHX treated A-P-Z state 80S ribosome"
+  },
+  "rcsb_repository_holdings_removed_audit_author": [
+   {
+    "audit_author": "Wei, Z.",
+    "ordinal_id": 1
+   },
+   {
+    "audit_author": "Yong, X.",
+    "ordinal_id": 2
+   }
+  ],
+  "rcsb_repository_holdings_removed_entry_container_identifiers": {
+   "entry_id": "8UJK",
+   "rcsb_id": "8UJK",
+   "update_id": "2026_45"
+  }
+ },
+ "8UKB": {
+  "rcsb_id": "8UKB",
+  "rcsb_repository_holdings_removed": {
+   "audit_authors": [
+    "Wei, Z.",
+    "Yong, X."
+   ],
+   "deposit_date": "2023-10-12T00:00:00.000+00:00",
+   "id_codes_replaced_by": [
+    "9PKB"
+   ],
+   "release_date": "2024-11-20T00:00:00.000+00:00",
+   "remove_date": "2026-07-15T00:00:00.000+00:00",
+   "repository_content_types": [
+    "entry PDBML",
+    "entry mmCIF"
+   ],
+   "title": "In situ HHT and CHX treated human hibernating state without E-tRNA 80S ribosome"
+  },
+  "rcsb_repository_holdings_removed_audit_author": [
+   {
+    "audit_author": "Wei, Z.",
+    "ordinal_id": 1
+   },
+   {
+    "audit_author": "Yong, X.",
+    "ordinal_id": 2
+   }
+  ],
+  "rcsb_repository_holdings_removed_entry_container_identifiers": {
+   "entry_id": "8UKB",
+   "rcsb_id": "8UKB",
+   "update_id": "2026_45"
+  }
+ },
+ "9AZC": {
+  "rcsb_id": "9AZC",
+  "rcsb_repository_holdings_removed": {
+   "audit_authors": [
+    "Wei, Z.",
+    "Yong, X."
+   ],
+   "deposit_date": "2024-03-11T00:00:00.000+00:00",
+   "details": "Obsoleted at the author's request, as the model is outdated and not described in any publication",
+   "release_date": "2025-04-30T00:00:00.000+00:00",
+   "remove_date": "2026-05-13T00:00:00.000+00:00",
+   "repository_content_types": [
+    "entry PDBML",
+    "entry mmCIF"
+   ],
+   "title": "In situ human 80S ribosome (Consensus map)"
+  },
+  "rcsb_repository_holdings_removed_audit_author": [
+   {
+    "audit_author": "Wei, Z.",
+    "ordinal_id": 1
+   },
+   {
+    "audit_author": "Yong, X.",
+    "ordinal_id": 2
+   }
+  ],
+  "rcsb_repository_holdings_removed_entry_container_identifiers": {
+   "entry_id": "9AZC",
+   "rcsb_id": "9AZC",
+   "update_id": "2026_45"
+  }
+ },
+ "9AZM": {
+  "rcsb_id": "9AZM",
+  "rcsb_repository_holdings_removed": {
+   "audit_authors": [
+    "Wei, Z.",
+    "Yong, Z."
+   ],
+   "deposit_date": "2024-03-11T00:00:00.000+00:00",
+   "details": "Obsoleted at the author's request, as the model is outdated and not described in any publication",
+   "release_date": "2025-04-30T00:00:00.000+00:00",
+   "remove_date": "2026-05-13T00:00:00.000+00:00",
+   "repository_content_types": [
+    "entry PDBML",
+    "entry mmCIF"
+   ],
+   "title": "In situ human ribosome (Focused on 40S with SERBP1 CTD)"
+  },
+  "rcsb_repository_holdings_removed_audit_author": [
+   {
+    "audit_author": "Wei, Z.",
+    "ordinal_id": 1
+   },
+   {
+    "audit_author": "Yong, Z.",
+    "ordinal_id": 2
+   }
+  ],
+  "rcsb_repository_holdings_removed_entry_container_identifiers": {
+   "entry_id": "9AZM",
+   "rcsb_id": "9AZM",
+   "update_id": "2026_45"
+  }
+ },
+ "9AZN": {
+  "rcsb_id": "9AZN",
+  "rcsb_repository_holdings_removed": {
+   "audit_authors": [
+    "Wei, Z.",
+    "Yong, Z."
+   ],
+   "deposit_date": "2024-03-11T00:00:00.000+00:00",
+   "id_codes_replaced_by": [
+    "9P8H"
+   ],
+   "release_date": "2025-04-30T00:00:00.000+00:00",
+   "remove_date": "2025-12-24T00:00:00.000+00:00",
+   "repository_content_types": [
+    "entry PDBML",
+    "entry mmCIF"
+   ],
+   "title": "In situ human A/P-P/E state 80S ribosome"
+  },
+  "rcsb_repository_holdings_removed_audit_author": [
+   {
+    "audit_author": "Wei, Z.",
+    "ordinal_id": 1
+   },
+   {
+    "audit_author": "Yong, Z.",
+    "ordinal_id": 2
+   }
+  ],
+  "rcsb_repository_holdings_removed_entry_container_identifiers": {
+   "entry_id": "9AZN",
+   "rcsb_id": "9AZN",
+   "update_id": "2026_45"
+  }
+ },
+ "9AZS": {
+  "rcsb_id": "9AZS",
+  "rcsb_repository_holdings_removed": {
+   "audit_authors": [
+    "Wei, Z.",
+    "Yong, X."
+   ],
+   "deposit_date": "2024-03-11T00:00:00.000+00:00",
+   "id_codes_replaced_by": [
+    "9P7K"
+   ],
+   "release_date": "2025-04-30T00:00:00.000+00:00",
+   "remove_date": "2025-12-24T00:00:00.000+00:00",
+   "repository_content_types": [
+    "entry PDBML",
+    "entry mmCIF"
+   ],
+   "title": "In situ human Post-eEF1A-AT-P-E state 80S ribosome"
+  },
+  "rcsb_repository_holdings_removed_audit_author": [
+   {
+    "audit_author": "Wei, Z.",
+    "ordinal_id": 1
+   },
+   {
+    "audit_author": "Yong, X.",
+    "ordinal_id": 2
+   }
+  ],
+  "rcsb_repository_holdings_removed_entry_container_identifiers": {
+   "entry_id": "9AZS",
+   "rcsb_id": "9AZS",
+   "update_id": "2026_45"
+  }
+ },
+ "9B0F": {
+  "rcsb_id": "9B0F",
+  "rcsb_repository_holdings_removed": {
+   "audit_authors": [
+    "Wei, Z.",
+    "Yong, X."
+   ],
+   "deposit_date": "2024-03-12T00:00:00.000+00:00",
+   "id_codes_replaced_by": [
+    "9P7C"
+   ],
+   "release_date": "2025-03-19T00:00:00.000+00:00",
+   "remove_date": "2025-12-24T00:00:00.000+00:00",
+   "repository_content_types": [
+    "entry PDBML",
+    "entry mmCIF"
+   ],
+   "title": "In situ human Hibernating class3 80S ribosome"
+  },
+  "rcsb_repository_holdings_removed_audit_author": [
+   {
+    "audit_author": "Wei, Z.",
+    "ordinal_id": 1
+   },
+   {
+    "audit_author": "Yong, X.",
+    "ordinal_id": 2
+   }
+  ],
+  "rcsb_repository_holdings_removed_entry_container_identifiers": {
+   "entry_id": "9B0F",
+   "rcsb_id": "9B0F",
+   "update_id": "2026_45"
+  }
+ },
+ "9B0G": {
+  "rcsb_id": "9B0G",
+  "rcsb_repository_holdings_removed": {
+   "audit_authors": [
+    "Wei, Z.",
+    "Yong, X."
+   ],
+   "deposit_date": "2024-03-12T00:00:00.000+00:00",
+   "id_codes_replaced_by": [
+    "9P7D"
+   ],
+   "release_date": "2025-03-19T00:00:00.000+00:00",
+   "remove_date": "2025-12-24T00:00:00.000+00:00",
+   "repository_content_types": [
+    "entry PDBML",
+    "entry mmCIF"
+   ],
+   "title": "In situ human Hibernating class4 80S ribosome"
+  },
+  "rcsb_repository_holdings_removed_audit_author": [
+   {
+    "audit_author": "Wei, Z.",
+    "ordinal_id": 1
+   },
+   {
+    "audit_author": "Yong, X.",
+    "ordinal_id": 2
+   }
+  ],
+  "rcsb_repository_holdings_removed_entry_container_identifiers": {
+   "entry_id": "9B0G",
+   "rcsb_id": "9B0G",
+   "update_id": "2026_45"
+  }
+ },
+ "9B0H": {
+  "rcsb_id": "9B0H",
+  "rcsb_repository_holdings_removed": {
+   "audit_authors": [
+    "Wei, Z.",
+    "Yong, X."
+   ],
+   "deposit_date": "2024-03-12T00:00:00.000+00:00",
+   "id_codes_replaced_by": [
+    "9P7E"
+   ],
+   "release_date": "2025-03-19T00:00:00.000+00:00",
+   "remove_date": "2025-12-24T00:00:00.000+00:00",
+   "repository_content_types": [
+    "entry PDBML",
+    "entry mmCIF"
+   ],
+   "title": "In situ human Hibernating class5 80S ribosome"
+  },
+  "rcsb_repository_holdings_removed_audit_author": [
+   {
+    "audit_author": "Wei, Z.",
+    "ordinal_id": 1
+   },
+   {
+    "audit_author": "Yong, X.",
+    "ordinal_id": 2
+   }
+  ],
+  "rcsb_repository_holdings_removed_entry_container_identifiers": {
+   "entry_id": "9B0H",
+   "rcsb_id": "9B0H",
+   "update_id": "2026_45"
+  }
+ },
+ "9B0J": {
+  "rcsb_id": "9B0J",
+  "rcsb_repository_holdings_removed": {
+   "audit_authors": [
+    "Wei, Z.",
+    "Yong, X."
+   ],
+   "deposit_date": "2024-03-12T00:00:00.000+00:00",
+   "details": "Superseded by new deposition",
+   "id_codes_replaced_by": [
+    "9P9H"
+   ],
+   "release_date": "2025-04-30T00:00:00.000+00:00",
+   "remove_date": "2025-12-24T00:00:00.000+00:00",
+   "repository_content_types": [
+    "entry PDBML",
+    "entry mmCIF"
+   ],
+   "title": "In situ human unrotated hibernating with CCDC124 state 80S ribosome"
+  },
+  "rcsb_repository_holdings_removed_audit_author": [
+   {
+    "audit_author": "Wei, Z.",
+    "ordinal_id": 1
+   },
+   {
+    "audit_author": "Yong, X.",
+    "ordinal_id": 2
+   }
+  ],
+  "rcsb_repository_holdings_removed_entry_container_identifiers": {
+   "entry_id": "9B0J",
+   "rcsb_id": "9B0J",
+   "update_id": "2026_45"
+  }
+ },
+ "9B0N": {
+  "rcsb_id": "9B0N",
+  "rcsb_repository_holdings_removed": {
+   "audit_authors": [
+    "Wei, Z.",
+    "Yong, X."
+   ],
+   "deposit_date": "2024-03-12T00:00:00.000+00:00",
+   "id_codes_replaced_by": [
+    "9P7L"
+   ],
+   "release_date": "2025-04-30T00:00:00.000+00:00",
+   "remove_date": "2025-12-24T00:00:00.000+00:00",
+   "repository_content_types": [
+    "entry PDBML",
+    "entry mmCIF"
+   ],
+   "title": "In situ human Post-eEF1A-AT-P state 80S ribosome"
+  },
+  "rcsb_repository_holdings_removed_audit_author": [
+   {
+    "audit_author": "Wei, Z.",
+    "ordinal_id": 1
+   },
+   {
+    "audit_author": "Yong, X.",
+    "ordinal_id": 2
+   }
+  ],
+  "rcsb_repository_holdings_removed_entry_container_identifiers": {
+   "entry_id": "9B0N",
+   "rcsb_id": "9B0N",
+   "update_id": "2026_45"
+  }
+ },
+ "9B0O": {
+  "rcsb_id": "9B0O",
+  "rcsb_repository_holdings_removed": {
+   "audit_authors": [
+    "Wei, Z.",
+    "Yong, X."
+   ],
+   "deposit_date": "2024-03-12T00:00:00.000+00:00",
+   "id_codes_replaced_by": [
+    "9P7N"
+   ],
+   "release_date": "2025-04-30T00:00:00.000+00:00",
+   "remove_date": "2025-12-24T00:00:00.000+00:00",
+   "repository_content_types": [
+    "entry PDBML",
+    "entry mmCIF"
+   ],
+   "title": "In situ human Post-eEF1A-A/T-P-Z state 80S ribosome"
+  },
+  "rcsb_repository_holdings_removed_audit_author": [
+   {
+    "audit_author": "Wei, Z.",
+    "ordinal_id": 1
+   },
+   {
+    "audit_author": "Yong, X.",
+    "ordinal_id": 2
+   }
+  ],
+  "rcsb_repository_holdings_removed_entry_container_identifiers": {
+   "entry_id": "9B0O",
+   "rcsb_id": "9B0O",
+   "update_id": "2026_45"
+  }
+ },
+ "9B0R": {
+  "rcsb_id": "9B0R",
+  "rcsb_repository_holdings_removed": {
+   "audit_authors": [
+    "Wei, Z.",
+    "Yong, X."
+   ],
+   "deposit_date": "2024-03-12T00:00:00.000+00:00",
+   "id_codes_replaced_by": [
+    "9P7A"
+   ],
+   "release_date": "2025-03-19T00:00:00.000+00:00",
+   "remove_date": "2025-12-24T00:00:00.000+00:00",
+   "repository_content_types": [
+    "entry PDBML",
+    "entry mmCIF"
+   ],
+   "title": "In situ human hibernating class2 80S ribosome"
+  },
+  "rcsb_repository_holdings_removed_audit_author": [
+   {
+    "audit_author": "Wei, Z.",
+    "ordinal_id": 1
+   },
+   {
+    "audit_author": "Yong, X.",
+    "ordinal_id": 2
+   }
+  ],
+  "rcsb_repository_holdings_removed_entry_container_identifiers": {
+   "entry_id": "9B0R",
+   "rcsb_id": "9B0R",
+   "update_id": "2026_45"
+  }
+ },
+ "9B0W": {
+  "rcsb_id": "9B0W",
+  "rcsb_repository_holdings_removed": {
+   "audit_authors": [
+    "Wei, Z.",
+    "Yong, Z."
+   ],
+   "deposit_date": "2024-03-12T00:00:00.000+00:00",
+   "id_codes_replaced_by": [
+    "9P73"
+   ],
+   "release_date": "2025-04-30T00:00:00.000+00:00",
+   "remove_date": "2025-12-24T00:00:00.000+00:00",
+   "repository_content_types": [
+    "entry PDBML",
+    "entry mmCIF"
+   ],
+   "title": "In situ human eEF2-A/P-P/E state 80S ribosome"
+  },
+  "rcsb_repository_holdings_removed_audit_author": [
+   {
+    "audit_author": "Wei, Z.",
+    "ordinal_id": 1
+   },
+   {
+    "audit_author": "Yong, Z.",
+    "ordinal_id": 2
+   }
+  ],
+  "rcsb_repository_holdings_removed_entry_container_identifiers": {
+   "entry_id": "9B0W",
+   "rcsb_id": "9B0W",
+   "update_id": "2026_45"
+  }
+ },
+ "9B11": {
+  "rcsb_id": "9B11",
+  "rcsb_repository_holdings_removed": {
+   "audit_authors": [
+    "Wei, Z.",
+    "Yong, X."
+   ],
+   "deposit_date": "2024-03-12T00:00:00.000+00:00",
+   "details": "Superseded by new deposition",
+   "id_codes_replaced_by": [
+    "9P9I"
+   ],
+   "release_date": "2025-04-30T00:00:00.000+00:00",
+   "remove_date": "2025-12-24T00:00:00.000+00:00",
+   "repository_content_types": [
+    "entry PDBML",
+    "entry mmCIF"
+   ],
+   "title": "In situ human unrotated hibernating without CCDC124 state 80S ribosome"
+  },
+  "rcsb_repository_holdings_removed_audit_author": [
+   {
+    "audit_author": "Wei, Z.",
+    "ordinal_id": 1
+   },
+   {
+    "audit_author": "Yong, X.",
+    "ordinal_id": 2
+   }
+  ],
+  "rcsb_repository_holdings_removed_entry_container_identifiers": {
+   "entry_id": "9B11",
+   "rcsb_id": "9B11",
+   "update_id": "2026_45"
+  }
+ }
+}

@@ -1,0 +1,55 @@
+#STAR3d alignment for rf00005_8qcq_wl_1_74_w and rf00005_9hcg_bu_1_68_B (2026/12/01 06:36:21)
+############
+#Parameters#
+############
+#RMSD cutoff: 4.0A
+#Minimum stack size: 3
+#Gap open penalty: -5.0
+#Gap extension penalty: -2.0
+#Match score: 3.0
+#Mismatch score: 0.0
+#########
+#Results#
+#########
+#Aligned nucleotide: 39
+#Alignment RMSD: 2.63A
+#Nucleotide mapping:
+w:8<->B:8
+w:9<->B:9
+w:10<->B:10
+w:11<->B:11
+w:12<->B:12
+w:13<->B:13
+w:14<->B:14
+w:15<->B:15
+w:16<->B:16
+w:23<->B:21
+w:24<->B:22
+w:25<->B:23
+w:26<->B:24
+w:27<->B:25
+w:28<->B:26
+w:29<->B:27
+w:30<->B:28
+w:31<->B:29
+w:32<->B:30
+w:33<->B:31
+w:34<->B:32
+w:35<->B:33
+w:36<->B:34
+w:37<->B:35
+w:38<->B:36
+w:39<->B:37
+w:40<->B:38
+w:41<->B:39
+w:42<->B:40
+w:43<->B:41
+w:44<->B:42
+w:45<->B:43
+w:46<->B:44
+w:47<->B:45
+w:48<->B:46
+w:49<->B:47
+w:60<->B:48
+w:61<->B:50
+w:62<->B:51

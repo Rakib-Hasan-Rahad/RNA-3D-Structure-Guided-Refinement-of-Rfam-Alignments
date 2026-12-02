@@ -1,0 +1,37 @@
+#STAR3d alignment for ff00005_7o7y_autu_1_73_A and ff00005_9hcg_bu_1_68_B (2026/12/01 06:35:53)
+############
+#Parameters#
+############
+#RMSD cutoff: 4.0A
+#Minimum stack size: 3
+#Gap open penalty: -5.0
+#Gap extension penalty: -2.0
+#Match score: 3.0
+#Mismatch score: 0.0
+#########
+#Results#
+#########
+#Aligned nucleotide: 21
+#Alignment RMSD: 1.92A
+#Nucleotide mapping:
+A:6<->B:24
+A:7<->B:25
+A:49<->B:26
+A:50<->B:27
+A:51<->B:28
+A:52<->B:29
+A:53<->B:30
+A:54<->B:31
+A:55<->B:32
+A:56<->B:33
+A:57<->B:34
+A:58<->B:35
+A:59<->B:36
+A:60<->B:37
+A:61<->B:38
+A:62<->B:39
+A:63<->B:40
+A:64<->B:41
+A:65<->B:42
+A:66<->B:43
+A:67<->B:44

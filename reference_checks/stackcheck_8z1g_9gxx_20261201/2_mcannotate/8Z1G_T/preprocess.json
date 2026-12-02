@@ -1,0 +1,21 @@
+{
+ "elapsed_s": 0.69,
+ "identity": {
+  "chain": "T",
+  "input_sha256": "817bbfe5a15b5b529f3a9e47991457adef8d3b04a6646874d5a37b24c7231bc1",
+  "jar": "e03ff7bcd7a6b88e91af049cf1ca591ec39fb3d06a796466fb1291f038a58618",
+  "java": "/usr/lib/jvm/jre-1.8.0-openjdk/bin/java",
+  "mca": "285b89a65916133ae49c56db440dfbe38227fc648805cc759d8e37be418b0139",
+  "rpk": "0ca3afc1ec2bc9935ec273bf86cf03346efda4a50da33c90682db353e2c0f316"
+ },
+ "intermediates": {
+  "rf00005_8z1g_tu_1_66.mca": "dee60437a6d0a53b1e388c30911570dee492aca07ae75dc8bc0d11367d51afc7",
+  "rf00005_8z1g_tu_1_66_T.ct": "2cbfc0c056747a9d9effa195be3c76d841503ad920414162594ac43032cad7d3",
+  "rf00005_8z1g_tu_1_66_T.npk.ct": "bc385d9f795160434cbed25758bd0619394690170683392f476d0dc5a6dc806b"
+ },
+ "key": "rf00005_8z1g_tu_1_66__T__817bbfe5a15b",
+ "max_rss_kb": 63892,
+ "problems": [],
+ "status": "ok",
+ "utc": "2026-11-13T10:02:02Z"
+}

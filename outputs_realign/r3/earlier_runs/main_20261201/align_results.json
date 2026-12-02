@@ -1,0 +1,2946 @@
+[
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_8hku_Au5dSu_6_120__vs__rf00001_9cai_Au7d_1_119",
+"rc": 0,
+"elapsed": 0.89,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_8hku_Au5dSu_6_120__vs__rf00001_8azw_Cu_1_119",
+"rc": 0,
+"elapsed": 0.88,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_8hku_Au5dSu_6_120__vs__rf00001_9g6j_3d_1_121",
+"rc": 0,
+"elapsed": 0.89,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_8hku_Au5dSu_6_120__vs__rf00001_8a3d_Bu_1_119",
+"rc": 0,
+"elapsed": 0.85,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_8hku_Au5dSu_6_120__vs__rf00001_9axu_3d_7_125",
+"rc": 0,
+"elapsed": 0.64,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_8hku_Au5dSu_6_120__vs__rf00001_9j1m_Bu_2_114",
+"rc": 0,
+"elapsed": 0.87,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_8hku_Au5dSu_6_120__vs__rf00001_9n5t_Bu_3_116",
+"rc": 0,
+"elapsed": 0.84,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_8hku_Au5dSu_6_120__vs__rf00001_6s0x_Bu_1_115",
+"rc": 0,
+"elapsed": 0.83,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_8hku_Au5dSu_6_120__vs__rf00001_6tnn_Vu_1_116",
+"rc": 0,
+"elapsed": 0.83,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_8fmw_AuBu_2_111__vs__rf00001_9cai_Au7d_1_119",
+"rc": 0,
+"elapsed": 0.84,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_8fmw_AuBu_2_111__vs__rf00001_8azw_Cu_1_119",
+"rc": 0,
+"elapsed": 0.93,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_8fmw_AuBu_2_111__vs__rf00001_9g6j_3d_1_121",
+"rc": 0,
+"elapsed": 0.86,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_8fmw_AuBu_2_111__vs__rf00001_8a3d_Bu_1_119",
+"rc": 0,
+"elapsed": 0.69,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_8fmw_AuBu_2_111__vs__rf00001_9axu_3d_7_125",
+"rc": 0,
+"elapsed": 0.66,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_8fmw_AuBu_2_111__vs__rf00001_9j1m_Bu_2_114",
+"rc": 0,
+"elapsed": 0.8,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_8fmw_AuBu_2_111__vs__rf00001_9n5t_Bu_3_116",
+"rc": 0,
+"elapsed": 0.76,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_8fmw_AuBu_2_111__vs__rf00001_6s0x_Bu_1_115",
+"rc": 0,
+"elapsed": 0.78,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_8fmw_AuBu_2_111__vs__rf00001_6tnn_Vu_1_116",
+"rc": 0,
+"elapsed": 0.73,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_6xu8_Au7d_1_119__vs__rf00001_9cai_Au7d_1_119",
+"rc": 0,
+"elapsed": 0.88,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_6xu8_Au7d_1_119__vs__rf00001_8azw_Cu_1_119",
+"rc": 0,
+"elapsed": 0.79,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_6xu8_Au7d_1_119__vs__rf00001_9g6j_3d_1_121",
+"rc": 0,
+"elapsed": 0.77,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_6xu8_Au7d_1_119__vs__rf00001_8a3d_Bu_1_119",
+"rc": 0,
+"elapsed": 0.78,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_6xu8_Au7d_1_119__vs__rf00001_9axu_3d_7_125",
+"rc": 0,
+"elapsed": 0.63,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_6xu8_Au7d_1_119__vs__rf00001_9j1m_Bu_2_114",
+"rc": 0,
+"elapsed": 0.85,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_6xu8_Au7d_1_119__vs__rf00001_9n5t_Bu_3_116",
+"rc": 0,
+"elapsed": 0.83,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_6xu8_Au7d_1_119__vs__rf00001_4v8p_Bu3d_5_114",
+"rc": 0,
+"elapsed": 0.81,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_6xu8_Au7d_1_119__vs__rf00001_6s0x_Bu_1_115",
+"rc": 0,
+"elapsed": 0.71,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_6xu8_Au7d_1_119__vs__rf00001_6tnn_Vu_1_116",
+"rc": 0,
+"elapsed": 0.73,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_7oyc_7d1d_1_119__vs__rf00001_8azw_Cu_1_119",
+"rc": 0,
+"elapsed": 0.93,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_7oyc_7d1d_1_119__vs__rf00001_9g6j_3d_1_121",
+"rc": 0,
+"elapsed": 0.86,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_7oyc_7d1d_1_119__vs__rf00001_8a3d_Bu_1_119",
+"rc": 0,
+"elapsed": 0.67,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_7oyc_7d1d_1_119__vs__rf00001_9axu_3d_7_125",
+"rc": 0,
+"elapsed": 0.88,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_7oyc_7d1d_1_119__vs__rf00001_6s0x_Bu_1_115",
+"rc": 0,
+"elapsed": 0.87,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_7oyc_7d1d_1_119__vs__rf00001_6tnn_Vu_1_116",
+"rc": 0,
+"elapsed": 0.65,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_6zj3_LuOu_1_119__vs__rf00001_9cai_Au7d_1_119",
+"rc": 0,
+"elapsed": 0.89,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_6zj3_LuOu_1_119__vs__rf00001_8azw_Cu_1_119",
+"rc": 0,
+"elapsed": 0.87,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_6zj3_LuOu_1_119__vs__rf00001_9g6j_3d_1_121",
+"rc": 0,
+"elapsed": 0.92,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_6zj3_LuOu_1_119__vs__rf00001_8a3d_Bu_1_119",
+"rc": 0,
+"elapsed": 0.93,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_6zj3_LuOu_1_119__vs__rf00001_9axu_3d_7_125",
+"rc": 0,
+"elapsed": 0.7,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_6zj3_LuOu_1_119__vs__rf00001_9j1m_Bu_2_114",
+"rc": 0,
+"elapsed": 0.79,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_6zj3_LuOu_1_119__vs__rf00001_9n5t_Bu_3_116",
+"rc": 0,
+"elapsed": 0.7,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_6zj3_LuOu_1_119__vs__rf00001_6s0x_Bu_1_115",
+"rc": 0,
+"elapsed": 0.66,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_6zj3_LuOu_1_119__vs__rf00001_6tnn_Vu_1_116",
+"rc": 0,
+"elapsed": 0.73,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_9cai_Au7d_1_119__vs__rf00001_8azw_Cu_1_119",
+"rc": 0,
+"elapsed": 0.8,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_9cai_Au7d_1_119__vs__rf00001_9g6j_3d_1_121",
+"rc": 0,
+"elapsed": 0.83,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_9cai_Au7d_1_119__vs__rf00001_8a3d_Bu_1_119",
+"rc": 0,
+"elapsed": 0.84,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_9cai_Au7d_1_119__vs__rf00001_9axu_3d_7_125",
+"rc": 0,
+"elapsed": 0.76,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_9cai_Au7d_1_119__vs__rf00001_9n5t_Bu_3_116",
+"rc": 0,
+"elapsed": 0.89,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_9cai_Au7d_1_119__vs__rf00001_4v8p_Bu3d_5_114",
+"rc": 0,
+"elapsed": 0.91,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_9cai_Au7d_1_119__vs__rf00001_6s0x_Bu_1_115",
+"rc": 0,
+"elapsed": 0.91,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_9cai_Au7d_1_119__vs__rf00001_6tnn_Vu_1_116",
+"rc": 0,
+"elapsed": 0.96,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_8azw_Cu_1_119__vs__rf00001_1yhq_9d_4_120",
+"rc": 0,
+"elapsed": 0.76,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_8azw_Cu_1_119__vs__rf00001_8a3d_Bu_1_119",
+"rc": 0,
+"elapsed": 0.94,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_8azw_Cu_1_119__vs__rf00001_4v8p_Bu3d_5_114",
+"rc": 0,
+"elapsed": 0.87,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_8azw_Cu_1_119__vs__rf00001_6s0x_Bu_1_115",
+"rc": 0,
+"elapsed": 0.9,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_8azw_Cu_1_119__vs__rf00001_6tnn_Vu_1_116",
+"rc": 0,
+"elapsed": 0.83,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_1yhq_9d_4_120__vs__rf00001_9g6j_3d_1_121",
+"rc": 0,
+"elapsed": 0.88,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_1yhq_9d_4_120__vs__rf00001_8a3d_Bu_1_119",
+"rc": 0,
+"elapsed": 0.87,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_1yhq_9d_4_120__vs__rf00001_9axu_3d_7_125",
+"rc": 0,
+"elapsed": 0.74,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_1yhq_9d_4_120__vs__rf00001_6s0x_Bu_1_115",
+"rc": 0,
+"elapsed": 0.76,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_1yhq_9d_4_120__vs__rf00001_6tnn_Vu_1_116",
+"rc": 0,
+"elapsed": 0.88,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_9g6j_3d_1_121__vs__rf00001_8a3d_Bu_1_119",
+"rc": 0,
+"elapsed": 0.87,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_9g6j_3d_1_121__vs__rf00001_9j1m_Bu_2_114",
+"rc": 0,
+"elapsed": 0.82,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_9g6j_3d_1_121__vs__rf00001_4v8p_Bu3d_5_114",
+"rc": 0,
+"elapsed": 0.85,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_9g6j_3d_1_121__vs__rf00001_6s0x_Bu_1_115",
+"rc": 0,
+"elapsed": 0.53,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_9g6j_3d_1_121__vs__rf00001_6tnn_Vu_1_116",
+"rc": 0,
+"elapsed": 0.51,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_8a3d_Bu_1_119__vs__rf00001_9axu_3d_7_125",
+"rc": 0,
+"elapsed": 0.51,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_8a3d_Bu_1_119__vs__rf00001_9j1m_Bu_2_114",
+"rc": 0,
+"elapsed": 0.52,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_8a3d_Bu_1_119__vs__rf00001_9n5t_Bu_3_116",
+"rc": 0,
+"elapsed": 0.54,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_8a3d_Bu_1_119__vs__rf00001_4v8p_Bu3d_5_114",
+"rc": 0,
+"elapsed": 0.6,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_8a3d_Bu_1_119__vs__rf00001_6s0x_Bu_1_115",
+"rc": 0,
+"elapsed": 0.58,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_8a3d_Bu_1_119__vs__rf00001_6tnn_Vu_1_116",
+"rc": 0,
+"elapsed": 0.6,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_9axu_3d_7_125__vs__rf00001_4v8p_Bu3d_5_114",
+"rc": 0,
+"elapsed": 0.56,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_9axu_3d_7_125__vs__rf00001_6s0x_Bu_1_115",
+"rc": 0,
+"elapsed": 0.61,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_9axu_3d_7_125__vs__rf00001_6tnn_Vu_1_116",
+"rc": 0,
+"elapsed": 0.51,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_9j1m_Bu_2_114__vs__rf00001_4v8p_Bu3d_5_114",
+"rc": 0,
+"elapsed": 0.6,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_9j1m_Bu_2_114__vs__rf00001_6s0x_Bu_1_115",
+"rc": 0,
+"elapsed": 0.51,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_9j1m_Bu_2_114__vs__rf00001_6tnn_Vu_1_116",
+"rc": 0,
+"elapsed": 0.52,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_9n5t_Bu_3_116__vs__rf00001_4v8p_Bu3d_5_114",
+"rc": 0,
+"elapsed": 0.57,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_9n5t_Bu_3_116__vs__rf00001_6s0x_Bu_1_115",
+"rc": 0,
+"elapsed": 0.76,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_9n5t_Bu_3_116__vs__rf00001_6tnn_Vu_1_116",
+"rc": 0,
+"elapsed": 0.77,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_4v8p_Bu3d_5_114__vs__rf00001_6s0x_Bu_1_115",
+"rc": 0,
+"elapsed": 0.81,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_4v8p_Bu3d_5_114__vs__rf00001_6tnn_Vu_1_116",
+"rc": 0,
+"elapsed": 0.83,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00001__rf00001_6s0x_Bu_1_115__vs__rf00001_6tnn_Vu_1_116",
+"rc": 0,
+"elapsed": 0.76,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00002__rf00002_4v8m_BuCu_1_169__vs__rf00002_6xu8_Au8d_1_123",
+"rc": 0,
+"elapsed": 0.78,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00002__rf00002_4v8m_BuCu_1_169__vs__rf00002_8ip8_SuBu_2_157",
+"rc": 0,
+"elapsed": 0.75,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00002__rf00002_4v8m_BuCu_1_169__vs__rf00002_8yoo_Lu8d_2_154",
+"rc": 0,
+"elapsed": 0.74,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00002__rf00002_6xu8_Au8d_1_123__vs__rf00002_8ip8_SuBu_2_157",
+"rc": 0,
+"elapsed": 0.68,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00002__rf00002_6xu8_Au8d_1_123__vs__rf00002_8yoo_Lu8d_2_154",
+"rc": 0,
+"elapsed": 0.61,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00002__rf00002_8ip8_SuBu_2_157__vs__rf00002_8yoo_Lu8d_2_154",
+"rc": 0,
+"elapsed": 0.7,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8k2c_CuCu_1_72__vs__rf00005_5o2r_xl_1_74",
+"rc": 0,
+"elapsed": 0.54,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_9h4n_nl2d_1_72__vs__rf00005_6zm6_Bu_1_69",
+"rc": 0,
+"elapsed": 0.67,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8k2c_CuCu_1_72__vs__rf00005_8qoa_Yu_1_74",
+"rc": 0,
+"elapsed": 0.62,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8k2c_CuCu_1_72__vs__rf00005_7z20_vl_1_74",
+"rc": 0,
+"elapsed": 0.54,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_9h4n_nl2d_1_72__vs__rf00005_5ccb_Nu_2_74",
+"rc": 0,
+"elapsed": 0.53,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8k2c_CuCu_1_72__vs__rf00005_6pom_Bu_1_72",
+"rc": 0,
+"elapsed": 0.53,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8k2c_CuCu_1_72__vs__rf00005_6xir_AuXu_1_73",
+"rc": 0,
+"elapsed": 0.49,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8k2c_CuCu_1_72__vs__rf00005_8b2l_Wu2d_1_73",
+"rc": 0,
+"elapsed": 0.57,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_9h4n_nl2d_1_72__vs__rf00005_9kzu_zlyl_1_72",
+"rc": 0,
+"elapsed": 0.53,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8k2c_CuCu_1_72__vs__rf00005_8asw_Xu_1_73",
+"rc": 0,
+"elapsed": 0.48,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8k2c_CuCu_1_72__vs__rf00005_8qbt_7d_1_73",
+"rc": 0,
+"elapsed": 0.49,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8k2c_CuCu_1_72__vs__rf00005_6tnu_ml_1_73",
+"rc": 0,
+"elapsed": 0.47,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_9h4n_nl2d_1_72__vs__rf00005_8z1g_Tu_1_66",
+"rc": 0,
+"elapsed": 0.56,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8k2c_CuCu_1_72__vs__rf00005_7o5b_Uu_1_74",
+"rc": 0,
+"elapsed": 0.51,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8k2c_CuCu_1_72__vs__rf00005_6k0b_Uu_1_82",
+"rc": 0,
+"elapsed": 0.52,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_9h4n_nl2d_1_72__vs__rf00005_7lj3_Au_1_72",
+"rc": 0,
+"elapsed": 0.49,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8k2c_CuCu_1_72__vs__rf00005_4v7e_Auel_1_72",
+"rc": 0,
+"elapsed": 0.54,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8k2c_CuCu_1_72__vs__rf00005_9hm0_tl_1_73",
+"rc": 0,
+"elapsed": 0.28,
+"has_aln": false,
+"no_similar_stacks": true
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_9h4n_nl2d_1_72__vs__rf00005_6zm6_wl_1_65",
+"rc": 0,
+"elapsed": 0.56,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8k2c_CuCu_1_72__vs__rf00005_7r81_tl1d_1_73",
+"rc": 0,
+"elapsed": 0.54,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_5o2r_xl_1_74__vs__rf00005_6zm6_Bu_1_69",
+"rc": 0,
+"elapsed": 0.55,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_5o2r_xl_1_74__vs__rf00005_5ccb_Nu_2_74",
+"rc": 0,
+"elapsed": 0.53,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_5o2r_xl_1_74__vs__rf00005_6xir_AuXu_1_73",
+"rc": 0,
+"elapsed": 0.5,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_5o2r_xl_1_74__vs__rf00005_8b2l_Wu2d_1_73",
+"rc": 0,
+"elapsed": 0.57,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_5o2r_xl_1_74__vs__rf00005_9kzu_zlyl_1_72",
+"rc": 0,
+"elapsed": 0.53,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_5o2r_xl_1_74__vs__rf00005_6tnu_ml_1_73",
+"rc": 0,
+"elapsed": 0.56,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_5o2r_xl_1_74__vs__rf00005_7lj3_Au_1_72",
+"rc": 0,
+"elapsed": 0.53,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_5o2r_xl_1_74__vs__rf00005_4v7e_Auel_1_72",
+"rc": 0,
+"elapsed": 0.51,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_5o2r_xl_1_74__vs__rf00005_9hm0_tl_1_73",
+"rc": 0,
+"elapsed": 0.29,
+"has_aln": false,
+"no_similar_stacks": true
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_5o2r_xl_1_74__vs__rf00005_6zm6_wl_1_65",
+"rc": 0,
+"elapsed": 0.53,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_5o2r_xl_1_74__vs__rf00005_7r81_tl1d_1_73",
+"rc": 0,
+"elapsed": 0.51,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_9lpc_Cu_1_73__vs__rf00005_6zm6_Bu_1_69",
+"rc": 0,
+"elapsed": 0.56,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_9lpc_Cu_1_73__vs__rf00005_5ccb_Nu_2_74",
+"rc": 0,
+"elapsed": 0.6,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_9lpc_Cu_1_73__vs__rf00005_6xir_AuXu_1_73",
+"rc": 0,
+"elapsed": 0.5,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_9lpc_Cu_1_73__vs__rf00005_8b2l_Wu2d_1_73",
+"rc": 0,
+"elapsed": 0.52,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_9lpc_Cu_1_73__vs__rf00005_9kzu_zlyl_1_72",
+"rc": 0,
+"elapsed": 0.5,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_9lpc_Cu_1_73__vs__rf00005_6tnu_ml_1_73",
+"rc": 0,
+"elapsed": 0.51,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_9lpc_Cu_1_73__vs__rf00005_7lj3_Au_1_72",
+"rc": 0,
+"elapsed": 0.5,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_9lpc_Cu_1_73__vs__rf00005_4v7e_Auel_1_72",
+"rc": 0,
+"elapsed": 0.47,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_9hm0_tl_1_73__vs__rf00005_9lpc_Cu_1_73",
+"rc": 0,
+"elapsed": 0.3,
+"has_aln": false,
+"no_similar_stacks": true
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_9lpc_Cu_1_73__vs__rf00005_6zm6_wl_1_65",
+"rc": 0,
+"elapsed": 0.49,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_9lpc_Cu_1_73__vs__rf00005_7r81_tl1d_1_73",
+"rc": 0,
+"elapsed": 0.48,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6zm6_Bu_1_69__vs__rf00005_8uxb_5d_1_74",
+"rc": 0,
+"elapsed": 0.51,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6zm6_Bu_1_69__vs__rf00005_8qoa_Yu_1_74",
+"rc": 0,
+"elapsed": 0.46,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6zm6_Bu_1_69__vs__rf00005_8qcq_wl_1_74",
+"rc": 0,
+"elapsed": 0.48,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6zm6_Bu_1_69__vs__rf00005_7z20_vl_1_74",
+"rc": 0,
+"elapsed": 0.47,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6zm6_Bu_1_69__vs__rf00005_6pom_Bu_1_72",
+"rc": 0,
+"elapsed": 0.49,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6zm6_Bu_1_69__vs__rf00005_6xir_AuXu_1_73",
+"rc": 0,
+"elapsed": 0.46,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6zm6_Bu_1_69__vs__rf00005_8b2l_Wu2d_1_73",
+"rc": 0,
+"elapsed": 0.49,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6zm6_Bu_1_69__vs__rf00005_8asw_Xu_1_73",
+"rc": 0,
+"elapsed": 0.46,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6zm6_Bu_1_69__vs__rf00005_7aqc_Tu_1_73",
+"rc": 0,
+"elapsed": 0.47,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6zm6_Bu_1_69__vs__rf00005_8qbt_7d_1_73",
+"rc": 0,
+"elapsed": 0.44,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6zm6_Bu_1_69__vs__rf00005_6tnu_ml_1_73",
+"rc": 0,
+"elapsed": 0.44,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6zm6_Bu_1_69__vs__rf00005_7eqj_Au_1_73",
+"rc": 0,
+"elapsed": 0.54,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6zm6_Bu_1_69__vs__rf00005_7o5b_Uu_1_74",
+"rc": 0,
+"elapsed": 0.51,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6zm6_Bu_1_69__vs__rf00005_6k0b_Uu_1_82",
+"rc": 0,
+"elapsed": 0.55,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6zm6_Bu_1_69__vs__rf00005_4v7e_Auel_1_72",
+"rc": 0,
+"elapsed": 0.5,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6zm6_Bu_1_69__vs__rf00005_6t7t_6d_1_73",
+"rc": 0,
+"elapsed": 0.5,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6zm6_Bu_1_69__vs__rf00005_9hm0_tl_1_73",
+"rc": 0,
+"elapsed": 0.28,
+"has_aln": false,
+"no_similar_stacks": true
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6zm6_Bu_1_69__vs__rf00005_7r81_tl1d_1_73",
+"rc": 0,
+"elapsed": 0.5,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8uxb_5d_1_74__vs__rf00005_5ccb_Nu_2_74",
+"rc": 0,
+"elapsed": 0.53,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8uxb_5d_1_74__vs__rf00005_6pom_Bu_1_72",
+"rc": 0,
+"elapsed": 0.56,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8uxb_5d_1_74__vs__rf00005_6xir_AuXu_1_73",
+"rc": 0,
+"elapsed": 0.51,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8uxb_5d_1_74__vs__rf00005_8b2l_Wu2d_1_73",
+"rc": 0,
+"elapsed": 0.55,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8uxb_5d_1_74__vs__rf00005_9kzu_zlyl_1_72",
+"rc": 0,
+"elapsed": 0.49,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8uxb_5d_1_74__vs__rf00005_8asw_Xu_1_73",
+"rc": 0,
+"elapsed": 0.6,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8uxb_5d_1_74__vs__rf00005_6tnu_ml_1_73",
+"rc": 0,
+"elapsed": 0.59,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8uxb_5d_1_74__vs__rf00005_8z1g_Tu_1_66",
+"rc": 0,
+"elapsed": 0.66,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8uxb_5d_1_74__vs__rf00005_7o5b_Uu_1_74",
+"rc": 0,
+"elapsed": 0.55,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8uxb_5d_1_74__vs__rf00005_7lj3_Au_1_72",
+"rc": 0,
+"elapsed": 0.56,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8uxb_5d_1_74__vs__rf00005_4v7e_Auel_1_72",
+"rc": 0,
+"elapsed": 0.54,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8uxb_5d_1_74__vs__rf00005_6t7t_6d_1_73",
+"rc": 0,
+"elapsed": 0.59,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8uxb_5d_1_74__vs__rf00005_9hm0_tl_1_73",
+"rc": 0,
+"elapsed": 0.28,
+"has_aln": false,
+"no_similar_stacks": true
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8uxb_5d_1_74__vs__rf00005_6zm6_wl_1_65",
+"rc": 0,
+"elapsed": 0.51,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8uxb_5d_1_74__vs__rf00005_7r81_tl1d_1_73",
+"rc": 0,
+"elapsed": 0.47,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qoa_Yu_1_74__vs__rf00005_8qcq_wl_1_74",
+"rc": 0,
+"elapsed": 0.49,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qoa_Yu_1_74__vs__rf00005_5ccb_Nu_2_74",
+"rc": 0,
+"elapsed": 0.56,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qoa_Yu_1_74__vs__rf00005_6pom_Bu_1_72",
+"rc": 0,
+"elapsed": 0.53,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qoa_Yu_1_74__vs__rf00005_6xir_AuXu_1_73",
+"rc": 0,
+"elapsed": 0.51,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qoa_Yu_1_74__vs__rf00005_8b2l_Wu2d_1_73",
+"rc": 0,
+"elapsed": 0.62,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qoa_Yu_1_74__vs__rf00005_9kzu_zlyl_1_72",
+"rc": 0,
+"elapsed": 0.61,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qoa_Yu_1_74__vs__rf00005_8asw_Xu_1_73",
+"rc": 0,
+"elapsed": 0.55,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qoa_Yu_1_74__vs__rf00005_7aqc_Tu_1_73",
+"rc": 0,
+"elapsed": 0.63,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qoa_Yu_1_74__vs__rf00005_6tnu_ml_1_73",
+"rc": 0,
+"elapsed": 0.58,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qoa_Yu_1_74__vs__rf00005_8z1g_Tu_1_66",
+"rc": 0,
+"elapsed": 0.58,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qoa_Yu_1_74__vs__rf00005_7o5b_Uu_1_74",
+"rc": 0,
+"elapsed": 0.6,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qoa_Yu_1_74__vs__rf00005_7lj3_Au_1_72",
+"rc": 0,
+"elapsed": 0.56,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qoa_Yu_1_74__vs__rf00005_4v7e_Auel_1_72",
+"rc": 0,
+"elapsed": 0.54,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qoa_Yu_1_74__vs__rf00005_6t7t_6d_1_73",
+"rc": 0,
+"elapsed": 0.59,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qoa_Yu_1_74__vs__rf00005_9hm0_tl_1_73",
+"rc": 0,
+"elapsed": 0.32,
+"has_aln": false,
+"no_similar_stacks": true
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qoa_Yu_1_74__vs__rf00005_6zm6_wl_1_65",
+"rc": 0,
+"elapsed": 0.56,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qoa_Yu_1_74__vs__rf00005_7r81_tl1d_1_73",
+"rc": 0,
+"elapsed": 0.62,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qcq_wl_1_74__vs__rf00005_5ccb_Nu_2_74",
+"rc": 0,
+"elapsed": 0.63,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qcq_wl_1_74__vs__rf00005_6xir_AuXu_1_73",
+"rc": 0,
+"elapsed": 0.59,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qcq_wl_1_74__vs__rf00005_8b2l_Wu2d_1_73",
+"rc": 0,
+"elapsed": 0.58,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qcq_wl_1_74__vs__rf00005_9kzu_zlyl_1_72",
+"rc": 0,
+"elapsed": 0.6,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qcq_wl_1_74__vs__rf00005_8qbt_7d_1_73",
+"rc": 0,
+"elapsed": 0.56,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qcq_wl_1_74__vs__rf00005_6tnu_ml_1_73",
+"rc": 0,
+"elapsed": 0.57,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qcq_wl_1_74__vs__rf00005_7lj3_Au_1_72",
+"rc": 0,
+"elapsed": 0.57,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qcq_wl_1_74__vs__rf00005_4v7e_Auel_1_72",
+"rc": 0,
+"elapsed": 0.59,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qcq_wl_1_74__vs__rf00005_9hm0_tl_1_73",
+"rc": 0,
+"elapsed": 0.31,
+"has_aln": false,
+"no_similar_stacks": true
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qcq_wl_1_74__vs__rf00005_6zm6_wl_1_65",
+"rc": 0,
+"elapsed": 0.58,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qcq_wl_1_74__vs__rf00005_7r81_tl1d_1_73",
+"rc": 0,
+"elapsed": 0.54,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7z20_vl_1_74__vs__rf00005_5ccb_Nu_2_74",
+"rc": 0,
+"elapsed": 0.57,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7z20_vl_1_74__vs__rf00005_6pom_Bu_1_72",
+"rc": 0,
+"elapsed": 0.45,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7z20_vl_1_74__vs__rf00005_6xir_AuXu_1_73",
+"rc": 0,
+"elapsed": 0.45,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7z20_vl_1_74__vs__rf00005_8b2l_Wu2d_1_73",
+"rc": 0,
+"elapsed": 0.43,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7z20_vl_1_74__vs__rf00005_9kzu_zlyl_1_72",
+"rc": 0,
+"elapsed": 0.42,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7z20_vl_1_74__vs__rf00005_8asw_Xu_1_73",
+"rc": 0,
+"elapsed": 0.44,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7z20_vl_1_74__vs__rf00005_7aqc_Tu_1_73",
+"rc": 0,
+"elapsed": 0.41,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7z20_vl_1_74__vs__rf00005_6tnu_ml_1_73",
+"rc": 0,
+"elapsed": 0.44,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7z20_vl_1_74__vs__rf00005_8z1g_Tu_1_66",
+"rc": 0,
+"elapsed": 0.42,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7z20_vl_1_74__vs__rf00005_7o5b_Uu_1_74",
+"rc": 0,
+"elapsed": 0.43,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7z20_vl_1_74__vs__rf00005_7lj3_Au_1_72",
+"rc": 0,
+"elapsed": 0.41,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7z20_vl_1_74__vs__rf00005_4v7e_Auel_1_72",
+"rc": 0,
+"elapsed": 0.46,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7z20_vl_1_74__vs__rf00005_6t7t_6d_1_73",
+"rc": 0,
+"elapsed": 0.43,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7z20_vl_1_74__vs__rf00005_9hm0_tl_1_73",
+"rc": 0,
+"elapsed": 0.26,
+"has_aln": false,
+"no_similar_stacks": true
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7z20_vl_1_74__vs__rf00005_6zm6_wl_1_65",
+"rc": 0,
+"elapsed": 0.45,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7z20_vl_1_74__vs__rf00005_7r81_tl1d_1_73",
+"rc": 0,
+"elapsed": 0.44,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_5ccb_Nu_2_74__vs__rf00005_6pom_Bu_1_72",
+"rc": 0,
+"elapsed": 0.47,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_5ccb_Nu_2_74__vs__rf00005_6xir_AuXu_1_73",
+"rc": 0,
+"elapsed": 0.51,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_5ccb_Nu_2_74__vs__rf00005_8b2l_Wu2d_1_73",
+"rc": 0,
+"elapsed": 0.52,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_5ccb_Nu_2_74__vs__rf00005_8asw_Xu_1_73",
+"rc": 0,
+"elapsed": 0.54,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_5ccb_Nu_2_74__vs__rf00005_7aqc_Tu_1_73",
+"rc": 0,
+"elapsed": 0.5,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_5ccb_Nu_2_74__vs__rf00005_8qbt_7d_1_73",
+"rc": 0,
+"elapsed": 0.48,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_5ccb_Nu_2_74__vs__rf00005_6tnu_ml_1_73",
+"rc": 0,
+"elapsed": 0.52,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_5ccb_Nu_2_74__vs__rf00005_7eqj_Au_1_73",
+"rc": 0,
+"elapsed": 0.46,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_5ccb_Nu_2_74__vs__rf00005_7o5b_Uu_1_74",
+"rc": 0,
+"elapsed": 0.51,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_5ccb_Nu_2_74__vs__rf00005_6k0b_Uu_1_82",
+"rc": 0,
+"elapsed": 0.49,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_5ccb_Nu_2_74__vs__rf00005_4v7e_Auel_1_72",
+"rc": 0,
+"elapsed": 0.52,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_5ccb_Nu_2_74__vs__rf00005_6t7t_6d_1_73",
+"rc": 0,
+"elapsed": 0.53,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_5ccb_Nu_2_74__vs__rf00005_9hm0_tl_1_73",
+"rc": 0,
+"elapsed": 0.33,
+"has_aln": false,
+"no_similar_stacks": true
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_5ccb_Nu_2_74__vs__rf00005_7r81_tl1d_1_73",
+"rc": 0,
+"elapsed": 0.54,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6pom_Bu_1_72__vs__rf00005_6xir_AuXu_1_73",
+"rc": 0,
+"elapsed": 0.75,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6pom_Bu_1_72__vs__rf00005_8b2l_Wu2d_1_73",
+"rc": 0,
+"elapsed": 0.54,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6pom_Bu_1_72__vs__rf00005_9kzu_zlyl_1_72",
+"rc": 0,
+"elapsed": 0.51,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6pom_Bu_1_72__vs__rf00005_8qbt_7d_1_73",
+"rc": 0,
+"elapsed": 0.53,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6pom_Bu_1_72__vs__rf00005_6tnu_ml_1_73",
+"rc": 0,
+"elapsed": 0.66,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6pom_Bu_1_72__vs__rf00005_7eqj_Au_1_73",
+"rc": 0,
+"elapsed": 0.62,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6pom_Bu_1_72__vs__rf00005_8z1g_Tu_1_66",
+"rc": 0,
+"elapsed": 0.63,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6pom_Bu_1_72__vs__rf00005_7lj3_Au_1_72",
+"rc": 0,
+"elapsed": 0.66,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6pom_Bu_1_72__vs__rf00005_4v7e_Auel_1_72",
+"rc": 0,
+"elapsed": 0.63,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6pom_Bu_1_72__vs__rf00005_9hm0_tl_1_73",
+"rc": 0,
+"elapsed": 0.44,
+"has_aln": false,
+"no_similar_stacks": true
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6pom_Bu_1_72__vs__rf00005_6zm6_wl_1_65",
+"rc": 0,
+"elapsed": 0.62,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6pom_Bu_1_72__vs__rf00005_7r81_tl1d_1_73",
+"rc": 0,
+"elapsed": 0.62,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6xir_AuXu_1_73__vs__rf00005_8b2l_Wu2d_1_73",
+"rc": 0,
+"elapsed": 0.63,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6xir_AuXu_1_73__vs__rf00005_9kzu_zlyl_1_72",
+"rc": 0,
+"elapsed": 0.6,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_4v4p_BuBu_1_73__vs__rf00005_8asw_Xu_1_73",
+"rc": 0,
+"elapsed": 0.32,
+"has_aln": false,
+"no_similar_stacks": true
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6xir_AuXu_1_73__vs__rf00005_7aqc_Tu_1_73",
+"rc": 0,
+"elapsed": 0.58,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6xir_AuXu_1_73__vs__rf00005_8qbt_7d_1_73",
+"rc": 0,
+"elapsed": 0.55,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6xir_AuXu_1_73__vs__rf00005_5el4_3dKu_1_73",
+"rc": 0,
+"elapsed": 0.53,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6xir_AuXu_1_73__vs__rf00005_7eqj_Au_1_73",
+"rc": 0,
+"elapsed": 0.57,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6xir_AuXu_1_73__vs__rf00005_8z1g_Tu_1_66",
+"rc": 0,
+"elapsed": 0.54,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6xir_AuXu_1_73__vs__rf00005_7o5b_Uu_1_74",
+"rc": 0,
+"elapsed": 0.53,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6xir_AuXu_1_73__vs__rf00005_6k0b_Uu_1_82",
+"rc": 0,
+"elapsed": 0.51,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6xir_AuXu_1_73__vs__rf00005_7lj3_Au_1_72",
+"rc": 0,
+"elapsed": 0.5,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6xir_AuXu_1_73__vs__rf00005_4v7e_Auel_1_72",
+"rc": 0,
+"elapsed": 0.5,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_4v4p_BuBu_1_73__vs__rf00005_6t7t_6d_1_73",
+"rc": 0,
+"elapsed": 0.56,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_4v4p_BuBu_1_73__vs__rf00005_9hm0_tl_1_73",
+"rc": 0,
+"elapsed": 0.35,
+"has_aln": false,
+"no_similar_stacks": true
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6xir_AuXu_1_73__vs__rf00005_6zm6_wl_1_65",
+"rc": 0,
+"elapsed": 0.53,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6xir_AuXu_1_73__vs__rf00005_7r81_tl1d_1_73",
+"rc": 0,
+"elapsed": 0.5,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8b2l_Wu2d_1_73__vs__rf00005_9kzu_zlyl_1_72",
+"rc": 0,
+"elapsed": 0.54,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8b2l_Wu2d_1_73__vs__rf00005_8asw_Xu_1_73",
+"rc": 0,
+"elapsed": 0.54,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8b2l_Wu2d_1_73__vs__rf00005_7aqc_Tu_1_73",
+"rc": 0,
+"elapsed": 0.53,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8b2l_Wu2d_1_73__vs__rf00005_8qbt_7d_1_73",
+"rc": 0,
+"elapsed": 0.5,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8b2l_Wu2d_1_73__vs__rf00005_6tnu_ml_1_73",
+"rc": 0,
+"elapsed": 0.56,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8b2l_Wu2d_1_73__vs__rf00005_7eqj_Au_1_73",
+"rc": 0,
+"elapsed": 0.51,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8b2l_Wu2d_1_73__vs__rf00005_8z1g_Tu_1_66",
+"rc": 0,
+"elapsed": 0.55,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8b2l_Wu2d_1_73__vs__rf00005_7o5b_Uu_1_74",
+"rc": 0,
+"elapsed": 0.53,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8b2l_Wu2d_1_73__vs__rf00005_6k0b_Uu_1_82",
+"rc": 0,
+"elapsed": 0.53,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8b2l_Wu2d_1_73__vs__rf00005_7lj3_Au_1_72",
+"rc": 0,
+"elapsed": 0.51,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8b2l_Wu2d_1_73__vs__rf00005_4v7e_Auel_1_72",
+"rc": 0,
+"elapsed": 0.52,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8b2l_Wu2d_1_73__vs__rf00005_6t7t_6d_1_73",
+"rc": 0,
+"elapsed": 0.54,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8b2l_Wu2d_1_73__vs__rf00005_9hm0_tl_1_73",
+"rc": 0,
+"elapsed": 0.35,
+"has_aln": false,
+"no_similar_stacks": true
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8b2l_Wu2d_1_73__vs__rf00005_6zm6_wl_1_65",
+"rc": 0,
+"elapsed": 0.54,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8b2l_Wu2d_1_73__vs__rf00005_7r81_tl1d_1_73",
+"rc": 0,
+"elapsed": 0.53,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_9kzu_zlyl_1_72__vs__rf00005_8asw_Xu_1_73",
+"rc": 0,
+"elapsed": 0.54,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_9kzu_zlyl_1_72__vs__rf00005_7aqc_Tu_1_73",
+"rc": 0,
+"elapsed": 0.56,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_9kzu_zlyl_1_72__vs__rf00005_8qbt_7d_1_73",
+"rc": 0,
+"elapsed": 0.5,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_9kzu_zlyl_1_72__vs__rf00005_6tnu_ml_1_73",
+"rc": 0,
+"elapsed": 0.51,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_9kzu_zlyl_1_72__vs__rf00005_7eqj_Au_1_73",
+"rc": 0,
+"elapsed": 0.53,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_9kzu_zlyl_1_72__vs__rf00005_7o5b_Uu_1_74",
+"rc": 0,
+"elapsed": 0.48,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_9kzu_zlyl_1_72__vs__rf00005_6k0b_Uu_1_82",
+"rc": 0,
+"elapsed": 0.47,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_9kzu_zlyl_1_72__vs__rf00005_4v7e_Auel_1_72",
+"rc": 0,
+"elapsed": 0.42,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_9kzu_zlyl_1_72__vs__rf00005_6t7t_6d_1_73",
+"rc": 0,
+"elapsed": 0.42,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_9kzu_zlyl_1_72__vs__rf00005_9hm0_tl_1_73",
+"rc": 0,
+"elapsed": 0.26,
+"has_aln": false,
+"no_similar_stacks": true
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_9kzu_zlyl_1_72__vs__rf00005_7r81_tl1d_1_73",
+"rc": 0,
+"elapsed": 0.41,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8asw_Xu_1_73__vs__rf00005_8qbt_7d_1_73",
+"rc": 0,
+"elapsed": 0.43,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8asw_Xu_1_73__vs__rf00005_5el4_3dKu_1_73",
+"rc": 0,
+"elapsed": 0.47,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8asw_Xu_1_73__vs__rf00005_7eqj_Au_1_73",
+"rc": 0,
+"elapsed": 0.47,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8asw_Xu_1_73__vs__rf00005_8z1g_Tu_1_66",
+"rc": 0,
+"elapsed": 0.26,
+"has_aln": false,
+"no_similar_stacks": true
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8asw_Xu_1_73__vs__rf00005_7o5b_Uu_1_74",
+"rc": 0,
+"elapsed": 0.42,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8asw_Xu_1_73__vs__rf00005_7lj3_Au_1_72",
+"rc": 0,
+"elapsed": 0.42,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8asw_Xu_1_73__vs__rf00005_4v7e_Auel_1_72",
+"rc": 0,
+"elapsed": 0.41,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8asw_Xu_1_73__vs__rf00005_6zm6_wl_1_65",
+"rc": 0,
+"elapsed": 0.46,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8asw_Xu_1_73__vs__rf00005_7r81_tl1d_1_73",
+"rc": 0,
+"elapsed": 0.46,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7aqc_Tu_1_73__vs__rf00005_8qbt_7d_1_73",
+"rc": 0,
+"elapsed": 0.41,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7aqc_Tu_1_73__vs__rf00005_6tnu_ml_1_73",
+"rc": 0,
+"elapsed": 0.41,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7aqc_Tu_1_73__vs__rf00005_7lj3_Au_1_72",
+"rc": 0,
+"elapsed": 0.49,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7aqc_Tu_1_73__vs__rf00005_4v7e_Auel_1_72",
+"rc": 0,
+"elapsed": 0.53,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7aqc_Tu_1_73__vs__rf00005_9hm0_tl_1_73",
+"rc": 0,
+"elapsed": 0.3,
+"has_aln": false,
+"no_similar_stacks": true
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7aqc_Tu_1_73__vs__rf00005_6zm6_wl_1_65",
+"rc": 0,
+"elapsed": 0.49,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7aqc_Tu_1_73__vs__rf00005_7r81_tl1d_1_73",
+"rc": 0,
+"elapsed": 0.48,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qbt_7d_1_73__vs__rf00005_6tnu_ml_1_73",
+"rc": 0,
+"elapsed": 0.43,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qbt_7d_1_73__vs__rf00005_8z1g_Tu_1_66",
+"rc": 0,
+"elapsed": 0.26,
+"has_aln": false,
+"no_similar_stacks": true
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qbt_7d_1_73__vs__rf00005_7o5b_Uu_1_74",
+"rc": 0,
+"elapsed": 0.46,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qbt_7d_1_73__vs__rf00005_7lj3_Au_1_72",
+"rc": 0,
+"elapsed": 0.5,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qbt_7d_1_73__vs__rf00005_4v7e_Auel_1_72",
+"rc": 0,
+"elapsed": 0.48,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qbt_7d_1_73__vs__rf00005_6t7t_6d_1_73",
+"rc": 0,
+"elapsed": 0.49,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qbt_7d_1_73__vs__rf00005_9hm0_tl_1_73",
+"rc": 0,
+"elapsed": 0.29,
+"has_aln": false,
+"no_similar_stacks": true
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qbt_7d_1_73__vs__rf00005_6zm6_wl_1_65",
+"rc": 0,
+"elapsed": 0.59,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8qbt_7d_1_73__vs__rf00005_7r81_tl1d_1_73",
+"rc": 0,
+"elapsed": 0.6,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6tnu_ml_1_73__vs__rf00005_7eqj_Au_1_73",
+"rc": 0,
+"elapsed": 0.64,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6tnu_ml_1_73__vs__rf00005_8z1g_Tu_1_66",
+"rc": 0,
+"elapsed": 0.61,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6tnu_ml_1_73__vs__rf00005_7o5b_Uu_1_74",
+"rc": 0,
+"elapsed": 0.53,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6tnu_ml_1_73__vs__rf00005_6k0b_Uu_1_82",
+"rc": 0,
+"elapsed": 0.56,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6tnu_ml_1_73__vs__rf00005_7lj3_Au_1_72",
+"rc": 0,
+"elapsed": 0.5,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6tnu_ml_1_73__vs__rf00005_4v7e_Auel_1_72",
+"rc": 0,
+"elapsed": 0.65,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_5el4_3dKu_1_73__vs__rf00005_6t7t_6d_1_73",
+"rc": 0,
+"elapsed": 0.61,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_5el4_3dKu_1_73__vs__rf00005_9hm0_tl_1_73",
+"rc": 0,
+"elapsed": 0.39,
+"has_aln": false,
+"no_similar_stacks": true
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6tnu_ml_1_73__vs__rf00005_6zm6_wl_1_65",
+"rc": 0,
+"elapsed": 0.61,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6tnu_ml_1_73__vs__rf00005_7r81_tl1d_1_73",
+"rc": 0,
+"elapsed": 0.6,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7eqj_Au_1_73__vs__rf00005_7lj3_Au_1_72",
+"rc": 0,
+"elapsed": 0.55,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7eqj_Au_1_73__vs__rf00005_4v7e_Auel_1_72",
+"rc": 0,
+"elapsed": 0.52,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7eqj_Au_1_73__vs__rf00005_9hm0_tl_1_73",
+"rc": 0,
+"elapsed": 0.31,
+"has_aln": false,
+"no_similar_stacks": true
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7eqj_Au_1_73__vs__rf00005_6zm6_wl_1_65",
+"rc": 0,
+"elapsed": 0.52,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7eqj_Au_1_73__vs__rf00005_7r81_tl1d_1_73",
+"rc": 0,
+"elapsed": 0.56,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_6k0b_Uu_1_82",
+"rc": 0,
+"elapsed": 0.59,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_4v7e_Auel_1_72",
+"rc": 0,
+"elapsed": 0.5,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9hm0_tl_1_73",
+"rc": 0,
+"elapsed": 0.3,
+"has_aln": false,
+"no_similar_stacks": true
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_7r81_tl1d_1_73",
+"rc": 0,
+"elapsed": 0.52,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7o5b_Uu_1_74__vs__rf00005_6k0b_Uu_1_82",
+"rc": 0,
+"elapsed": 0.56,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7o5b_Uu_1_74__vs__rf00005_7lj3_Au_1_72",
+"rc": 0,
+"elapsed": 0.53,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7o5b_Uu_1_74__vs__rf00005_4v7e_Auel_1_72",
+"rc": 0,
+"elapsed": 0.54,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7o5b_Uu_1_74__vs__rf00005_9hm0_tl_1_73",
+"rc": 0,
+"elapsed": 0.33,
+"has_aln": false,
+"no_similar_stacks": true
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7o5b_Uu_1_74__vs__rf00005_6zm6_wl_1_65",
+"rc": 0,
+"elapsed": 0.55,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7o5b_Uu_1_74__vs__rf00005_7r81_tl1d_1_73",
+"rc": 0,
+"elapsed": 0.49,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6k0b_Uu_1_82__vs__rf00005_7lj3_Au_1_72",
+"rc": 0,
+"elapsed": 0.46,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6k0b_Uu_1_82__vs__rf00005_4v7e_Auel_1_72",
+"rc": 0,
+"elapsed": 0.52,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6k0b_Uu_1_82__vs__rf00005_9hm0_tl_1_73",
+"rc": 0,
+"elapsed": 0.3,
+"has_aln": false,
+"no_similar_stacks": true
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6k0b_Uu_1_82__vs__rf00005_6zm6_wl_1_65",
+"rc": 0,
+"elapsed": 0.53,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6k0b_Uu_1_82__vs__rf00005_7r81_tl1d_1_73",
+"rc": 0,
+"elapsed": 0.5,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7lj3_Au_1_72__vs__rf00005_4v7e_Auel_1_72",
+"rc": 0,
+"elapsed": 0.49,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7lj3_Au_1_72__vs__rf00005_6t7t_6d_1_73",
+"rc": 0,
+"elapsed": 0.54,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7lj3_Au_1_72__vs__rf00005_9hm0_tl_1_73",
+"rc": 0,
+"elapsed": 0.29,
+"has_aln": false,
+"no_similar_stacks": true
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_7lj3_Au_1_72__vs__rf00005_7r81_tl1d_1_73",
+"rc": 0,
+"elapsed": 0.5,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_4v7e_Auel_1_72__vs__rf00005_6t7t_6d_1_73",
+"rc": 0,
+"elapsed": 0.51,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_4v7e_Auel_1_72__vs__rf00005_9hm0_tl_1_73",
+"rc": 0,
+"elapsed": 0.28,
+"has_aln": false,
+"no_similar_stacks": true
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_4v7e_Auel_1_72__vs__rf00005_6zm6_wl_1_65",
+"rc": 0,
+"elapsed": 0.48,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_4v7e_Auel_1_72__vs__rf00005_7r81_tl1d_1_73",
+"rc": 0,
+"elapsed": 0.47,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6t7t_6d_1_73__vs__rf00005_6zm6_wl_1_65",
+"rc": 0,
+"elapsed": 0.56,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6t7t_6d_1_73__vs__rf00005_7r81_tl1d_1_73",
+"rc": 0,
+"elapsed": 0.53,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_9hm0_tl_1_73__vs__rf00005_6zm6_wl_1_65",
+"rc": 0,
+"elapsed": 0.28,
+"has_aln": false,
+"no_similar_stacks": true
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_9hm0_tl_1_73__vs__rf00005_7r81_tl1d_1_73",
+"rc": 0,
+"elapsed": 0.31,
+"has_aln": false,
+"no_similar_stacks": true
+},
+{
+"mode": "star",
+"pair_id": "RF00005__rf00005_6zm6_wl_1_65__vs__rf00005_7r81_tl1d_1_73",
+"rc": 0,
+"elapsed": 0.52,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00023__rf00023_3iyq_Au_1_349__vs__rf00023_5zey_Au_1_369",
+"rc": 0,
+"elapsed": 0.39,
+"has_aln": false,
+"no_similar_stacks": true
+},
+{
+"mode": "star",
+"pair_id": "RF00029__rf00029_8h2h_Au_805_902__vs__rf00029_4r0d_Au_548_622",
+"rc": 0,
+"elapsed": 0.52,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00162__rf00162_5fk5_Au_1_94__vs__rf00162_4kqy_Au_1_119",
+"rc": 0,
+"elapsed": 0.57,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00162__rf00162_5fk6_Au_1_94__vs__rf00162_4kqy_Au_1_119",
+"rc": 0,
+"elapsed": 0.58,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00162__rf00162_5fkd_Au_1_94__vs__rf00162_4kqy_Au_1_119",
+"rc": 0,
+"elapsed": 0.5,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00162__rf00162_4aob_Au_1_94__vs__rf00162_4kqy_Au_1_119",
+"rc": 0,
+"elapsed": 0.47,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00162__rf00162_5fk3_Au_1_94__vs__rf00162_4kqy_Au_1_119",
+"rc": 0,
+"elapsed": 0.48,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00162__rf00162_5fkf_Au_1_94__vs__rf00162_4kqy_Au_1_119",
+"rc": 0,
+"elapsed": 0.49,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00162__rf00162_7eaf_Au_1_94__vs__rf00162_4kqy_Au_1_119",
+"rc": 0,
+"elapsed": 0.56,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00162__rf00162_4b5r_Au_1_94__vs__rf00162_4kqy_Au_1_119",
+"rc": 0,
+"elapsed": 0.57,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00162__rf00162_5fk2_Au_1_94__vs__rf00162_4kqy_Au_1_119",
+"rc": 0,
+"elapsed": 0.53,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00162__rf00162_5fk1_Au_1_94__vs__rf00162_4kqy_Au_1_119",
+"rc": 0,
+"elapsed": 0.57,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00162__rf00162_5fkg_Au_1_94__vs__rf00162_4kqy_Au_1_119",
+"rc": 0,
+"elapsed": 0.49,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00162__rf00162_5fkh_Au_1_94__vs__rf00162_4kqy_Au_1_119",
+"rc": 0,
+"elapsed": 0.52,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00162__rf00162_5fke_Au_1_94__vs__rf00162_4kqy_Au_1_119",
+"rc": 0,
+"elapsed": 0.54,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00162__rf00162_5fk4_Au_1_93__vs__rf00162_4kqy_Au_1_119",
+"rc": 0,
+"elapsed": 0.48,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00162__rf00162_2ygh_Au_1_95__vs__rf00162_4kqy_Au_1_119",
+"rc": 0,
+"elapsed": 0.54,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00169__rf00169_1lng_Bu_55_87__vs__rf00169_5aka_7d_20_51",
+"rc": 0,
+"elapsed": 0.35,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00522__rf00522_7e9e_Au_1_33__vs__rf00522_7rex_Au_1_34",
+"rc": 0,
+"elapsed": 0.37,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00522__rf00522_6e1v_Au_1_33__vs__rf00522_7rex_Au_1_34",
+"rc": 0,
+"elapsed": 0.4,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF00622__rf00622_7qr4_Bu_1_69__vs__rf00622_7qr3_Cu_1_69",
+"rc": 0,
+"elapsed": 0.41,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF01852__rf01852_3rg5_Au_1_86__vs__rf01852_3adb_Cu_2_88",
+"rc": 0,
+"elapsed": 0.69,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "star",
+"pair_id": "RF01852__rf01852_3adb_Cu_2_88__vs__rf01852_3w3s_Bu_1_95",
+"rc": 0,
+"elapsed": 0.68,
+"has_aln": true,
+"no_similar_stacks": false
+}
+]

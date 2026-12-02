@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RNA 3D Structure-Guided Refinement of Rfam Alignments — Results Explorer</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='4' fill='%231f6f8b'/%3E%3Cpath d='M4 4v8M12 4v8M4 6h8M4 10h8' stroke='%23fff' stroke-width='1.4'/%3E%3C/svg%3E">
+<style>
+/* One colour per meaning, used in every legend, table, map and 3D view:
+   Rfam = orange, STAR3D = blue, consistent (both) = grey, differing = purple (darker = kind further from agreement). */
+:root{--bg:#f6f7f4;--surface:#ffffff;--surface2:#f0f2ee;--fg:#1b2125;--mut:#5f6b73;--line:#dfe3df;--acc:#1f6f8b;--acc2:#e0eef2;
+--rf:#D55E00;--st:#0072B2;--both:#8d949a;--dif:#9c3d8a;--kA:#dcb0d2;--kB:#c27bb3;--kAB:#9c3d8a;--kN:#5e1f55;
+--warnbg:#fff3e2;--warnfg:#8a4b0f;--shadow:0 1px 2px rgba(0,0,0,.05),0 4px 14px rgba(0,0,0,.05)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121619;--surface:#1a2024;--surface2:#222a2f;--fg:#e8ecee;--mut:#9aa7ae;--line:#2e383e;
+--acc:#6fc0dc;--acc2:#1d3640;--rf:#F08A4B;--st:#56B4E9;--both:#7d858b;--dif:#d07fc0;--kA:#5e3a57;--kB:#8a4f7f;--kAB:#b866a7;--kN:#e3a6d6;--warnbg:#3a2c18;--warnfg:#f3c48a;--shadow:none}}
+:root[data-theme="dark"]{--bg:#121619;--surface:#1a2024;--surface2:#222a2f;--fg:#e8ecee;--mut:#9aa7ae;--line:#2e383e;--acc:#6fc0dc;--acc2:#1d3640;
+--rf:#F08A4B;--st:#56B4E9;--both:#7d858b;--dif:#d07fc0;--kA:#5e3a57;--kB:#8a4f7f;--kAB:#b866a7;--kN:#e3a6d6;--warnbg:#3a2c18;--warnfg:#f3c48a;--shadow:none}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:12px;padding:10px 16px;flex-wrap:wrap}
+.brand{font-weight:700;letter-spacing:.2px}.brand small{font-weight:500;color:var(--mut);margin-left:6px}
+nav{display:flex;gap:4px;flex-wrap:wrap}nav a{padding:6px 10px;border-radius:8px;color:var(--mut);font-size:.9rem}
+nav a.on,nav a:hover{background:var(--acc2);color:var(--acc);text-decoration:none}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}.seg button{border:0;border-radius:0;padding:6px 11px;background:var(--surface);color:var(--mut);font-size:.84rem;cursor:pointer}
+.seg button.on{background:var(--acc);color:var(--bg);font-weight:600}
+.tools{display:flex;gap:8px;align-items:center;margin-left:auto}
+#theme{background:var(--surface);border:1px solid var(--line);color:var(--fg);border-radius:9px;padding:5px 10px;cursor:pointer}
+.banner{max-width:1240px;margin:10px auto 0;padding:0 16px}.banner div{background:var(--warnbg);color:var(--warnfg);border-radius:10px;padding:8px 12px;font-size:.88rem}
+main{max-width:1240px;margin:0 auto;padding:18px 16px 80px;overflow-wrap:break-word}
+h1{font-size:1.75rem;line-height:1.25;margin:.1em 0 .35em}h2{font-size:1.2rem;margin:1.8em 0 .6em}h3{font-size:1rem;margin:1.2em 0 .4em}
+.lede{color:var(--mut);max-width:880px;font-size:1.02rem}
+.grid{display:grid;gap:14px}.g4{grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr))}.g2{grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow);min-width:0}
+.scroll{overflow-x:auto}
+.kpi{color:var(--fg);display:block}a.kpi:hover{border-color:var(--acc);text-decoration:none}
+.kpi .v{font-size:1.8rem;font-weight:750;letter-spacing:-.5px;line-height:1.1}.kpi .l{color:var(--mut);font-size:.86rem;margin-top:4px}.kpi .s{font-size:.8rem;color:var(--mut);margin-top:6px;font-variant-numeric:tabular-nums}
+.kpi details{margin-top:8px}.kpi summary{cursor:pointer;font-size:.8rem;color:var(--acc)}.go{font-size:.82rem;color:var(--acc);margin-top:6px}
+.note{background:var(--warnbg);color:var(--warnfg);border-radius:12px;padding:10px 14px;font-size:.88rem;margin:14px 0}
+.mut{color:var(--mut)}.sm{font-size:.84rem}.num{font-variant-numeric:tabular-nums}
+table{border-collapse:collapse;width:100%;font-size:.88rem}th,td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{color:var(--mut);font-weight:600;font-size:.8rem}
+td.r,th.r{text-align:right;font-variant-numeric:tabular-nums}tr.click{cursor:pointer}tr.click:hover,tr.sel td{background:var(--acc2)}
+table.mini{width:auto;min-width:min(420px,100%)}table.mini td:first-child,table.mini th:first-child{white-space:nowrap}
+.stack{display:flex;height:12px;border-radius:6px;overflow:hidden;background:var(--surface2);gap:2px}.stack i{display:block;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--mut);margin:6px 0}.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:12px;height:12px;border-radius:3px;display:inline-block;flex:none}.ln{width:22px;height:3px;border-radius:2px;display:inline-block}
+.c-both{background:var(--both)}.c-rf{background:var(--rf)}.c-st{background:var(--st)}.c-dif{background:var(--dif)}.c-kA{background:var(--kA)}.c-kB{background:var(--kB)}.c-kAB{background:var(--kAB)}.c-kN{background:var(--kN)}
+.k-rf{color:var(--rf);font-weight:600}.k-st{color:var(--st);font-weight:600}.k-dif{color:var(--dif);font-weight:600}
+.tg{display:inline-block;font-size:.74rem;padding:1px 7px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}
+.tg.same{color:var(--mut)}.tg.different{color:#fff;background:var(--dif);border-color:var(--dif)}.tg.rfam_only{color:#fff;background:var(--rf);border-color:var(--rf)}.tg.star3d_only{color:#fff;background:var(--st);border-color:var(--st)}.tg.neither{color:var(--mut);border-style:dashed}
+.hbar{display:grid;grid-template-columns:minmax(150px,250px) 1fr 70px;gap:10px;align-items:center;margin:6px 0;font-size:.9rem;cursor:pointer;padding:2px 4px;border-radius:8px}.hbar:hover{background:var(--surface2)}
+input,select,button{font:inherit;color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:9px;padding:6px 10px}
+button{cursor:pointer}button.on{background:var(--acc2);color:var(--acc);border-color:var(--acc)}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 12px}
+.finding{font-size:1.1rem;max-width:920px;border-left:4px solid var(--acc);padding:4px 12px;margin:14px 0}
+.scope{background:var(--surface2);border-radius:12px;padding:10px 14px;font-size:.9rem;margin:12px 0}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}.btn{background:var(--acc);color:var(--bg);padding:8px 14px;border-radius:10px;font-weight:600;display:inline-block}.btn:hover{text-decoration:none;filter:brightness(1.1)}
+.btn.ghost{background:var(--surface);color:var(--acc);border:1px solid var(--acc)}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.step{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;min-width:140px}.step b{display:block;font-size:1.3rem}.arrow{color:var(--mut)}
+.formula{font-size:1.05rem;background:var(--surface2);border-radius:10px;padding:10px 14px;margin:10px 0;font-weight:600}
+figure{margin:0}figure img{width:100%;height:auto;background:#fff;border-radius:8px}figcaption{color:var(--mut);font-size:.86rem;margin-top:8px}
+.msteps{display:grid}.mstep{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start;padding:12px 0;border-bottom:1px solid var(--line)}
+.mstep .n{font-weight:750;font-size:1.3rem;color:var(--acc);text-align:center;background:var(--acc2);border-radius:10px;padding:6px 0}.mstep h3{margin:.1em 0 .3em}.link{font-size:.84rem;font-weight:600}
+code,.mono{font:12.5px ui-monospace,SFMono-Regular,Menlo,monospace}code{background:var(--surface2);padding:1px 5px;border-radius:5px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.two>*{min-width:0}@media(max-width:900px){.two{grid-template-columns:1fr}}
+.viewer{width:100%;height:480px;position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.vtools{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.vtools button{font-size:.82rem;padding:4px 9px}
+.selinfo{font-size:.86rem;background:var(--surface2);border-radius:10px;padding:8px 12px;margin-top:8px;min-height:2.2em}
+svg text{fill:var(--fg)}
+details.box{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;box-shadow:var(--shadow)}details.box>summary{cursor:pointer;padding:14px 18px;font-weight:650}details.box>div{padding:0 18px 16px}
+.alnwin{font:13px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;border-collapse:collapse;width:auto}.alnwin td{padding:1px 0;border:0;text-align:center;min-width:12px}.alnwin td.lab{text-align:right;padding-right:10px;color:var(--mut);white-space:nowrap;font-family:-apple-system,BlinkMacSystemFont,sans-serif;font-size:.8rem}
+.alnwin td.reg{background:color-mix(in srgb,var(--dif) 14%,transparent)}.alnwin td.chg{color:var(--st);font-weight:700}.alnwin td.old{color:var(--rf);font-weight:700}
+footer{color:var(--mut);font-size:.8rem;text-align:center;padding:30px}
+@media(max-width:640px){.hbar{grid-template-columns:1fr}main{padding:14px 16px 60px}h1{font-size:1.35rem}.tools{margin-left:0}}
+</style>
+</head>
+<body>
+<header><div class="bar">
+<div class="brand">RNA 3D Structure-Guided Refinement of Rfam Alignments <small>Rfam 15.1 seed vs STAR3D v1.2</small></div>
+<div class="tools"><span class="sm mut">STAR3D parameters</span><div class="seg" id="pset"></div><button id="theme" title="Switch light/dark">◐</button></div>
+<nav id="nav"><a href="#/overview">Overview</a><a href="#/disagreement">Disagreement</a><a href="#/evidence">Structural evidence</a><a href="#/families">Families</a><a href="#/pairs">Pair explorer</a><a href="#/example">Correction example</a><a href="#/method">Methods &amp; limitations</a><a href="methodology/index.html" target="_blank" rel="noopener">Methodology site ↗</a></nav>
+</div></header>
+<div class="banner" id="banner"></div>
+<main id="app"><p class="mut">Loading…</p></main>
+<footer id="foot"></footer>
+<script src="lib/3Dmol-min.js"></script>
+<script>
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)], E=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt=n=>n==null?"–":Number(n).toLocaleString("en-US"), f1=x=>x==null||x===""?"–":Number(x).toFixed(1), f2=x=>x==null||x===""?"–":Number(x).toFixed(2), pc=(a,b)=>b?(100*a/b).toFixed(1)+"%":"–", np=(n,w)=>`${fmt(n)} ${w}${n===1?"":"s"}`;
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const SET=new URLSearchParams(location.search).get("p")==="s2"?"s2":"default", OTHER=SET==="s2"?"default":"s2";
+let META=null,S=null,S2=null,IDX=null;const PAIRS={};
+window.addEventListener("error",e=>showErr(e.message));window.addEventListener("unhandledrejection",e=>showErr(String(e.reason)));
+function showErr(m){let t=$("#errbox");if(!t){t=document.createElement("div");t.id="errbox";t.style.cssText="position:fixed;bottom:12px;right:12px;max-width:520px;z-index:99;background:#b00020;color:#fff;padding:10px 14px;border-radius:10px;font-size:13px";document.body.appendChild(t)}t.textContent="Page error: "+m}
+try{const t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}
+$("#theme").onclick=()=>{const r=document.documentElement,n=(r.dataset.theme||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"))==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("theme",n)}catch(e){}route()};
+const goSet=k=>{const u=new URL(location.href);if(k==="s2")u.searchParams.set("p","s2");else u.searchParams.delete("p");location.href=u.toString()};
+const D=p=>`data/${SET}/${p}`;
+const ML=(id,t)=>`<a class="link" href="methodology/index.html#/step/${id}" target="_blank" rel="noopener">${t||"Full description in the methodology site"} ↗</a>`;
+const KINDS=[["conflict_A","shared residue in A","c-kA"],["conflict_B","shared residue in B","c-kB"],["conflict_AB","shared residues in A and B","c-kAB"],["unmatched_other","no shared residue","c-kN"]];
+const OUT={same:"same partner",different:"different partners",rfam_only:"Rfam only",star3d_only:"STAR3D only",neither:"neither"};
+const lineLegend=()=>`<div class="legend"><span><i class="ln c-rf"></i>Rfam only</span><span><i class="ln c-st"></i>STAR3D only</span><span><i class="ln c-both"></i>both (consistent)</span><span><i class="sw c-dif"></i>residue matched differently</span></div>`;
+function stack(parts){const t=parts.reduce((a,p)=>a+p[1],0)||1;return `<div class="stack" title="${parts.map(p=>p[0]+": "+fmt(p[1])).join(" · ")}">${parts.filter(p=>p[1]>0).map(p=>`<i class="${p[2]}" style="width:${100*p[1]/t}%"></i>`).join("")}</div>`}
+const fig=f=>{const x=S.figures.find(y=>y.file===f);return x?`<figure class="card"><h3 style="margin-top:0">${E(x.title)}</h3><img loading="lazy" src="${D("figures/"+x.file+".png")}" alt="${E(x.title)}"><figcaption>${E(x.caption)} <a href="${D("figures/"+x.file+".pdf")}">PDF</a></figcaption></figure>`:""};
+const famName=id=>(S.families.find(x=>x.id===id)||{}).name||id;
+
+/* ---------------- overview */
+function defsCard(){const g=css("--both"),r=css("--rf"),b=css("--st"),m=css("--mut");
+ const sch=`<svg width="360" height="96" viewBox="0 0 360 96" role="img" aria-label="consistent and differing correspondences">${[0,1,2,3].map(i=>`<circle cx="${40+i*40}" cy="20" r="7" fill="none" stroke="${m}"/><circle cx="${40+i*40}" cy="76" r="7" fill="none" stroke="${m}"/>`).join("")}
+ <line x1="40" y1="27" x2="40" y2="69" stroke="${g}" stroke-width="3"/><line x1="80" y1="27" x2="80" y2="69" stroke="${g}" stroke-width="3"/>
+ <line x1="120" y1="27" x2="120" y2="69" stroke="${r}" stroke-width="3"/><line x1="120" y1="27" x2="160" y2="69" stroke="${b}" stroke-width="3"/>
+ <text x="14" y="24" font-size="11">A</text><text x="14" y="80" font-size="11">B</text><text x="200" y="32" font-size="11">grey: in both alignments</text><text x="200" y="52" font-size="11" fill="${r}">orange: Rfam only</text><text x="200" y="72" font-size="11" fill="${b}">blue: STAR3D only</text></svg>`;
+ return `<div class="card"><h3 style="margin-top:0">What is compared</h3>
+ <p>Rfam and STAR3D each propose which residue of one RNA corresponds to which residue of another RNA of the same family. A <b>correspondence</b> pairs one residue of RNA A with one residue of RNA B: for Rfam, two residues in the same seed-alignment column; for STAR3D, a line of its residue mapping.</p>
+ <div class="two"><div><table class="mini"><tr><th>Term</th><th>Meaning</th></tr><tr><td><i class="sw c-both"></i> Consistent</td><td>made by both methods</td></tr>
+ <tr><td><i class="sw c-dif"></i> Differing</td><td>made by one method only (Rfam only or STAR3D only)</td></tr></table>
+ <div class="formula">Disagreement = differing / (consistent + differing)</div></div><div class="scroll">${sch}<p class="sm mut">In the sketch, the third residue of A is matched to the third residue of B by Rfam and to the fourth by STAR3D: two differing correspondences, one per method. Real example (tRNA 6POM B vs 9LPC C): 71 consistent; Rfam A16–B16, STAR3D A16–B17: 2 / (71 + 2) = 2.7%.</p></div></div></div>`}
+function overview(){const m=S.metrics,a=m.all,hi=m.star3d_coverage_ge_0_9,lo=m.star3d_coverage_lt_0_9,s=S.summary,f=S.funnel,bp=S.basepairs["FR3D|canonical"];
+ const t5=IDX.filter(p=>p.st==="ok"&&(p.fam==="RF00005"||p.fam==="RF00001")).length;
+ return `<h1>Where RNA sequence and structural alignments agree—and where they differ</h1>
+ <p class="lede">Rfam 15.1 seed sequences with experimentally determined 3D structures were paired within each family across species and aligned with STAR3D. The two alignments are compared correspondence by correspondence; each difference is assessed with base pairs (FR3D, MC-Annotate) and with distances in STAR3D's superposition of the two structures.</p>
+ <p class="finding">With ${E(META.sets[SET].label)}, Rfam and STAR3D disagree on <b>${f1(a.disagreement_pct)}%</b> of their correspondences; where STAR3D aligns at least 90% of the molecule, on <b>${f1(hi.disagreement_pct)}%</b>. At the disagreements, canonical base pairs are kept by <span class="k-rf">Rfam</span> in ${f1(bp.rfam)}% and by <span class="k-st">STAR3D</span> in ${f1(bp.star3d)}%.</p>
+ <div class="scope"><b>Study scope.</b> ${fmt(f.rfam.families)} Rfam families screened; ${f.pairs.families} have RNA pairs. RNAs are reused across pairs and tRNA and 5S rRNA dominate (${t5} of ${s.pairs_aligned} aligned pairs). A difference identifies a candidate for investigation; it does not establish which method is correct.</div>
+ ${defsCard()}
+ <div class="grid g4" style="margin-top:14px">
+  <a class="card kpi" href="#/pairs"><div class="v">${fmt(s.pairs_aligned)}</div><div class="l">aligned RNA pairs</div><div class="s">of ${s.pairs} pairs; ${s.pairs-s.pairs_aligned} without alignment (no similar stacks; not counted as disagreement)</div></a>
+  <a class="card kpi" href="#/disagreement"><div class="v">${f1(a.disagreement_pct)}%</div><div class="l">disagreement, all aligned pairs</div><div class="s">${fmt(a.differing)} / (${fmt(a.consistent)} + ${fmt(a.differing)})</div><div class="go">Where it comes from →</div></a>
+  <a class="card kpi" href="#/disagreement"><div class="v">${f1(hi.disagreement_pct)}%</div><div class="l">where STAR3D aligns ≥ 90% of the molecule</div><div class="s">${hi.pairs} pairs; the other ${lo.pairs}: ${f1(lo.disagreement_pct)}%</div>
+   <details onclick="event.stopPropagation()"><summary>Why split?</summary><p class="sm">Coverage = STAR3D correspondences / Rfam correspondences. Where STAR3D aligns only part of the molecule, every Rfam correspondence it does not make counts as differing.</p></details></a>
+  <a class="card kpi" href="#/evidence"><div class="v"><span class="k-rf">${f1(bp.rfam)}%</span> / <span class="k-st">${f1(bp.star3d)}%</span></div><div class="l">canonical base pairs kept at a disagreement, <span class="k-rf">Rfam</span> / <span class="k-st">STAR3D</span> (FR3D)</div><div class="s">${fmt(bp.n)} base pairs with a residue matched differently</div></a>
+ </div>
+ <h2>From all Rfam families to compared pairs</h2>
+ <div class="steps">${[[fmt(f.rfam.families),"Rfam families"],[f.with_3d.families,"with a 3D structure"],[f.wild_type.families,"wild type"],[f.usable.families,"complete, unmodified"],[s.pairs,"RNA pairs ("+f.pairs.families+" families)"],[s.pairs_aligned,"aligned by STAR3D"]].map((x,i)=>`${i?'<span class="arrow">→</span>':''}<div class="step"><b>${x[0]}</b><span class="mut sm">${x[1]}</span></div>`).join("")}</div>
+ ${famChart()}
+ <div class="actions"><a class="btn" href="#/pairs">Explore the pairs →</a><a class="btn" href="#/example">Correction example →</a><a class="btn ghost" href="#/method">Methods →</a></div>`}
+function famChart(){const F=[...S.families].filter(f=>f.aligned).sort((x,y)=>y.aligned-x.aligned);
+ return `<h2>Families</h2><div class="legend"><span><i class="sw c-both"></i>consistent</span><span><i class="sw c-kAB"></i>differing, residue shared with the other alignment</span><span><i class="sw c-kN"></i>differing, no shared residue</span><span class="mut">· right: disagreement</span></div>
+ ${F.map(f=>`<div class="hbar" onclick="location.hash='#/pairs/${f.id}'"><span>${E(f.name)} <span class="mut sm">${f.id} · ${np(f.aligned,"pair")}</span></span>${stack([["consistent",f.cons,"c-both"],["differing, shared residue",f.dif-f.nos,"c-kAB"],["differing, no shared residue",f.nos,"c-kN"]])}<span class="num" style="text-align:right">${pc(f.dif,f.cons+f.dif)}</span></div>`).join("")}`}
+
+/* ---------------- disagreement */
+function disagreement(){const m=S.metrics,k=m.categories,a=m.all,n=S.notes,C=META.change,t=C.two_by_two,P=C.path,B=META.between_sets;
+ const tot=a.consistent+a.differing;
+ const dS=SET==="default"?S:S2, sS=SET==="s2"?S:S2, row=(l,f)=>`<tr><td>${l}</td><td class="r">${f(dS)}</td><td class="r">${f(sS)}</td></tr>`;
+ return `<h1>Where the disagreement comes from</h1>
+ <p class="lede">A differing correspondence is made by one method only. Its kind says how it relates to the other alignment: the other method matches its A residue, its B residue or both to other partners, or leaves both residues unaligned.</p>
+ <div class="two"><div class="card scroll"><h3 style="margin-top:0">Kinds of correspondence</h3><table class="mini"><tr><th>Kind</th><th class="r">Correspondences</th><th class="r">% of all</th></tr>
+ <tr><td><i class="sw c-both"></i> consistent</td><td class="r">${fmt(a.consistent)}</td><td class="r">${pc(a.consistent,tot)}</td></tr>
+ ${KINDS.map(([x,l,c])=>`<tr><td><i class="sw ${c}"></i> differing: ${l}</td><td class="r">${fmt(k[x])}</td><td class="r">${pc(k[x],tot)}</td></tr>`).join("")}
+ <tr><td><b>Disagreement</b> (all differing)</td><td class="r"><b>${fmt(a.differing)}</b></td><td class="r"><b>${f1(a.disagreement_pct)}%</b></td></tr></table></div>${fig("fig3_matching_cases")}</div>
+ <h2>How much of the molecule STAR3D aligned</h2><div class="card scroll"><table class="mini"><tr><th>Pairs</th><th class="r">Pairs</th><th class="r">Consistent</th><th class="r">Differing</th><th class="r">Disagreement</th></tr>
+ ${[["STAR3D coverage ≥ 90%",m.star3d_coverage_ge_0_9],["STAR3D coverage < 90%",m.star3d_coverage_lt_0_9],["all aligned pairs",a]].map(([l,x])=>`<tr><td>${l}</td><td class="r">${x.pairs}</td><td class="r">${fmt(x.consistent)}</td><td class="r">${fmt(x.differing)}</td><td class="r">${f1(x.disagreement_pct)}%</td></tr>`).join("")}</table>
+ <p class="sm mut">STAR3D builds its alignment from helices of at least ${META.sets[SET].stack} base pairs; when a structure has few, STAR3D aligns only part of the molecule.</p></div>
+ <h2>Groups that carry much of the disagreement</h2><div class="card scroll"><table class="mini"><tr><th>Pairs</th><th class="r">Pairs</th><th class="r">Disagreement</th></tr>${S.sensitivity.map(x=>`<tr><td>${E(x.label)}</td><td class="r">${x.pairs}</td><td class="r">${f1(x.pct)}%</td></tr>`).join("")}</table>
+ <ul class="sm"><li><b>SAM-I riboswitch</b> (${np(n.sam_i.pairs,"pair")}, ${f1(n.sam_i.pct)}%; median STAR3D coverage ${Math.round(100*n.sam_i.cov)}%). The ${n.sam_i.pairs} <i>Caldanaerobacter</i> sequences differ from each other at 1–7 positions and are very probably engineered variants (under review).</li>
+ <li><b>Mitochondrial tRNAs</b> (6ZM6 B, 8Z1G T): their ${n.mito.pairs} pairs with other tRNAs ${f1(n.mito.pct)}%; all other tRNA pairs ${f1(n.mito.other_trna)}%. Mitochondrial tRNAs have shortened or missing D and T arms.</li></ul></div>
+ <h2>STAR3D default vs minimum stack size 2</h2><div class="card scroll"><table class="mini"><tr><th></th><th class="r">Default</th><th class="r">Stack size 2</th></tr>
+ ${row("aligned pairs",x=>x.summary.pairs_aligned)+row("disagreement",x=>f1(x.metrics.all.disagreement_pct)+"%")+row("… where STAR3D coverage ≥ 90%",x=>f1(x.metrics.star3d_coverage_ge_0_9.disagreement_pct)+"% ("+x.metrics.star3d_coverage_ge_0_9.pairs+" pairs)")
+  +row("differing without a shared residue",x=>fmt(x.metrics.all.differing_no_shared_residue))+row("canonical base pairs kept at a disagreement, Rfam / STAR3D (FR3D)",x=>f1(x.basepairs["FR3D|canonical"].rfam)+"% / "+f1(x.basepairs["FR3D|canonical"].star3d)+"%")}</table>
+ <p class="sm mut">Same pairs, same inputs; only the STAR3D option <code>-s</code> differs. Of the ${B.both_aligned} pairs aligned with both settings, ${B.identical_mapping} have an identical STAR3D mapping; ${B.only_s2} pairs align only with stack size 2. The main results use the defaults; switch with the control at the top of the page.</p></div>
+ <h2>Comparison with the earlier project (18.6%)</h2><div class="card scroll">
+ <p class="sm">The earlier project (STAR3D defaults) counted nucleotides of RNA A placed differently; this project counts correspondences of both RNAs (a one-position shift counts once there and twice here). Both definitions on both datasets${SET==="s2"?" (default parameters, as in the earlier project)":""}:</p>
+ <table class="mini"><tr><th></th><th class="r">Earlier dataset (${t.earlier_data.pairs} pairs)</th><th class="r">Current dataset (${t.current_data.pairs} pairs)</th></tr>
+ <tr><td>Earlier definition (nucleotides of RNA A)</td><td class="r">${f1(t.earlier_data.per_nucleotide.pct)}%</td><td class="r">${f1(t.current_data.per_nucleotide.pct)}%</td></tr>
+ <tr><td>Current definition (correspondences)</td><td class="r">${f1(t.earlier_data.correspondences.pct)}%</td><td class="r">${f1(t.current_data.correspondences.pct)}%</td></tr></table>
+ <p class="sm">The ${P.same_structures.pairs} pairs present in both projects (same sequences, structures and STAR3D alignment) give ${f1(P.same_structures.pct_earlier)}% in both. Earlier → current: ${P.removed.pairs} pairs removed (${f1(P.removed.pct)}%; mainly modified nucleotides or unobserved residues), ${P.other_structures.pairs} represented by other structures (${f1(P.other_structures.pct_earlier)}% → ${f1(P.other_structures.pct_current)}%), ${P.added.pairs} added (${f1(P.added.pct)}%).</p>
+ <div class="actions"><a class="btn ghost" href="downloads/why_disagreement_increased.md">Full analysis (Markdown) ↓</a><a class="btn ghost" href="downloads/disagreement_change.json">Numbers (JSON) ↓</a></div></div>`}
+
+/* ---------------- evidence */
+function evidence(){const b=S.basepairs,g=S.metrics.geometry;
+ const row=(a,t)=>{const x=b[a+"|"+t];return `<tr><td>${a}</td><td>${t}</td><td class="r">${fmt(x.n)}</td><td class="r">${f1(x.rate_b)}%</td><td class="r k-rf">${f1(x.rfam)}%</td><td class="r k-st">${f1(x.star3d)}%</td><td class="r">${f1(x.consistent_kept)}%</td></tr>`};
+ const sub=(t,k,l)=>{const x=b["FR3D|"+t][k];return `<tr><td>${t}</td><td>${l}</td><td class="r">${fmt(x.n)}</td><td class="r k-rf">${f1(x.kept_rfam_pct)}%</td><td class="r k-st">${f1(x.kept_star3d_pct)}%</td><td class="r">${fmt(x.kept_both)}</td><td class="r">${fmt(x.kept_neither)}</td></tr>`};
+ return `<h1>Structural evidence</h1><p class="lede">At the correspondences where the two methods differ: which alignment keeps the base pairs of each RNA, and which partner is closer in space.</p>
+ <h2>Base pairs at disagreements</h2><div class="card scroll"><table><tr><th>Annotator</th><th>Type</th><th class="r">Base pairs at a disagreement</th><th class="r">% of the type</th><th class="r">kept, <span class="k-rf">Rfam</span></th><th class="r">kept, <span class="k-st">STAR3D</span></th><th class="r">kept where both agree</th></tr>
+ ${["FR3D","MC-Annotate"].flatMap(a=>["canonical","noncanonical"].map(t=>row(a,t))).join("")}</table>
+ <p class="sm mut">A base pair of RNA A or B is at a disagreement when one or both of its residues are matched differently (a residue aligned by one method only counts as matched differently). It is kept when the two matched residues form a base pair of the same Leontis–Westhof class in the other RNA. Canonical: cis Watson–Crick A–U, G–C, G–U. Last column, for comparison: base pairs whose residues both methods match identically, kept in the other RNA.</p>
+ <h3>FR3D, by how many residues of the base pair are matched differently</h3><table class="mini"><tr><th>Type</th><th>Residues matched differently</th><th class="r">Base pairs</th><th class="r">kept, Rfam</th><th class="r">kept, STAR3D</th><th class="r">kept by both</th><th class="r">kept by neither</th></tr>
+ ${["canonical","noncanonical"].flatMap(t=>[["one","one"],["two","both"]].map(([k,l])=>sub(t,k,l))).join("")}</table>
+ <p class="sm mut">When only one residue of a base pair is matched differently, only one alignment can keep it; when both are, both can.</p></div>
+ <div class="two">${fig("fig6_basepairs_inconsistent")}${fig("fig5_basepairs_consistent")}</div>
+ <h2>Distances after superposition</h2><div class="card"><p>For ${fmt(g.residues)} residues matched to different partners, the C1′–C1′ distance to each partner was measured. <b>In STAR3D's superposition</b> the STAR3D partner is closer for ${fmt(g.star3d_closer)} and the Rfam partner for ${fmt(g.rfam_closer)}. <b>In a superposition fitted only on the correspondences both methods share</b> (fairer, because STAR3D's superposition is fitted on its own correspondences): STAR3D closer ${fmt(g.consensus_star3d_closer)}, Rfam closer ${fmt(g.consensus_rfam_closer)}. ${fmt(g.refinement_candidates)} residues in ${fmt(g.refinement_pairs)} pairs have the STAR3D partner closer in both superpositions.</p>
+ <p class="sm mut">A closer partner is supporting evidence, not proof; base pairs and the seed alignment as a whole decide a correction (see the <a href="#/example">correction example</a>).</p></div>${fig("fig7_geometric_check")}`}
+
+/* ---------------- families */
+function families(){return `<h1>Families</h1><p class="lede">Every family with at least one pair. Select a family to list its pairs.</p>
+ <div class="card scroll"><table><tr><th>Family</th><th>Name</th><th class="r">Pairs</th><th class="r">Aligned</th><th class="r">Rfam corr.</th><th class="r">STAR3D corr.</th><th class="r">Consistent</th><th class="r">Differing</th><th class="r">… no shared residue</th><th class="r">Disagreement</th></tr>
+ ${S.families.map(f=>`<tr class="click" onclick="location.hash='#/pairs/${f.id}'"><td>${f.id}</td><td>${E(f.name)}</td><td class="r">${f.pairs}</td><td class="r">${f.aligned||0}</td><td class="r">${fmt(f.rfam)}</td><td class="r">${fmt(f.star3d)}</td><td class="r">${fmt(f.cons)}</td><td class="r">${fmt(f.dif)}</td><td class="r">${fmt(f.nos)}</td><td class="r">${f.aligned?pc(f.dif,f.cons+f.dif):"–"}</td></tr>`).join("")}</table></div>
+ ${fig("fig4_disagreement_by_family")}`}
+
+/* ---------------- pairs */
+function pairs(fam){const fams=[...new Set(IDX.map(p=>p.fam))];
+ setTimeout(()=>{const draw=()=>{const ff=$("#ff").value,ft=$("#ft").value.toLowerCase(),fc=$("#fc").value;let L=IDX.filter(p=>(!ff||p.fam===ff)&&(!ft||(p.a+" "+p.b+" "+p.sa+" "+p.sb).toLowerCase().includes(ft))&&(!fc||(fc==="hi"?p.cov>=.9:fc==="lo"?p.cov!=null&&p.cov<.9:p.st!=="ok")));
+  const so=$("#fs").value;L.sort(so==="id"?(x,y)=>x.id.localeCompare(y.id):so==="low"?(x,y)=>(x.dis??2)-(y.dis??2):(x,y)=>(y.dis??-1)-(x.dis??-1));$("#cnt").textContent=np(L.length,"pair");
+  $("#pl").innerHTML=`<tr><th>Family</th><th>RNA A</th><th>RNA B</th><th class="r">Rfam</th><th class="r">STAR3D (coverage)</th><th class="r">Consistent</th><th class="r">Differing</th><th style="min-width:110px"></th><th class="r">Disagreement</th></tr>`+L.map(p=>`<tr class="click" onclick="location.hash='#/pair/${encodeURIComponent(p.id)}'"><td>${E(p.fn)}</td><td>${E(p.a)} <span class="mut sm">${E(p.sa)}</span></td><td>${E(p.b)} <span class="mut sm">${E(p.sb)}</span></td><td class="r">${p.rf}</td><td class="r">${p.st==="ok"?p.s3+" ("+Math.round(100*p.cov)+"%)":"no alignment"}</td><td class="r">${p.st==="ok"?p.cons:"–"}</td><td class="r">${p.st==="ok"?p.dif:"–"}</td><td>${p.st==="ok"?stack([["consistent",p.cons,"c-both"],["differing",p.dif,"c-dif"]]):""}</td><td class="r">${p.dis==null?"–":(100*p.dis).toFixed(1)+"%"}</td></tr>`).join("")};
+  ["ff","ft","fs","fc"].forEach(i=>$("#"+i).oninput=draw);draw()},0);
+ return `<h1>Pair explorer</h1><p class="lede">Open a pair to compare both alignments residue by residue, in a correspondence map and in STAR3D's superposition of the two structures.</p>
+ <div class="controls"><select id="ff"><option value="">All families</option>${fams.map(f=>`<option ${fam===f?"selected":""} value="${f}">${f} ${E(famName(f))}</option>`).join("")}</select><input id="ft" placeholder="PDB ID or species" size="22">
+ <select id="fc"><option value="">All pairs</option><option value="hi">STAR3D coverage ≥ 90%</option><option value="lo">STAR3D coverage < 90%</option><option value="none">No STAR3D alignment</option></select>
+ <select id="fs"><option value="dis">Highest disagreement</option><option value="low">Lowest disagreement</option><option value="id">Name</option></select><span id="cnt" class="mut sm"></span></div>
+ <div class="card scroll"><table id="pl"></table></div>`}
+
+async function getPair(id){const k=SET+"|"+id;if(!PAIRS[k]){const r=await fetch(D(`pairs/${encodeURIComponent(id)}.json`));if(!r.ok)throw new Error("pair data "+r.status);PAIRS[k]=await r.json()}return PAIRS[k]}
+let PRESEL=null,CUR=null,V=null,VS={bases:true,bp:false,lines:true,labels:true},SEL=null;
+const bpRow=x=>`<tr><td>${x[0]}</td><td>${x[1]}</td><td>${E(x[2])}–${E(x[3])}</td><td>${x[4]}</td><td>${x[5]}</td><td>${x[6]}</td><td>${x[7]==="consistent"?"both match identically":"matched differently"}</td><td class="${x[8]==="yes"?"k-rf":""}">${x[8]||"–"}</td><td class="${x[9]==="yes"?"k-st":""}">${x[9]||"–"}</td></tr>`;
+async function pairView(pid){const d=await getPair(pid);CUR=d;SEL=null;V=null;
+ const side=(k,x)=>`<div class="card"><b>RNA ${k}</b> ${E(x.chain)} · <i>${E(x.species)}</i><div class="sm mut">${E(x.description)} · ${E(x.method)}, ${E(x.resolution||"–")} Å · region ${E(x.region)} · seed sequence <code>${E(x.seed_row)}</code></div></div>`;
+ const other=`<a href="./${OTHER==="s2"?"?p=s2":""}#/pair/${encodeURIComponent(pid)}">view this pair with ${E(META.sets[OTHER].short.toLowerCase())} →</a>`;
+ const head=`<p><a href="#/pairs/${d.family}">← Pair explorer</a></p><h1>${E(d.family_name)} <span class="tg">${d.family}</span></h1><p class="sm mut">${E(META.sets[SET].label)} · ${other}</p><div class="two">${side("A",d.A)}${side("B",d.B)}</div>`;
+ if(d.status!=="ok"){$("#app").innerHTML=head+`<div class="card" style="margin-top:12px">STAR3D found no similar stacks in this pair and returned no alignment; the pair is not counted as disagreement. Rfam matches ${d.rfam.length} residues.</div>`;return}
+ const c=d.counts,cov=d.star3d.length/d.rfam.length;
+ $("#app").innerHTML=head+`<div class="grid g4" style="margin-top:12px">${[[d.rfam.length,"<span class='k-rf'>Rfam</span> correspondences"],[d.star3d.length,`<span class='k-st'>STAR3D</span> correspondences (coverage ${Math.round(100*cov)}%)`],[c.consistent,"consistent (both)"],[c.differing,`differing (${c.differing_no_shared_residue} with no shared residue)`],[pc(c.differing,c.consistent+c.differing),"disagreement"],[f2(d.rmsd.star3d_reported)+" Å","STAR3D RMSD ("+d.rmsd.aligned+" residues)"]].map(([v,l])=>`<div class="card kpi"><div class="v">${v}</div><div class="l">${l}</div></div>`).join("")}</div>
+ <h2>Correspondence map</h2>${lineLegend()}<div class="card scroll" id="map"></div><p class="sm mut">Top: RNA A; bottom: RNA B. Click a residue to select it in the 3D view and the table.</p>
+ <div class="two"><div><h2>STAR3D superposition</h2><div class="vtools" id="vt"></div><div class="viewer" id="viewer"></div>
+ <div class="legend"><span><i class="sw" style="background:#5f6b73"></i>RNA A</span><span><i class="sw" style="background:#c3cbd1"></i>RNA B</span><span><i class="sw c-dif"></i>residues matched differently</span><span><i class="ln c-rf"></i>to Rfam partner (dashed)</span><span><i class="ln c-st"></i>to STAR3D partner</span><span><i class="ln" style="background:#2e7d32"></i>FR3D base pair (dashed: noncanonical)</span></div>
+ <div class="selinfo" id="selinfo">Select a residue (in the map, the table or the structure) to see its Rfam and STAR3D partners and their distances.</div>
+ <p class="sm mut">The structures are placed exactly as STAR3D superposed them: RNA A rotated onto RNA B by a least-squares fit over all residues STAR3D aligns (residue centroid of C3′, C4′, C5′, O3′, O5′, P). The RMSD recomputed from these coordinates, ${f2(d.rmsd.star3d_recomputed)} Å, equals STAR3D's reported ${f2(d.rmsd.star3d_reported)} Å.</p></div>
+ <div><h2>Residues of RNA A</h2><div class="card scroll" style="max-height:640px;overflow:auto;padding:8px"><table id="rt"><tr><th>A</th><th></th><th><span class="k-rf">Rfam</span> partner</th><th><span class="k-st">STAR3D</span> partner</th><th>Outcome</th><th class="r">C1′ to <span class="k-rf">Rfam</span> partner (Å)</th><th class="r">C1′ to <span class="k-st">STAR3D</span> partner (Å)</th></tr>
+ ${d.resA.map(r=>`<tr class="click" data-r="${E(r[0])}"><td>${E(r[0])}</td><td>${E(r[1])}</td><td class="${r[4]==="same"?"":"k-rf"}">${E(r[2]||"–")}</td><td class="${r[4]==="same"?"":"k-st"}">${E(r[3]||"–")}</td><td><span class="tg ${r[4]}">${OUT[r[4]]}</span></td><td class="r">${r[4]==="same"?"":f1(r[5])}</td><td class="r">${r[4]==="same"?"":f1(r[6])}</td></tr>`).join("")}</table></div></div></div>
+ <h2>Details</h2>${details(d)}`;
+ drawMap(d);$$("#rt tr[data-r]").forEach(tr=>tr.onclick=()=>select(tr.dataset.r));bindBP(d);
+ await viewer3d(d);if(PRESEL)select(PRESEL)}
+function details(d){const cA=Object.fromEntries(Object.keys(OUT).map(k=>[k,d.resA.filter(r=>r[4]===k).length])),cB=Object.fromEntries(Object.keys(OUT).map(k=>[k,d.resB.filter(r=>r[4]===k).length]));
+ const bps=d.base_pairs,dif=bps.filter(x=>x[11]!==""&&+x[11]>0),g=d.geometry.filter(x=>x[0]==="A");
+ return `<details class="box" open><summary>Correspondence outcomes by RNA</summary><div class="scroll"><div class="two"><table class="mini"><tr><th>Outcome of a residue</th><th class="r">RNA A</th><th class="r">RNA B</th></tr>${Object.keys(OUT).map(k=>`<tr><td><span class="tg ${k}">${OUT[k]}</span></td><td class="r">${cA[k]}</td><td class="r">${cB[k]}</td></tr>`).join("")}</table>
+ <table class="mini"><tr><th>Differing correspondences by kind</th><th class="r">Count</th></tr>${KINDS.map(([k,l,c])=>`<tr><td><i class="sw ${c}"></i> ${l}</td><td class="r">${d.counts[k]}</td></tr>`).join("")}<tr><td><b>all differing</b></td><td class="r"><b>${d.counts.differing}</b></td></tr></table></div>
+ <p class="sm mut">A residue has different partners when both methods match it, to different residues; Rfam only or STAR3D only when the other method leaves it unaligned. A residue with different partners gives two differing correspondences (one per method).</p></div></details>
+ <details class="box" ${d.regions.length?"open":""}><summary>Disagreement regions <span class="mut">(${d.regions.length})</span></summary><div class="scroll">${d.regions.length?`<table><tr><th>RNA A residues</th><th class="r">Residues</th><th><span class="k-rf">Rfam</span> partners in B</th><th><span class="k-st">STAR3D</span> partners in B</th><th>Shift (positions in B)</th><th>Closer partner (C1′, STAR3D frame)</th></tr>
+ ${d.regions.map(r=>`<tr class="click" data-sel="${E(r.a[0])}"><td>${E(r.a[0])}${r.n>1?"–"+E(r.a[1]):""}</td><td class="r">${r.n}</td><td class="mono k-rf">${r.rfam.map(E).join(" ")}</td><td class="mono k-st">${r.star3d.map(E).join(" ")}</td><td>${r.offsets.length?r.offsets.map(o=>(o>0?"+":"")+o).join(", "):"one method only"}</td><td>${Object.entries(r.closer).map(([k,v])=>`${k} ${v}`).join(", ")||"–"}</td></tr>`).join("")}</table><p class="sm mut">A region is a run of consecutive residues of RNA A whose Rfam and STAR3D partners differ. Shift: position of the STAR3D partner minus position of the Rfam partner along RNA B. Select a row to show its first residue in 3D.</p>`:"<p>No residue is matched differently.</p>"}</div></details>
+ <details class="box"><summary>Structural distances and RMSD</summary><div class="scroll"><table class="mini"><tr><th>Measure (STAR3D superposition)</th><th class="r">Å</th></tr>
+ <tr><td>RMSD reported by STAR3D (${d.rmsd.aligned} aligned residues, backbone centroids)</td><td class="r">${f2(d.rmsd.star3d_reported)}</td></tr><tr><td>… recomputed from the superposed coordinates</td><td class="r">${f2(d.rmsd.star3d_recomputed)}</td></tr>
+ <tr><td>C1′ RMSD over the STAR3D correspondences</td><td class="r">${f2(d.rmsd.c1_star3d)}</td></tr><tr><td>C1′ RMSD over the Rfam correspondences</td><td class="r">${f2(d.rmsd.c1_rfam)}</td></tr><tr><td>C1′ RMSD over the consistent correspondences</td><td class="r">${f2(d.rmsd.c1_consistent)}</td></tr></table>
+ ${g.length?`<h3>Residues of A matched differently: C1′ distance to each partner</h3><table><tr><th>A</th><th>Rfam partner</th><th>STAR3D partner</th><th class="r">to Rfam, STAR3D frame</th><th class="r">to STAR3D, STAR3D frame</th><th>closer</th><th class="r">to Rfam, consensus frame</th><th class="r">to STAR3D, consensus frame</th><th>closer</th></tr>${g.map(x=>`<tr><td>${E(x[1])}</td><td class="k-rf">${E(x[2])}</td><td class="k-st">${E(x[3])}</td><td class="r">${f2(x[4])}</td><td class="r">${f2(x[5])}</td><td>${E(x[6])}</td><td class="r">${f2(x[7])}</td><td class="r">${f2(x[8])}</td><td>${E(x[9])}</td></tr>`).join("")}</table><p class="sm mut">Residues matched by both methods to different partners. Consensus frame: RNA A superposed on RNA B using only the correspondences both methods share (not available with fewer than three).</p>`:""}</div></details>
+ <details class="box"><summary>All base pairs and whether each alignment keeps them <span class="mut">(${bps.length}; ${dif.length} at a disagreement)</span></summary><div class="scroll"><div class="controls"><label class="sm"><input type="checkbox" id="bponly" checked> only base pairs at a disagreement</label></div>
+ <table id="bpt"><tr><th>Annotator</th><th>RNA</th><th>Residues</th><th>Class</th><th>Bases</th><th>Type</th><th>Its residues</th><th>kept, <span class="k-rf">Rfam</span></th><th>kept, <span class="k-st">STAR3D</span></th></tr>${dif.map(bpRow).join("")}</table>
+ <p class="sm mut">Kept: the two matched residues in the other RNA form a base pair of the same Leontis–Westhof class. "–": a residue of the base pair is not matched by that alignment.</p></div></details>
+ <details class="box"><summary>Downloads and identifiers</summary><div class="sm">Seed rows: A <code>${E(d.A.seed_row)}</code>, B <code>${E(d.B.seed_row)}</code> (Rfam ${d.family}). PDB: <a href="https://www.rcsb.org/structure/${d.A.pdb}" target="_blank" rel="noopener">${d.A.pdb}</a>, <a href="https://www.rcsb.org/structure/${d.B.pdb}" target="_blank" rel="noopener">${d.B.pdb}</a>.
+ Files: <a href="${d.aln}">STAR3D alignment (.aln)</a> · <a href="${d.structure}">STAR3D superposition (.pdb)</a> · <a href="${D("pairs/"+encodeURIComponent(d.pair_id)+".json")}">all data of this pair (JSON)</a></div></details>`}
+function bindBP(d){const cb=$("#bponly");if(cb)cb.onchange=()=>{const L=cb.checked?d.base_pairs.filter(x=>x[11]!==""&&+x[11]>0):d.base_pairs;$("#bpt").innerHTML=$("#bpt").rows[0].outerHTML+L.map(bpRow).join("")};
+ $$("tr[data-sel]").forEach(tr=>tr.onclick=()=>{select(tr.dataset.sel);$("#viewer").scrollIntoView({behavior:"smooth",block:"center"})})}
+function drawMap(d){const A=d.resA,B=d.resB,w=14,ia=new Map(A.map((r,i)=>[r[0],i])),ib=new Map(B.map((r,i)=>[r[0],i]));
+ const W=Math.max(A.length,B.length)*w+40,y1=46,y2=112;let s=`<svg width="${W}" height="160" font-size="10" font-family="ui-monospace,monospace">`;
+ const R=new Map(d.rfam),Sm=new Map(d.star3d);
+ const line=(a,b,col,dx,wd)=>ia.has(a)&&ib.has(b)?`<line x1="${20+ia.get(a)*w+dx}" y1="${y1}" x2="${20+ib.get(b)*w+dx}" y2="${y2}" stroke="${col}" stroke-width="${wd}"/>`:"";
+ d.rfam.forEach(([a,b])=>{if(Sm.get(a)===b)s+=line(a,b,css("--both"),0,1.1)});d.rfam.forEach(([a,b])=>{if(Sm.get(a)!==b)s+=line(a,b,css("--rf"),-2,1.8)});d.star3d.forEach(([a,b])=>{if(R.get(a)!==b)s+=line(a,b,css("--st"),2,1.8)});
+ const res=(r,i,y,side)=>{const dif=r[4]!=="same"&&r[4]!=="neither";return `<g class="mres" data-s="${side}" data-r="${E(r[0])}" style="cursor:pointer"><title>${side}${E(r[0])} ${E(r[1])}: ${OUT[r[4]]}</title>${dif?`<rect x="${14+i*w}" y="${y-11}" width="12" height="15" rx="3" fill="${css("--dif")}" opacity=".3"/>`:""}<text x="${20+i*w}" y="${y}" text-anchor="middle">${E(r[1].slice(0,1))}</text></g>`};
+ A.forEach((r,i)=>{s+=res(r,i,38,"A");if(i%10===0)s+=`<text x="${20+i*w}" y="16" text-anchor="middle" fill="${css("--mut")}" font-size="8">${E(r[0])}</text>`});
+ B.forEach((r,i)=>{s+=res(r,i,128,"B");if(i%10===0)s+=`<text x="${20+i*w}" y="150" text-anchor="middle" fill="${css("--mut")}" font-size="8">${E(r[0])}</text>`});
+ $("#map").innerHTML=s+`</svg>`;{const k=A.findIndex(r=>r[4]!=="same"&&r[4]!=="neither");if(k>8)$("#map").scrollLeft=Math.max(0,20+k*w-120)}$$("#map .mres").forEach(g=>g.onclick=()=>{const r=g.dataset.r;if(g.dataset.s==="A")select(r);else{const a=CUR.resA.find(x=>x[2]===r||x[3]===r);if(a)select(a[0])}})}
+
+/* ---------------- 3D (STAR3D superposition: model 0 = RNA A, model 1 = RNA B) */
+const BACKBONE=new Set(["P","OP1","OP2","OP3","O1P","O2P","O5'","C5'","C4'","O4'","C3'","O3'","C2'","O2'","C1'"]);
+const rid=a=>String(a.resi)+(a.icode&&String(a.icode).trim()?String(a.icode).trim():"");
+async function viewer3d(d){const vt=$("#vt");
+ const btn=(k,l)=>`<button data-k="${k}" class="${VS[k]?"on":""}">${l}</button>`;
+ vt.innerHTML=btn("bases","Bases")+btn("bp","Base pairs (FR3D)")+btn("lines","Partner lines")+btn("labels","Distance labels")+`<button data-k="reset">Reset view</button>`;
+ if(typeof $3Dmol==="undefined"){$("#viewer").innerHTML='<p class="sm mut" style="padding:12px">3D viewer library not available.</p>';return}
+ const txt=await (await fetch(d.structure)).text();let v=null;try{v=$3Dmol.createViewer($("#viewer"),{backgroundColor:"white"})}catch(e){v=null}
+ if(!v){$("#viewer").innerHTML='<p class="sm mut" style="padding:12px">This browser cannot show the 3D view (WebGL unavailable). <a href="'+d.structure+'">Download the superposed structures</a>.</p>';return}
+ V=v;const parts=txt.split(/^ENDMDL.*$/m);V.addModel(parts[0],"pdb");V.addModel(parts[1]||"","pdb");
+ vt.querySelectorAll("button").forEach(b=>b.onclick=()=>{const k=b.dataset.k;if(k==="reset"){V.zoomTo();V.render();return}VS[k]=!VS[k];b.classList.toggle("on",VS[k]);style3d()});
+ V.setClickable({},true,a=>{const r=rid(a);if(a.model===0)select(r);else{const x=CUR.resA.find(y=>y[2]===r||y[3]===r);if(x)select(x[0])}});
+ style3d();V.zoomTo();V.render()}
+function style3d(){if(!V)return;const d=CUR;V.removeAllShapes();V.removeAllLabels();
+ const difA=new Set(d.resA.filter(r=>r[4]!=="same"&&r[4]!=="neither").map(r=>r[0])),difB=new Set(d.resB.filter(r=>r[4]!=="same"&&r[4]!=="neither").map(r=>r[0]));
+ const base=a=>!BACKBONE.has(a.atom),dif=css("--dif")||"#9c3d8a",rf=css("--rf")||"#D55E00",st=css("--st")||"#0072B2";
+ V.setStyle({model:0},{cartoon:{color:"#5f6b73",thickness:.5}});V.setStyle({model:1},{cartoon:{color:"#c3cbd1",thickness:.5}});
+ if(VS.bases){V.addStyle({model:0,predicate:base},{stick:{radius:.13,color:"#5f6b73"}});V.addStyle({model:1,predicate:base},{stick:{radius:.13,color:"#aab4bb"}})}
+ V.addStyle({model:0,predicate:a=>difA.has(rid(a))&&base(a)},{stick:{radius:.24,color:dif}});V.addStyle({model:1,predicate:a=>difB.has(rid(a))&&base(a)},{stick:{radius:.24,color:dif}});
+ const P=(m,r)=>{const c=(m===0?d.c1.A:d.c1.B)[r];return c?{x:c[0],y:c[1],z:c[2]}:null};
+ if(VS.bp)d.base_pairs.filter(x=>x[0]==="FR3D").forEach(x=>{const m=x[1]==="A"?0:1,p=P(m,x[2]),q=P(m,x[3]);if(p&&q)V.addCylinder({start:p,end:q,radius:.15,color:x[6]==="canonical"?"#2e7d32":"#7cb342",dashed:x[6]!=="canonical",fromCap:1,toCap:1})});
+ const pl=(r,big)=>{const x=d.resA.find(y=>y[0]===r);if(!x)return;const a=P(0,r);if(!a)return;
+  [[x[2],rf,x[5],true,"Rfam"],[x[3],st,x[6],false,"STAR3D"]].forEach(([p,col,dd,dash,lab])=>{const b=p?P(1,p):null;if(!b)return;V.addCylinder({start:a,end:b,radius:big?.12:.06,color:col,dashed:dash,fromCap:1,toCap:1});
+   if(big&&VS.labels)V.addLabel(`${lab} partner B${p}: ${f1(dd)} Å`,{position:{x:(a.x+b.x)/2,y:(a.y+b.y)/2,z:(a.z+b.z)/2},fontColor:"white",backgroundColor:col,fontSize:11,backgroundOpacity:.9,inFront:true})})};
+ if(VS.lines)d.resA.filter(r=>difA.has(r[0])&&r[0]!==SEL).forEach(r=>pl(r[0],false));
+ if(SEL){pl(SEL,true);V.addStyle({model:0,predicate:a=>rid(a)===SEL},{stick:{radius:.32,color:dif}});if(VS.labels){const a=P(0,SEL);if(a)V.addLabel("A"+SEL,{position:a,fontColor:"#1b2125",backgroundColor:"white",fontSize:11,backgroundOpacity:.85,inFront:true})}}
+ V.render()}
+function select(r){const d=CUR;const x=d.resA.find(y=>y[0]===r);if(!x)return;SEL=r;
+ $$("#rt tr.sel").forEach(t=>t.classList.remove("sel"));const tr=$(`#rt tr[data-r="${CSS.escape(r)}"]`);if(tr){tr.classList.add("sel");tr.scrollIntoView({block:"nearest"})}
+ $("#selinfo").innerHTML=`<b>A${E(x[0])} (${E(x[1])})</b> · <span class="tg ${x[4]}">${OUT[x[4]]}</span> · <span class="k-rf">Rfam partner ${x[2]?"B"+E(x[2]):"none"}</span>${x[5]!=null?` (C1′ ${f1(x[5])} Å)`:""} · <span class="k-st">STAR3D partner ${x[3]?"B"+E(x[3]):"none"}</span>${x[6]!=null?` (C1′ ${f1(x[6])} Å)`:""}`;
+ if(V){style3d();const sel=[{model:0,predicate:a=>rid(a)===r}];[x[2],x[3]].filter(Boolean).forEach(p=>sel.push({model:1,predicate:a=>rid(a)===p}));V.zoomTo({or:sel},500);V.render()}}
+
+/* ---------------- correction example */
+async function example(){const c=await (await fetch(D("correction.json"))).json();
+ if(!c.available)return `<h1>Correction example</h1><p>Not available with these parameters.</p>`;
+ const w=c.window,cols=[...w.A].map((_,i)=>w.start+i),inReg=i=>cols[i]>c.columns[0]&&cols[i]<c.columns[1];
+ const cell=(s,i,cls)=>`<td class="${inReg(i)?"reg ":""}${cls||""}">${E(s)}</td>`;
+ const rowH=(lab,s,f)=>`<tr><td class="lab">${lab}</td>${[...s].map((ch,i)=>cell(ch,i,f?f(ch,i):"")).join("")}</tr>`;
+ const occ=c.seed_rows.occupancy,ag=c.agreement,bp=c.base_pairs,kr=bp.filter(x=>x.rfam).length,ks=bp.filter(x=>x.star3d).length,kp=bp.filter(x=>x.proposed).length;
+ return `<h1>Correction example: 5S rRNA helix V</h1>
+ <p class="lede">A worked candidate correction of the Rfam seed alignment, derived from the STAR3D alignment of one pair and checked against base pairs, distances, Rfam's consensus structure and the other seed sequences of the family. It is a candidate: a change to a seed alignment is proposed to Rfam only after it has been checked against all of its sequences.</p>
+ <div class="two"><div class="card"><b>RNA A</b> ${E(c.A.chain)} · <i>${E(c.A.species)}</i> · seed row <code>${E(c.A.seed_row)}</code></div><div class="card"><b>RNA B</b> ${E(c.B.chain)} · <i>${E(c.B.species)}</i> · seed row <code>${E(c.B.seed_row)}</code></div></div>
+ <h2>1. The disagreement</h2><div class="card"><p>In helix V, Rfam matches residues A${E(c.region.a[0])}–A${E(c.region.a[1])} of ${E(c.A.chain)} to residues of ${E(c.B.chain)} one position further along than STAR3D does (${c.region.n} residues; shift ${c.region.offsets.map(o=>(o>0?"+":"")+o).join(", ")}). The two alignments agree on the residues on either side.</p>
+ <div class="actions"><a class="btn ghost" href="#/pair/${encodeURIComponent(c.pair)}/84">Open this pair in the explorer, residue A84 selected →</a></div></div>
+ <h2>2. The seed alignment, and the candidate realignment of row B</h2><div class="card scroll"><table class="alnwin">
+ <tr><td class="lab">column</td>${cols.map((x,i)=>`<td class="${inReg(i)?"reg":""}" style="font-size:9px;color:var(--mut)">${x%5===0?x:""}</td>`).join("")}</tr>
+ ${rowH("SS_cons (Rfam)",w.ss)}${rowH("A "+c.A.chain,w.A)}${rowH("B "+c.B.chain+" (Rfam)",w.B,(ch,i)=>ch!==w.proposed[i]?"old":"")}${rowH("B candidate",w.proposed,(ch,i)=>ch!==w.B[i]?"chg":"")}
+ <tr><td class="lab">seed rows using column</td>${occ.map((n,i)=>cell(n>=c.seed_rows.n*0.1?Math.min(9,Math.round(9*n/c.seed_rows.n)):n>0?"·":" ",i)).join("")}</tr></table>
+ <p class="sm mut">Shaded: the columns between the two flanking residues both methods agree on; only these columns change. <span class="k-rf">Orange</span>: Rfam row of B where it differs from the candidate; <span class="k-st">blue</span>: candidate. Last line: share of the ${fmt(c.seed_rows.n)} RF00001 seed rows with a residue in the column (0–9 tenths; · fewer than a tenth). The candidate keeps every residue of B in order; only gaps move.</p></div>
+ <h2>3. The evidence</h2><div class="grid g2">
+ <div class="card"><h3 style="margin-top:0">Agreement with STAR3D</h3><p>Correspondences of A${E(c.region.a[0])}–A${E(c.region.a[1])} identical to STAR3D: <b class="k-rf">${ag.rfam} of ${ag.n}</b> with the Rfam row, <b class="k-st">${ag.proposed} of ${ag.n}</b> with the candidate.</p>
+ <h3>Base pairs of RNA A in the region (FR3D)</h3><table class="mini"><tr><th>Base pair</th><th>Class</th><th>kept, <span class="k-rf">Rfam</span></th><th>kept, <span class="k-st">STAR3D</span></th><th>kept, candidate</th></tr>${bp.map(x=>`<tr><td>${E(x.i)}–${E(x.j)} (${E(x.letters)})</td><td>${E(x.cls)}</td><td>${x.rfam?"yes":"no"}</td><td>${x.star3d?"yes":"no"}</td><td>${x.proposed?"yes":"no"}</td></tr>`).join("")}</table>
+ <p class="sm">Kept: ${kr} of ${bp.length} with the Rfam row, ${ks} with STAR3D, ${kp} with the candidate.</p></div>
+ <div class="card"><h3 style="margin-top:0">Distances in STAR3D's superposition</h3><table class="mini"><tr><th>A</th><th><span class="k-rf">Rfam</span> partner</th><th><span class="k-st">STAR3D</span> partner</th><th>candidate</th><th class="r">C1′ to Rfam partner</th><th class="r">C1′ to STAR3D partner</th></tr>
+ ${c.residues.map(r=>`<tr><td>${E(r.a)} ${E(r.base)}</td><td class="k-rf">${E(r.rfam)}</td><td class="k-st">${E(r.star3d)}</td><td>${E(r.proposed)}</td><td class="r">${r.d_rfam==null?"–":f1(r.d_rfam)+" Å"}</td><td class="r">${r.d_star3d==null?"–":f1(r.d_star3d)+" Å"}</td></tr>`).join("")}</table>
+ <p class="sm mut">In the stem the STAR3D partner is about 1 Å away and the Rfam partner 4.8–9.0 Å; for the loop residues 85–86 the Rfam partner is the closer one, so the evidence is strongest for the stem.</p></div>
+ <div class="card"><h3 style="margin-top:0">Rfam's consensus structure</h3><p>FR3D cis Watson–Crick base pairs of ${E(c.B.chain)} that sit on a base pair of Rfam's consensus structure (SS_cons): <b>${c.consensus.rfam[0]} of ${c.consensus.rfam[1]}</b> with the Rfam row, <b>${c.consensus.proposed?c.consensus.proposed[0]+" of "+c.consensus.proposed[1]:"–"}</b> with the candidate.</p><p class="sm mut">The realignment neither improves nor worsens the fit to the consensus structure; the evidence for it comes from the 3D structures and the other seed sequences.</p></div>
+ <div class="card"><h3 style="margin-top:0">The other seed sequences</h3><p>In the shaded columns, <b>${c.seed_rows.same_pattern_as_B}</b> of the ${fmt(c.seed_rows.n)} seed rows (B itself) has the residue/gap pattern of the Rfam row of B; <b>${c.seed_rows.same_pattern_as_proposed}</b> rows, A among them, have the pattern of the candidate.</p><p class="sm mut">The current row of B is the only seed row with its pattern; the candidate places B's residues like other sequences of the family.</p></div></div>
+ <h2>4. The candidate row</h2><div class="card scroll sm"><p>Seed row <code>${E(c.full_row.id)}</code>, all ${c.full_row.rfam.length} alignment columns: Rfam 15.1 (first line) and candidate (second line).</p><pre class="mono" style="white-space:pre;overflow-x:auto">${E(c.full_row.rfam)}\n${E(c.full_row.proposed)}</pre></div>
+ ${fig("fig8_case_study_5S")}`}
+
+/* ---------------- methods */
+function method(){const f=S.funnel,s=S.summary,M=META.methods,v=S.verification;
+ return `<h1>Methods &amp; limitations</h1><p class="lede">A summary of each step. The methodology site, included with this browser, documents every step in full: the rules with examples, the input and output files and the scripts. Each step links to its page.</p>
+ <div class="actions"><a class="btn" href="methodology/index.html" target="_blank" rel="noopener">Open the methodology site ↗</a></div>
+ <div class="two">${fig("fig_methods_a4")}<div class="card"><h3 style="margin-top:0">Data collection</h3><div class="scroll"><table><tr><th>Step</th><th class="r">Families</th><th class="r">Sequences</th><th class="r">Chains</th></tr>
+ <tr><td>Rfam 15.1 seed alignments</td><td class="r">${fmt(f.rfam.families)}</td><td class="r">${fmt(f.rfam.seed_rows)}</td><td></td></tr>
+ <tr><td>with a 3D structure</td><td class="r">${f.with_3d.families}</td><td class="r">${f.with_3d.sequences}</td><td class="r">${fmt(f.with_3d.chains)}</td></tr>
+ <tr><td>wild type</td><td class="r">${f.wild_type.families}</td><td class="r">${f.wild_type.sequences}</td><td class="r">${fmt(f.wild_type.chains)}</td></tr>
+ <tr><td>complete, unmodified regions</td><td class="r">${f.usable.families}</td><td class="r">${f.usable.sequences}</td><td class="r">${fmt(f.usable.chains)}</td></tr>
+ <tr><td>RNA pairs</td><td class="r">${f.pairs.families}</td><td class="r" colspan="2">${s.pairs} pairs</td></tr>
+ <tr><td>aligned by STAR3D (${E(META.sets[SET].short.toLowerCase())})</td><td class="r">${s.families}</td><td class="r" colspan="2">${s.pairs_aligned} pairs</td></tr></table></div>
+ <h3>Exclusion of regions</h3><table>${Object.entries(f.excluded).filter(([k])=>k!=="eligible").map(([k,n])=>`<tr><td>${k.replaceAll("_"," ")}</td><td class="r">${fmt(n)}</td></tr>`).join("")}</table>
+ <p class="sm mut">Counts refer to compared regions (one per chain and seed sequence); each region is counted at the first criterion it fails.</p></div></div>
+ <h2>Steps</h2><div class="card msteps">${M.steps.map(x=>`<div class="mstep"><div class="n">${x.num}</div><div><h3>${E(x.title)}</h3><div class="sm">${x.text}</div>${ML(x.id)}</div></div>`).join("")}</div>
+ <h2>Verification of the results shown</h2><div class="card sm scroll"><p>For ${E(v.label)}, every pair was rebuilt from the STAR3D output files and checked against the analysis outputs:</p><table class="mini">
+ <tr><td>pair status agrees with the STAR3D run record</td><td class="r">${v.checks.run_record_agrees} / ${v.checks.pairs}</td></tr><tr><td>alignment header states minimum stack size ${META.sets[SET].stack}</td><td class="r">${v.checks.header_stack_size_ok} / ${v.checks.aligned}</td></tr>
+ <tr><td>STAR3D RMSD reproduced from the superposed coordinates</td><td class="r">${v.checks.rmsd_reproduced} / ${v.checks.aligned}</td></tr><tr><td>correspondence counts reproduced</td><td class="r">${v.checks.counts_reproduced} / ${v.checks.aligned}</td></tr>
+ <tr><td>C1′ distances reproduced (residues)</td><td class="r">${fmt(v.checks.distances_reproduced)} / ${fmt(v.checks.distances_checked)}</td></tr></table>
+ <p class="mut">Sources: <code>${E(v.sources.alignments)}</code>, <code>${E(v.sources.comparison)}</code>, run record <code>${E(v.sources.run_record)}</code>. The whole pipeline was rerun from scratch on 2 Dec 2026 and reproduced every result (<a href="downloads/FRESH_RUN_20261202.md">record</a>).</p></div>
+ <h2>Limitations</h2><div class="card"><ul class="sm">${M.limitations.map(x=>`<li>${x}</li>`).join("")}</ul></div>
+ <h2>Downloads</h2><div class="card sm scroll"><table>${[["pairs_selected.tsv","Selected pairs with species, resolution and seed sequences"],["eligible_regions.tsv","Matched regions used"],["candidate_review.tsv","Every reviewed region with the reason it was or was not used"],
+ ["pair_results_default.tsv","Per pair, default parameters: correspondences, differing by kind, disagreement"],["pair_results_stack2.tsv","The same, minimum stack size 2"],["inconsistent_matchings_default.tsv.gz","Every differing correspondence with its kind (default)"],["inconsistent_matchings_stack2.tsv.gz","The same, minimum stack size 2"],
+ ["base_pairs_default.tsv.gz","Every base pair and whether each alignment keeps it (default)"],["base_pairs_stack2.tsv.gz","The same, minimum stack size 2"],["geometry_default.tsv.gz","C1′ distances to both partners (default)"],["geometry_stack2.tsv.gz","The same, minimum stack size 2"],["comparison_default_vs_stack2.txt","Default vs stack size 2, overall and by family"],
+ ["why_disagreement_increased.md","Why the rate differs from the earlier project (18.6%)"],["FRESH_RUN_20261202.md","From-scratch rerun and its comparison with the earlier results"]].map(([f,dd])=>`<tr><td><a href="downloads/${f}">${f}</a></td><td>${dd}</td></tr>`).join("")}</table></div>`}
+
+/* ---------------- router */
+async function route(){const h=location.hash||"#/overview";const [_,v,arg]=h.split("/");
+ $$("#nav a").forEach(a=>a.classList.toggle("on",h.startsWith(a.getAttribute("href"))||(v==="pair"&&a.getAttribute("href")==="#/pairs")));
+ const app=$("#app");
+ if(v==="pair"){app.innerHTML='<p class="mut">Loading pair…</p>';PRESEL=h.split("/")[3]?decodeURIComponent(h.split("/")[3]):null;await pairView(decodeURIComponent(arg));window.scrollTo(0,0);return}
+ window.scrollTo(0,0);
+ if(v==="example"){app.innerHTML='<p class="mut">Loading…</p>';app.innerHTML=await example();return}
+ app.innerHTML=({disagreement,evidence,families,method}[v]||(v==="pairs"?()=>pairs(arg?decodeURIComponent(arg):""):overview))()}
+(async()=>{[META,S,S2,IDX]=await Promise.all(["data/meta.json",D("site.json"),`data/${OTHER}/site.json`,D("pairs_index.json")].map(u=>fetch(u).then(r=>{if(!r.ok)throw new Error(u+" "+r.status);return r.json()})));
+ $("#pset").innerHTML=Object.entries(META.sets).map(([k,x])=>`<button class="${k===SET?"on":""}" data-k="${k}" title="${E(x.label)}">${E(x.short)}</button>`).join("");$$("#pset button").forEach(b=>b.onclick=()=>{if(b.dataset.k!==SET)goSet(b.dataset.k)});
+ $("#banner").innerHTML=SET==="s2"?`<div><b>Supplementary analysis:</b> ${E(META.sets.s2.label)}. Every number, figure and pair view on this page uses these alignments. The main results use the <a href="#" onclick="goSet('default');return false">default parameters</a>.</div>`:"";
+ $("#foot").innerHTML=`Results browser for <i>RNA 3D Structure-Guided Refinement of Rfam Alignments</i>. Showing: ${E(META.sets[SET].label)}. Every number is read from the project's output files and checked against them (see Methods); the full methodology is in the <a href="methodology/index.html">methodology site</a>.`;
+ window.addEventListener("hashchange",route);route()})().catch(e=>{$("#app").innerHTML=`<div class="card">Could not load the data (${E(e)}). Serve this folder over HTTP, for example <code>python3 -m http.server</code>.</div>`});
+</script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+v1 never-reviewed intervals: 443 | IUPAC intervals: 11
+Counter({'ok': 454})
+Counter({'ready_with_coverage_flags': 386, 'ready': 66, 'technical_unusable_or_unresolved': 2})

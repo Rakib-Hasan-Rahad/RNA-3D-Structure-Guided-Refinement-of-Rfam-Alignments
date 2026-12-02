@@ -1,0 +1,34 @@
+[
+{
+"mode": "s2",
+"pair_id": "RF00169__rf00169_1lng_Bu_55_87__vs__rf00169_5nco_1d_6_103",
+"rc": 0,
+"elapsed": 0.38,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "s2",
+"pair_id": "RF01852__rf01852_7zjw_Fu_1_86__vs__rf01852_3rg5_Au_1_86",
+"rc": 0,
+"elapsed": 0.67,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "s2",
+"pair_id": "RF01852__rf01852_7zjw_Fu_1_86__vs__rf01852_3adb_Cu_2_88",
+"rc": 0,
+"elapsed": 0.67,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "s2",
+"pair_id": "RF01852__rf01852_7zjw_Fu_1_86__vs__rf01852_3w3s_Bu_1_95",
+"rc": 0,
+"elapsed": 0.59,
+"has_aln": true,
+"no_similar_stacks": false
+}
+]

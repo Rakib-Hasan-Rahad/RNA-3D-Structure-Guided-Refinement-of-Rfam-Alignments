@@ -1,0 +1,36 @@
+[
+{
+"id": "rf00169_1lng_bu_55_87",
+"rc": 0,
+"status": "cached"
+},
+{
+"id": "rf00169_5nco_1d_6_103",
+"rc": 0,
+"elapsed": 0.42,
+"attempt": 1,
+"status": "ok"
+},
+{
+"id": "rf01852_3adb_cu_2_88",
+"rc": 0,
+"status": "cached"
+},
+{
+"id": "rf01852_3rg5_au_1_86",
+"rc": 0,
+"status": "cached"
+},
+{
+"id": "rf01852_3w3s_bu_1_95",
+"rc": 0,
+"status": "cached"
+},
+{
+"id": "rf01852_7zjw_fu_1_86",
+"rc": 0,
+"elapsed": 0.41,
+"attempt": 1,
+"status": "ok"
+}
+]

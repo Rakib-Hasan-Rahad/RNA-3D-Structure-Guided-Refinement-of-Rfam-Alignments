@@ -1,0 +1,22 @@
+{
+ "s03": {
+  "finished_utc": "2026-11-13T11:24:58Z",
+  "rc": 3,
+  "seconds": 3606
+ },
+ "s04": {
+  "finished_utc": "2026-11-25T22:26:47Z",
+  "rc": 0,
+  "seconds": 12
+ },
+ "s05": {
+  "finished_utc": "2026-11-25T22:27:09Z",
+  "rc": 0,
+  "seconds": 22
+ },
+ "s06": {
+  "finished_utc": "2026-11-25T22:27:41Z",
+  "rc": 0,
+  "seconds": 32
+ }
+}

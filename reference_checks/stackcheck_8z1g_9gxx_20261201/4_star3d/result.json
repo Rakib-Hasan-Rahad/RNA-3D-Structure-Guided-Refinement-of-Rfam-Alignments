@@ -1,0 +1,46 @@
+{
+ "cpus": "160-167",
+ "elapsed_s": 0.48,
+ "exit_code": 0,
+ "family": "RF00005",
+ "host": "<batch-host>",
+ "identity": {
+  "a_sha256": "817bbfe5a15b5b529f3a9e47991457adef8d3b04a6646874d5a37b24c7231bc1",
+  "b_sha256": "e645dd17243dffa26f108edee6e0d1b86083929d3fd5ba92cd47703f5ed3fd46",
+  "cmd": "/usr/lib/jvm/jre-1.8.0-openjdk/bin/java -jar STAR3D.jar -o out/RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90__forward.aln -p rf00005_8z1g_tu_1_66 T rf00005_9gxx_yu_1_90 Y",
+  "direction": "rf00005_8z1g_tu_1_66:T -> rf00005_9gxx_yu_1_90:Y",
+  "jar": "e03ff7bcd7a6b88e91af049cf1ca591ec39fb3d06a796466fb1291f038a58618",
+  "java": "/usr/lib/jvm/jre-1.8.0-openjdk/bin/java",
+  "parameters": "defaults (-r 4.0 -s 3 -g -5 -e -2 -m 3 -i 0); -t not passed (thread_num=1)"
+ },
+ "inputs_changed": [],
+ "intermediates_mutated": [],
+ "max_rss_kb": 130964,
+ "outputs": {
+  "out/RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90__forward.aln": {
+   "bytes": 654,
+   "sha256": "e83febf018455dc4abf09212877e888afb963ddb32e829a4dea8ef547b5a530c"
+  },
+  "out/RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90__forward.aln.pdb": {
+   "bytes": 272064,
+   "sha256": "f387815b000d27894fbe016b704efcd248719e98c482e78334213a7975aff4dc"
+  }
+ },
+ "pair_id": "RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90",
+ "parsed": {
+  "declared": 25,
+  "header_ok": true,
+  "one_to_one": true,
+  "parsed": 25,
+  "rmsd": 2.91
+ },
+ "preprocess": {
+  "a": "rf00005_8z1g_tu_1_66__T__817bbfe5a15b",
+  "b": "rf00005_9gxx_yu_1_90__Y__e645dd17243d"
+ },
+ "status": "valid_alignment",
+ "stderr_tail": "",
+ "stdout_tail": "",
+ "superposition": "available",
+ "utc": "2026-11-13T10:02:04Z"
+}

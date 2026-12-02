@@ -1,0 +1,4 @@
+region_id	pair_id	family	length	start_unit	end_unit	ss_composition	median_d_rfam	median_d_star3d	distance_favours	interactions_kept_only_star3d	interactions_kept_only_rfam	noncanonical_kept_only_star3d	noncanonical_kept_only_rfam	interactions_favour	verdict
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90:A:region_001	RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	RF00005	7	8Z1G|1|T|G|1	8Z1G|1|T|A|7	paired:7	15.52	0.96	STAR3D	0	0	0	0	neutral	distance_only_STAR3D
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90:A:region_002	RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	RF00005	4	8Z1G|1|T|A|44	8Z1G|1|T|G|47	paired:4	16.655	2.25	STAR3D	0	1	0	0	Rfam	conflicting
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90:A:region_003	RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	RF00005	14	8Z1G|1|T|G|53	8Z1G|1|T|A|66	exterior:1;hairpin_loop:1;paired:12	14.535	2.46	STAR3D	0	2	0	0	Rfam	conflicting

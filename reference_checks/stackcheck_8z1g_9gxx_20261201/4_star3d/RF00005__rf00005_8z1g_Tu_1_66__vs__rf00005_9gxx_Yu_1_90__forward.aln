@@ -1,0 +1,41 @@
+#STAR3d alignment for rf00005_8z1g_tu_1_66_T and rf00005_9gxx_yu_1_90_Y (2026/11/13 04:02:04)
+############
+#Parameters#
+############
+#RMSD cutoff: 4.0A
+#Minimum stack size: 3
+#Gap open penalty: -5.0
+#Gap extension penalty: -2.0
+#Match score: 3.0
+#Mismatch score: 0.0
+#########
+#Results#
+#########
+#Aligned nucleotide: 25
+#Alignment RMSD: 2.91A
+#Nucleotide mapping:
+T:1<->Y:4
+T:2<->Y:5
+T:3<->Y:6
+T:4<->Y:7
+T:5<->Y:49
+T:6<->Y:50
+T:7<->Y:51
+T:44<->Y:52
+T:45<->Y:53
+T:46<->Y:54
+T:47<->Y:55
+T:53<->Y:57
+T:54<->Y:58
+T:55<->Y:59
+T:56<->Y:60
+T:57<->Y:61
+T:58<->Y:62
+T:59<->Y:63
+T:60<->Y:64
+T:61<->Y:65
+T:62<->Y:66
+T:63<->Y:67
+T:64<->Y:68
+T:65<->Y:69
+T:66<->Y:70

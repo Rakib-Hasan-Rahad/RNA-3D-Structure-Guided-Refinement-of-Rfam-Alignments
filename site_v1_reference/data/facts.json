@@ -1,0 +1,1312 @@
+{
+ "step1": {
+  "families": 4227,
+  "seed_rows": 109390,
+  "links": 383,
+  "link_rows": 172,
+  "link_entries": 306,
+  "families_with_link": 74,
+  "families_2plus_linked_seqs": 31,
+  "leads": 195,
+  "rows_non_acgu": 474,
+  "gates_pass": 19
+ },
+ "stages": {
+  "evidence_records": 39514,
+  "evidence_by_source": {
+   "explicit_seed_row_tag": 383,
+   "step1_lead_GF_CC": 194,
+   "step1_lead_GR_chainless": 1,
+   "rfam_mapping:rfam_pdb_gz": 12806,
+   "rfam_mapping:pdb_full_region": 26130
+  },
+  "candidate_chains": 26152,
+  "candidate_entries": 4098,
+  "chain_screening": {
+   "no_exact_seed_match": 23601,
+   "exact_seed_match": 1855,
+   "search_incomplete": 145,
+   "ambiguous_seed_match": 461,
+   "wildcard_only_needs_mmcif": 90
+  },
+  "candidate_intervals": 2319,
+  "interval_status": {
+   "exact_unique": 1807,
+   "ambiguous_rows": 460,
+   "ambiguous_multiple_intervals": 2,
+   "resolved_by_explicit_tag": 50
+  },
+  "family_discovery": {
+   "exact_seed_match_found": 105,
+   "no_candidate_in_searched_sources": 4058,
+   "candidate_found_no_exact_seed_match": 56,
+   "search_incomplete": 8
+  },
+  "entry_metadata": 1624,
+  "entry_status": {
+   "current": 1600,
+   "obsolete": 24
+  },
+  "wildcard_rescreen": 14
+ },
+ "origin": {
+  "keys_current": 234,
+  "keys_ever": 236,
+  "outcomes": {
+   "not_found": 85,
+   "whole_chain_found": 103,
+   "interval_found_flank_differs": 36,
+   "unknown_residues_in_chain": 10
+  },
+  "routes": {
+   "blastn": 174,
+   "assembly": 47,
+   "": 10,
+   "megablast": 5
+  },
+  "independence_basis": {
+   "(none)": 130,
+   "long_record": 29,
+   "genome_assembly": 47,
+   "record_predates_structure": 18,
+   "genome_assembly(local)": 3,
+   "genome_assembly(local);long_record": 8,
+   "genome_assembly(local);record_predates_structure": 1
+  },
+  "dispositions": {
+   "documented_engineering_or_non_native_flank": 25,
+   "no_whole_chain_match_in_searched_references (origin unresolved; not used)": 90,
+   "exact_independent_sequence_support": 105,
+   "not_searchable_unknown_residues [no chain currently references this key]": 10,
+   "exact_independent_sequence_support (no chain decision uses it) [no chain currently references this key]": 1,
+   "no_whole_chain_match_in_searched_references (origin unresolved; not used) [no chain currently references this key]": 3,
+   "removed_from_queue: chain has no possible partner or key superseded; cached result kept; chain not used": 2
+  },
+  "whole_chain_hits": {
+   "no|pdb_derived_record": 73,
+   "yes|genome_assembly": 218,
+   "yes|record_predates_structure": 19,
+   "yes|long_record": 37,
+   "no|short_record_not_older_than_structure": 6,
+   "yes|refseq_transcript": 29
+  }
+ },
+ "chain_review": {
+  "rows": 2333,
+  "decisions": {
+   "verified_natural": 844,
+   "not_evaluated_cannot_outrank_selected": 142,
+   "provisional_origin": 609,
+   "not_primary_ambiguous_rows": 401,
+   "not_evaluated_no_possible_partner": 301,
+   "excluded_engineered": 34,
+   "not_primary_ambiguous_multiple_intervals": 2
+  },
+  "reasons": {
+   "verified_natural:WHOLE_CHAIN_INDEPENDENT_RECORD": 844,
+   "not_evaluated_cannot_outrank_selected": 142,
+   "provisional_origin:GENOME_NOT_FOUND": 381,
+   "not_primary_ambiguous_rows": 401,
+   "provisional_origin:FLANK_DIFFERS_FROM_REFERENCE_NATURAL_SOURCE": 7,
+   "not_evaluated_no_possible_partner": 301,
+   "provisional_origin:SPECIES_UNRESOLVED": 114,
+   "provisional_origin:TRNA_3PRIME_CCA_POSSIBLY_NOT_ENCODED": 84,
+   "provisional_origin:UNKNOWN_RESIDUES_IN_CHAIN": 23,
+   "excluded_engineered:NON_NATIVE_FLANK_AT_LOCUS": 24,
+   "not_primary_ambiguous_multiple_intervals": 2,
+   "excluded_engineered:DOCUMENTED_CONSTRUCT_CHANGE": 10
+  },
+  "technical": {
+   "ready": 725,
+   "(not reviewed)": 846,
+   "ready_with_coverage_flags": 752,
+   "technical_unusable_or_unresolved": 10
+  },
+  "species_basis": {
+   "mmcif_entity_src_nat": 1044,
+   "(none)": 846,
+   "mmcif_entity_src_gen": 125,
+   "mmcif_pdbx_entity_src_syn": 194,
+   "no_source_annotation": 78,
+   "placeholder_taxon_only": 36,
+   "mmcif_entity_src_gen_by_name": 6,
+   "description_binomial": 4
+  }
+ },
+ "pair_candidates": {
+  "selected": 570,
+  "pruned_cannot_outrank_selected": 112979,
+  "eligible_alternate": 3540,
+  "member_not_eligible": 57602
+ },
+ "family_outcomes": {
+  "eligible_pairs_selected": 11,
+  "exact_match_single_sequence_no_pair_possible": 64,
+  "no_candidate_in_searched_sources": 4058,
+  "pair_possible_no_eligible_pair": 24,
+  "candidate_found_no_exact_seed_match": 64,
+  "no_different_species_pair_possible": 6
+ },
+ "pairs": {
+  "n": 570,
+  "by_family": {
+   "RF00001 5S_rRNA": 171,
+   "RF00002 5_8S_rRNA": 10,
+   "RF00005 tRNA": 381,
+   "RF00015 U4": 1,
+   "RF00023 tmRNA": 1,
+   "RF00026 U6": 1,
+   "RF00169 Bacteria_small_SRP": 1,
+   "RF00177 SSU_rRNA_bacteria": 1,
+   "RF00522 PreQ1": 1,
+   "RF01852 tRNA-Sec": 1,
+   "RF03087 ROOL": 1
+  },
+  "chains": 138,
+  "entries": 126,
+  "species": 37,
+  "seed_rows": 72
+ },
+ "staged_files": 138,
+ "crosswalk_rows": 17514,
+ "reference_rows": 91437,
+ "step2_gates": {
+  "g1_all_families_one_status": true,
+  "g1_outcome_counts": {
+   "candidate_found_no_exact_seed_match": 64,
+   "eligible_pairs_selected": 11,
+   "exact_match_single_sequence_no_pair_possible": 64,
+   "no_candidate_in_searched_sources": 4058,
+   "no_different_species_pair_possible": 6,
+   "pair_possible_no_eligible_pair": 24
+  },
+  "g2_primary_jobs_meet_all_rules": true,
+  "g2_violations": [],
+  "g3_staged_files_valid": true,
+  "g3_violations": [],
+  "g4_reference_endpoints_round_trip": true,
+  "g4_unobserved_distinct_from_gap": true,
+  "g5_selected_outranks_all_alternatives_and_bounds": true,
+  "g6_tests_pass": true,
+  "g6_tests_summary": "29 passed in 5.14s",
+  "g7_end_to_end_trace": "Pair RF00522__rf00522_6vuh_Au_1_33__vs__rf00522_7rex_Au_1_34 (RF00522 PreQ1): query 6VUH_A [Caldanaerobacter subterraneus (911092)] seed row URS000080E32E_119072/1-33; target 7REX_A [Carnobacterium antarcticum (2126436)] seed row URS00023119CB_2126436/1-34.\nRfam column 6 (consensus): query C = A:1 (staged rf00522_6vuh_Au_1_33 A:1), target U = A:1 (staged rf00522_7rex_Au_1_34 A:1).\n  crosswalk RF00522__6VUH_A__1-33: col 6 -> ungapped 1 -> A/1 -> auth A:1 (C) -> inputs_star3d/rf00522_6vuh_Au_1_33.pdb A:1\n  crosswalk RF00522__7REX_A__1-34: col 6 -> ungapped 1 -> A/1 -> auth A:1 (U) -> inputs_star3d/rf00522_7rex_Au_1_34.pdb A:1\nOrigin: query verified_natural (NC_003869.1:1523221-1523253- [assembly:GCF_000007085.1; genome_assembly]); target verified_natural (NZ_JBHSQC010000023.1:2567-2600- [assembly:GCF_042658365.1; genome_assembly]).",
+  "g7_workbook_reconciles_with_tsvs": true,
+  "g8_earlier_files_modified": [],
+  "g8_earlier_study_files_unchanged": true,
+  "g8_step1_unchanged": true
+ },
+ "step3": {
+  "runs": 570,
+  "status": {
+   "valid_alignment": 538,
+   "no_alignment": 32
+  },
+  "environment": {
+   "native Linux x86_64 batch host": 540,
+   "Docker (star3d-runtime:1)": 30
+  },
+  "source": {
+   "new run for step2_r8": 35,
+   "reused from step2_final": 535
+  },
+  "identity_ok": 570,
+  "preprocess_dirs": 138
+ },
+ "step4": {
+  "overall": {
+   "total_observations": 49739,
+   "same_partner": 39403,
+   "different_partner": 4676,
+   "rfam_only": 3234,
+   "star3d_only": 1086,
+   "differences": 8996,
+   "denominator": 48399,
+   "rate": 0.1859,
+   "different_partner_rate": "4676/44079",
+   "neither": 796,
+   "unassessable": {
+    "same_partner": 0,
+    "different_partner": 65,
+    "rfam_only": 479,
+    "star3d_only": 0
+   },
+   "unassessable_total": 544
+  },
+  "sets": {
+   "unit": "residue correspondences (edges), both endpoints observed",
+   "shared": 39403,
+   "rfam_only": 7910,
+   "star3d_only": 5827,
+   "union": 53140,
+   "symmetric_difference": 13737,
+   "set_difference_rate": 0.2585
+  },
+  "checks": {
+   "every_A_observation_one_outcome": true,
+   "partition_sums_to_total": true,
+   "numerator_equals_categories": true,
+   "different_partner_matches_audit": true,
+   "edge_sets_consistent": true,
+   "offset_population_is_different_partner": true,
+   "families_sum_to_total": true
+  },
+  "aligned_pairs": 538,
+  "aligned_families": 10,
+  "regions": 2323,
+  "residue_rows": 99570,
+  "family_overall": [
+   {
+    "family": "RF00001",
+    "family_id": "5S_rRNA",
+    "pairs": "171",
+    "total_observations": "20003",
+    "same_partner": "16913",
+    "different_partner": "1821",
+    "rfam_only": "481",
+    "star3d_only": "520",
+    "differences": "2822",
+    "denominator": "19735",
+    "rate": "0.143",
+    "different_partner_rate": "1821/18734",
+    "neither": "171",
+    "unassessable_total": "97",
+    "unassessable_same_partner": "0",
+    "unassessable_different_partner": "5",
+    "unassessable_rfam_only": "92",
+    "unassessable_star3d_only": "0"
+   },
+   {
+    "family": "RF00002",
+    "family_id": "5_8S_rRNA",
+    "pairs": "10",
+    "total_observations": "1528",
+    "same_partner": "1092",
+    "different_partner": "152",
+    "rfam_only": "114",
+    "star3d_only": "46",
+    "differences": "312",
+    "denominator": "1404",
+    "rate": "0.2222",
+    "different_partner_rate": "152/1244",
+    "neither": "88",
+    "unassessable_total": "36",
+    "unassessable_same_partner": "0",
+    "unassessable_different_partner": "9",
+    "unassessable_rfam_only": "27",
+    "unassessable_star3d_only": "0"
+   },
+   {
+    "family": "RF00005",
+    "family_id": "tRNA",
+    "pairs": "350",
+    "total_observations": "25766",
+    "same_partner": "19536",
+    "different_partner": "2444",
+    "rfam_only": "2525",
+    "star3d_only": "464",
+    "differences": "5433",
+    "denominator": "24969",
+    "rate": "0.2176",
+    "different_partner_rate": "2444/21980",
+    "neither": "466",
+    "unassessable_total": "331",
+    "unassessable_same_partner": "0",
+    "unassessable_different_partner": "51",
+    "unassessable_rfam_only": "280",
+    "unassessable_star3d_only": "0"
+   },
+   {
+    "family": "RF00015",
+    "family_id": "U4",
+    "pairs": "1",
+    "total_observations": "67",
+    "same_partner": "59",
+    "different_partner": "0",
+    "rfam_only": "4",
+    "star3d_only": "1",
+    "differences": "5",
+    "denominator": "64",
+    "rate": "0.0781",
+    "different_partner_rate": "0/59",
+    "neither": "0",
+    "unassessable_total": "3",
+    "unassessable_same_partner": "0",
+    "unassessable_different_partner": "0",
+    "unassessable_rfam_only": "3",
+    "unassessable_star3d_only": "0"
+   },
+   {
+    "family": "RF00026",
+    "family_id": "U6",
+    "pairs": "1",
+    "total_observations": "107",
+    "same_partner": "83",
+    "different_partner": "3",
+    "rfam_only": "4",
+    "star3d_only": "3",
+    "differences": "10",
+    "denominator": "93",
+    "rate": "0.1075",
+    "different_partner_rate": "3/86",
+    "neither": "4",
+    "unassessable_total": "10",
+    "unassessable_same_partner": "0",
+    "unassessable_different_partner": "0",
+    "unassessable_rfam_only": "10",
+    "unassessable_star3d_only": "0"
+   },
+   {
+    "family": "RF00169",
+    "family_id": "Bacteria_small_SRP",
+    "pairs": "1",
+    "total_observations": "33",
+    "same_partner": "0",
+    "different_partner": "32",
+    "rfam_only": "1",
+    "star3d_only": "0",
+    "differences": "33",
+    "denominator": "33",
+    "rate": "1.0",
+    "different_partner_rate": "32/32",
+    "neither": "0",
+    "unassessable_total": "0",
+    "unassessable_same_partner": "0",
+    "unassessable_different_partner": "0",
+    "unassessable_rfam_only": "0",
+    "unassessable_star3d_only": "0"
+   },
+   {
+    "family": "RF00177",
+    "family_id": "SSU_rRNA_bacteria",
+    "pairs": "1",
+    "total_observations": "1536",
+    "same_partner": "1402",
+    "different_partner": "78",
+    "rfam_only": "18",
+    "star3d_only": "10",
+    "differences": "106",
+    "denominator": "1508",
+    "rate": "0.0703",
+    "different_partner_rate": "78/1480",
+    "neither": "15",
+    "unassessable_total": "13",
+    "unassessable_same_partner": "0",
+    "unassessable_different_partner": "0",
+    "unassessable_rfam_only": "13",
+    "unassessable_star3d_only": "0"
+   },
+   {
+    "family": "RF00522",
+    "family_id": "PreQ1",
+    "pairs": "1",
+    "total_observations": "33",
+    "same_partner": "16",
+    "different_partner": "15",
+    "rfam_only": "1",
+    "star3d_only": "1",
+    "differences": "17",
+    "denominator": "33",
+    "rate": "0.5152",
+    "different_partner_rate": "15/31",
+    "neither": "0",
+    "unassessable_total": "0",
+    "unassessable_same_partner": "0",
+    "unassessable_different_partner": "0",
+    "unassessable_rfam_only": "0",
+    "unassessable_star3d_only": "0"
+   },
+   {
+    "family": "RF01852",
+    "family_id": "tRNA-Sec",
+    "pairs": "1",
+    "total_observations": "86",
+    "same_partner": "81",
+    "different_partner": "5",
+    "rfam_only": "0",
+    "star3d_only": "0",
+    "differences": "5",
+    "denominator": "86",
+    "rate": "0.0581",
+    "different_partner_rate": "5/86",
+    "neither": "0",
+    "unassessable_total": "0",
+    "unassessable_same_partner": "0",
+    "unassessable_different_partner": "0",
+    "unassessable_rfam_only": "0",
+    "unassessable_star3d_only": "0"
+   },
+   {
+    "family": "RF03087",
+    "family_id": "ROOL",
+    "pairs": "1",
+    "total_observations": "580",
+    "same_partner": "221",
+    "different_partner": "126",
+    "rfam_only": "86",
+    "star3d_only": "41",
+    "differences": "253",
+    "denominator": "474",
+    "rate": "0.5338",
+    "different_partner_rate": "126/347",
+    "neither": "52",
+    "unassessable_total": "54",
+    "unassessable_same_partner": "0",
+    "unassessable_different_partner": "0",
+    "unassessable_rfam_only": "54",
+    "unassessable_star3d_only": "0"
+   }
+  ],
+  "patterns": {
+   "register_shift_at_gap": 3003,
+   "isolated_shift_at_gap": 220,
+   "other": 271,
+   "loop_rearrangement": 295,
+   "register_shift": 102,
+   "global_misregistration": 785
+  },
+  "offsets": {
+   "1": 2113,
+   "-1": 1783,
+   "2": 235,
+   "-2": 201,
+   "-3": 82,
+   "3": 50,
+   "-4": 27,
+   "-8": 25,
+   "4": 21,
+   "8": 21,
+   "-7": 20,
+   "-5": 14
+  }
+ },
+ "step6": {
+  "claims": [
+   {
+    "claim": "Pairs attempted / aligned / no alignment / technical failures",
+    "value": "570 / 538 / 32 / 0",
+    "denominator": "570 jobs",
+    "definition": "STAR3D v1.2 one forward run per pair; 'No similar stacks' in stdout = no alignment",
+    "source": "outputs/03_star3d/step2_r8/returned/ledger.json; runs/*/result.json",
+    "status": "CONFIRMED",
+    "note": "32 = 31 RF00005 + 1 RF00023; exit code 0 in all 32"
+   },
+   {
+    "claim": "Cohort composition",
+    "value": "11 families; 138 chains; 126 PDB entries; 72 seed rows (distinct sequences); 37 species",
+    "denominator": "570 pairs",
+    "definition": "from step3_jobs.tsv",
+    "source": "outputs/03_star3d/step2_r8/step3_jobs.tsv",
+    "status": "CONFIRMED",
+    "note": ""
+   },
+   {
+    "claim": "535 earlier runs reused unchanged",
+    "value": "535 identical job fields; 570/570 result identity = job",
+    "denominator": "570",
+    "definition": "direction, a/b input sha256, STAR3D jar sha256 e03ff7bc..., parameters, command",
+    "source": "audit recheck of result.json vs step3_jobs (final and r8)",
+    "status": "CONFIRMED",
+    "note": "505 reused runs native Linux, 30 in an x86-64 container on macOS, 35 new native; same jar and Java 8"
+   },
+   {
+    "claim": "Origin checks resolved",
+    "value": "234 current checks: not_found 85, whole_chain_found 103, interval_found_flank_differs 36, unknown_residues_in_chain 10",
+    "denominator": "236 keys ever cached",
+    "definition": "search completed for every current key; 'resolved' = search finished, NOT natural origin established",
+    "source": "origin_check_reconciliation.tsv",
+    "status": "CORRECTED WORDING",
+    "note": "Only 103 keys have exact independent support; 85 not found and 36 flank-differs remain of unresolved origin and are not used. 2 cached keys left the queue (no partner / superseded)"
+   },
+   {
+    "claim": "Cohort chains are natural",
+    "value": "138/138 verified_natural",
+    "denominator": "138 chains",
+    "definition": "exact full-chain match in an independent non-PDB record of the stated species",
+    "source": "origin_summary.json",
+    "status": "CONFIRMED with caveat",
+    "note": "evidence: genome assembly 72, record >= chain+50 nt 38, only a record older than the structure 28 (mostly 1980s direct RNA-sequencing entries of tRNA/5S)"
+   },
+   {
+    "claim": "R8 megablast searches",
+    "value": "5 species; 2 whole-chain found (C. albicans X16634.1; T. thermophila J01893.1), 3 not found",
+    "denominator": "5 searches",
+    "definition": "core_nt, txid[Organism:exp], megablast word 28, E=10, hitlist 50, no filter; hits confirmed by exact string search of efetched record",
+    "source": "cache/blast/*.megablast.xml; SCIENTIFIC_AUDIT.md table",
+    "status": "CORRECTED WORDING",
+    "note": "replace 'megablast finds the same hits' with: every 100%-identical full-length hit of a query >=28 nt contains a 28-nt seed; 3 of 5 hit lists were saturated at 50"
+   },
+   {
+    "claim": "Overall difference rate",
+    "value": "8996/48399 (18.6%)",
+    "denominator": "assessable RNA A nucleotides",
+    "definition": "(D+R+S)/(A+D+R+S), A->B view",
+    "source": "overall_metric.json; verify.py recount",
+    "status": "CONFIRMED",
+    "note": "pair-bootstrap CI 16.8-20.5 ignores shared molecules; describe as descriptive"
+   },
+   {
+    "claim": "Canonical A-U/G-C kept at disagreements",
+    "value": "MC-Annotate Rfam 648/1290 (50.2%) vs STAR3D 636/1290 (49.3%); FR3D Rfam 626/1261 (49.6%) vs STAR3D 579/1261 (45.9%)",
+    "denominator": "common eligible source pairs touching a disagreement; 326 RNA pairs, 8 families",
+    "definition": "same oriented LW class between mapped counterparts; A->B; source identities define type",
+    "source": "interaction_summary.json; interaction_preservation_by_family.tsv",
+    "status": "CONFIRMED, WORDING",
+    "note": "diff MC -0.9 pts, pair CI [-5.0, 3.1], sequence-vertex CI [-12.4, 10.9]"
+   },
+   {
+    "claim": "G-U wobble kept at disagreements",
+    "value": "MC-Annotate Rfam 33/130 (25.4%) vs STAR3D 59/130 (45.4%); FR3D Rfam 15/90 (16.7%) vs STAR3D 40/90 (44.4%)",
+    "denominator": "common eligible source pairs touching a disagreement; 110 RNA pairs, 6 families",
+    "definition": "same oriented LW class between mapped counterparts; A->B; source identities define type",
+    "source": "interaction_summary.json; interaction_preservation_by_family.tsv",
+    "status": "CONFIRMED, REINTERPRETED",
+    "note": "diff MC +20.0 pts, pair CI [9.0, 31.1], sequence-vertex CI [-8.6, 48.0]"
+   },
+   {
+    "claim": "Non-cWW noncanonical kept at disagreements (old '8.9 vs 23.5')",
+    "value": "MC-Annotate Rfam 43/481 (8.9%) vs STAR3D 113/481 (23.5%); FR3D Rfam 78/504 (15.5%) vs STAR3D 142/504 (28.2%)",
+    "denominator": "common eligible source pairs touching a disagreement; 240 RNA pairs, 8 families",
+    "definition": "same oriented LW class between mapped counterparts; A->B; source identities define type",
+    "source": "interaction_summary.json; interaction_preservation_by_family.tsv",
+    "status": "CONFIRMED, REINTERPRETED",
+    "note": "diff MC +14.5 pts, pair CI [8.7, 20.2], sequence-vertex CI [-7.8, 36.7]"
+   },
+   {
+    "claim": "All noncanonical kept at disagreements",
+    "value": "MC-Annotate Rfam 81/588 (13.8%) vs STAR3D 162/588 (27.6%); FR3D Rfam 91/569 (16.0%) vs STAR3D 180/569 (31.6%)",
+    "denominator": "common eligible source pairs touching a disagreement; 253 RNA pairs, 8 families",
+    "definition": "same oriented LW class between mapped counterparts; A->B; source identities define type",
+    "source": "interaction_summary.json; interaction_preservation_by_family.tsv",
+    "status": "CONFIRMED, REINTERPRETED",
+    "note": "diff MC +13.8 pts, pair CI [8.7, 19.0], sequence-vertex CI [-4.2, 32.2]"
+   },
+   {
+    "claim": "Noncanonical effect by family",
+    "value": "{\"RF00001\": 0.3174, \"RF00002\": 0.4286, \"RF00005\": -0.092}",
+    "denominator": "families with >=10 common pairs",
+    "definition": "STAR3D - Rfam same-class rate",
+    "source": "interaction_summary.json family_level",
+    "status": "CORRECTED",
+    "note": "positive in 5S rRNA, NEGATIVE in tRNA (Rfam higher); pooled effect driven by 5S rRNA"
+   },
+   {
+    "claim": "14.6-point CI 8.7-20.2",
+    "value": "reproduced exactly (pair bootstrap)",
+    "denominator": "481 common non-cWW pairs",
+    "definition": "2,000 resamples of whole RNA pairs, seed 20261125",
+    "source": "s52 / audit",
+    "status": "NOT DEFENSIBLE AS STATED",
+    "note": "under a sequence-vertex bootstrap that respects shared molecules: -7.8 to 36.7; report descriptively with family results"
+   },
+   {
+    "claim": "Whole compared interval, noncanonical",
+    "value": "Rfam 1894/3876 (48.9%) vs STAR3D 1975/3876 (50.9%)",
+    "denominator": "all common eligible source pairs",
+    "definition": "same class",
+    "source": "interaction_summary.json",
+    "status": "NEW",
+    "note": "effect ~2 points; disagreement-conditioned result must not be generalised"
+   },
+   {
+    "claim": "Candidate corrections 221 vs 111",
+    "value": "old: {'distance_only_STAR3D': 428, 'conflicting': 211, 'unresolved': 92, 'supports_STAR3D': 221, 'supports_Rfam': 111, 'distance_only_Rfam': 92}",
+    "denominator": "1,155 A-side regions",
+    "definition": "s53 verdict with STAR3D-frame distance veto",
+    "source": "candidate_corrections.json",
+    "status": "WITHDRAWN",
+    "note": "s53 counted unmapped Rfam endpoints as STAR3D gains and vetoed with a STAR3D-frame distance"
+   },
+   {
+    "claim": "Region support (audit)",
+    "value": "{\"no_interaction_difference\": 271, \"unassessable\": 295, \"STAR3D_weak_single_annotator\": 79, \"Rfam_weak_single_annotator\": 52, \"STAR3D_moderate\": 144, \"Rfam_strong\": 55, \"STAR3D_strong\": 74, \"Rfam_moderate\": 153, \"tied\": 29, \"mixed_annotators_disagree\": 3}",
+    "denominator": "1,155 regions",
+    "definition": "interaction evidence on common eligible set; both annotators; distance never decides",
+    "source": "region_support_audit.tsv",
+    "status": "REPLACES 221/111",
+    "note": "STAR3D strong+moderate 218 vs Rfam 208; strong 74 vs 55"
+   },
+   {
+    "claim": "Proposed correction RF00001 mycobacterial helix IV",
+    "value": "2 rows changed, {'X75601.1/91-203': 15, 'X55251.1/3-116': 14} residues moved; FR3D pairs at proposed columns supported by 11-16 of 17 other rows (0-1 before)",
+    "denominator": "8 FR3D pairs per M. tuberculosis chain",
+    "definition": "row-level, STAR3D majority over 18 partners; tested with FR3D column consistency",
+    "source": "correction_case/",
+    "status": "CANDIDATE FOR CURATOR REVIEW",
+    "note": "conflict: canonical/G-U pairs at SS_cons columns 30 -> 27; SS_cons itself disagrees with 3D in this window"
+   },
+   {
+    "claim": "Fig.3 example C1' RMS 3.94 -> 1.21 A",
+    "value": "pair 7KGB_B vs 9QT5_2",
+    "denominator": "1 pair",
+    "definition": "C1' RMS in STAR3D's fitted frame",
+    "source": "pair.json geom",
+    "status": "DOWNWEIGHTED",
+    "note": "favours STAR3D by construction; not used as evidence"
+   },
+   {
+    "claim": "Independence of interaction evaluation",
+    "value": "MC-Annotate annotations are STAR3D's own preprocessing; STAR3D's loop score rewards matching annotated W/H/S pairs (LoopAlign.multi_pairing_align)",
+    "denominator": "",
+    "definition": "",
+    "source": "work/star3d_src/STAR3D_source/src/LoopAlign.java, Lib.java",
+    "status": "CORRECTED",
+    "note": "FR3D (pinned 288f98c) added as independent annotator; direction replicated"
+   },
+   {
+    "claim": "Rfam uses no 3D information",
+    "value": "false: Rfam 15.0 improved 65 families with 3D structures; RF00001 seed in 15.1 has no 3D-curated rows",
+    "denominator": "",
+    "definition": "",
+    "source": "Rfam 15 paper; Rfam docs",
+    "status": "CORRECTED",
+    "note": ""
+   },
+   {
+    "claim": "AlphaFold/evolutionary benefit",
+    "value": "not tested",
+    "denominator": "",
+    "definition": "",
+    "source": "",
+    "status": "REWORDED as potential relevance",
+    "note": ""
+   }
+  ],
+  "region_summary": {
+   "regions": 1155,
+   "interaction_tiers": {
+    "no_interaction_difference": 271,
+    "unassessable": 295,
+    "STAR3D_weak_single_annotator": 79,
+    "Rfam_weak_single_annotator": 52,
+    "STAR3D_moderate": 144,
+    "Rfam_strong": 55,
+    "STAR3D_strong": 74,
+    "Rfam_moderate": 153,
+    "tied": 29,
+    "mixed_annotators_disagree": 3
+   },
+   "interaction_tiers_by_family": {
+    "RF00001": {
+     "no_interaction_difference": 120,
+     "unassessable": 64,
+     "STAR3D_weak_single_annotator": 27,
+     "Rfam_weak_single_annotator": 19,
+     "STAR3D_moderate": 75,
+     "Rfam_strong": 42,
+     "STAR3D_strong": 60,
+     "Rfam_moderate": 36,
+     "tied": 5
+    },
+    "RF00002": {
+     "no_interaction_difference": 6,
+     "Rfam_moderate": 2,
+     "Rfam_strong": 1,
+     "unassessable": 19,
+     "STAR3D_weak_single_annotator": 1,
+     "STAR3D_moderate": 1,
+     "STAR3D_strong": 3
+    },
+    "RF00005": {
+     "unassessable": 202,
+     "no_interaction_difference": 128,
+     "Rfam_moderate": 110,
+     "tied": 24,
+     "Rfam_weak_single_annotator": 29,
+     "STAR3D_moderate": 62,
+     "STAR3D_weak_single_annotator": 49,
+     "Rfam_strong": 10,
+     "STAR3D_strong": 5,
+     "mixed_annotators_disagree": 2
+    },
+    "RF00026": {
+     "STAR3D_strong": 1
+    },
+    "RF00169": {
+     "mixed_annotators_disagree": 1,
+     "Rfam_weak_single_annotator": 1
+    },
+    "RF00177": {
+     "STAR3D_moderate": 4,
+     "unassessable": 1,
+     "Rfam_weak_single_annotator": 2,
+     "no_interaction_difference": 6
+    },
+    "RF00522": {
+     "STAR3D_weak_single_annotator": 1,
+     "STAR3D_strong": 1
+    },
+    "RF01852": {
+     "no_interaction_difference": 1
+    },
+    "RF03087": {
+     "unassessable": 9,
+     "Rfam_moderate": 5,
+     "no_interaction_difference": 10,
+     "STAR3D_strong": 4,
+     "Rfam_strong": 2,
+     "STAR3D_moderate": 2,
+     "Rfam_weak_single_annotator": 1,
+     "STAR3D_weak_single_annotator": 1
+    }
+   },
+   "interaction_tier_vs_distance": {
+    "Rfam_moderate": {
+     "Rfam": 55,
+     "STAR3D": 81,
+     "neutral": 17
+    },
+    "Rfam_strong": {
+     "STAR3D": 34,
+     "neutral": 20,
+     "Rfam": 1
+    },
+    "Rfam_weak_single_annotator": {
+     "STAR3D": 33,
+     "Rfam": 12,
+     "neutral": 7
+    },
+    "STAR3D_moderate": {
+     "STAR3D": 99,
+     "neutral": 21,
+     "Rfam": 24
+    },
+    "STAR3D_strong": {
+     "STAR3D": 69,
+     "Rfam": 2,
+     "neutral": 3
+    },
+    "STAR3D_weak_single_annotator": {
+     "STAR3D": 51,
+     "Rfam": 19,
+     "neutral": 9
+    },
+    "mixed_annotators_disagree": {
+     "Rfam": 2,
+     "STAR3D": 1
+    },
+    "no_interaction_difference": {
+     "STAR3D": 189,
+     "neutral": 46,
+     "Rfam": 36
+    },
+    "tied": {
+     "STAR3D": 24,
+     "neutral": 3,
+     "Rfam": 2
+    },
+    "unassessable": {
+     "STAR3D": 198,
+     "neutral": 51,
+     "Rfam": 46
+    }
+   },
+   "tiers_with_distance_veto": {
+    "insufficient_no_interaction_difference": 271,
+    "unassessable": 295,
+    "STAR3D_supported_weak_single_annotator": 60,
+    "mixed_distance_conflicts": 193,
+    "STAR3D_supported_moderate": 120,
+    "STAR3D_supported_strong": 72,
+    "Rfam_supported_moderate": 72,
+    "tied": 29,
+    "Rfam_supported_strong": 21,
+    "Rfam_supported_weak_single_annotator": 19,
+    "mixed_annotators_disagree": 3
+   },
+   "old_verdicts": {
+    "distance_only_STAR3D": 428,
+    "conflicting": 211,
+    "unresolved": 92,
+    "supports_STAR3D": 221,
+    "supports_Rfam": 111,
+    "distance_only_Rfam": 92
+   },
+   "old_vs_tier": {
+    "conflicting": {
+     "mixed_distance_conflicts": 177,
+     "insufficient_no_interaction_difference": 14,
+     "Rfam_supported_weak_single_annotator": 1,
+     "unassessable": 16,
+     "mixed_annotators_disagree": 2,
+     "STAR3D_supported_moderate": 1
+    },
+    "distance_only_Rfam": {
+     "unassessable": 45,
+     "insufficient_no_interaction_difference": 35,
+     "Rfam_supported_weak_single_annotator": 10,
+     "tied": 2
+    },
+    "distance_only_STAR3D": {
+     "insufficient_no_interaction_difference": 166,
+     "unassessable": 181,
+     "STAR3D_supported_weak_single_annotator": 31,
+     "tied": 23,
+     "mixed_distance_conflicts": 16,
+     "STAR3D_supported_moderate": 11
+    },
+    "supports_Rfam": {
+     "Rfam_supported_moderate": 72,
+     "Rfam_supported_strong": 21,
+     "Rfam_supported_weak_single_annotator": 5,
+     "unassessable": 6,
+     "tied": 2,
+     "STAR3D_supported_moderate": 1,
+     "insufficient_no_interaction_difference": 4
+    },
+    "supports_STAR3D": {
+     "STAR3D_supported_moderate": 107,
+     "unassessable": 3,
+     "STAR3D_supported_weak_single_annotator": 26,
+     "STAR3D_supported_strong": 72,
+     "insufficient_no_interaction_difference": 11,
+     "tied": 1,
+     "mixed_annotators_disagree": 1
+    },
+    "unresolved": {
+     "unassessable": 44,
+     "insufficient_no_interaction_difference": 41,
+     "tied": 1,
+     "Rfam_supported_weak_single_annotator": 3,
+     "STAR3D_supported_weak_single_annotator": 3
+    }
+   },
+   "old_supports_star3d_by_mca_gain": {
+    "2": 46,
+    "0": 18,
+    "1": 115,
+    "3": 30,
+    "4": 4,
+    "5": 8
+   },
+   "length_by_tier": {
+    "Rfam_supported_moderate": 3.85,
+    "Rfam_supported_strong": 6.9,
+    "Rfam_supported_weak_single_annotator": 5.11,
+    "STAR3D_supported_moderate": 6.33,
+    "STAR3D_supported_strong": 5.61,
+    "STAR3D_supported_weak_single_annotator": 6.32,
+    "insufficient_no_interaction_difference": 2.93,
+    "mixed_annotators_disagree": 13.33,
+    "mixed_distance_conflicts": 5.08,
+    "tied": 7.69,
+    "unassessable": 1.96
+   },
+   "strong_star3d_regions": [
+    "RF00001__rf00001_1yhq_9d_4_120__vs__rf00001_6zj3_LuOu_1_119:A:region_003",
+    "RF00001__rf00001_1yhq_9d_4_120__vs__rf00001_7pzy_3d_1_121:A:region_004",
+    "RF00001__rf00001_1yhq_9d_4_120__vs__rf00001_8hku_Au5dSu_6_120:A:region_002",
+    "RF00001__rf00001_1yhq_9d_4_120__vs__rf00001_9j1m_Bu_2_114:A:region_005",
+    "RF00001__rf00001_1yhq_9d_4_120__vs__rf00001_9n5t_Bu_3_116:A:region_005",
+    "RF00001__rf00001_4v8p_Bu3d_5_114__vs__rf00001_5xxb_3d_1_122:A:region_001",
+    "RF00001__rf00001_4v8p_Bu3d_5_114__vs__rf00001_6hma_Bu_1_115:A:region_004",
+    "RF00001__rf00001_5ngm_AuBu_1_115__vs__rf00001_9qt5_2d_1_117:A:region_001",
+    "RF00001__rf00001_5xxb_3d_1_122__vs__rf00001_6lqm_5d_1_119:A:region_001",
+    "RF00001__rf00001_5xxb_3d_1_122__vs__rf00001_6xu8_Au7d_1_119:A:region_002",
+    "RF00001__rf00001_5xxb_3d_1_122__vs__rf00001_6zj3_LuOu_1_119:A:region_001",
+    "RF00001__rf00001_5xxb_3d_1_122__vs__rf00001_7kgb_Bu_2_114:A:region_004",
+    "RF00001__rf00001_5xxb_3d_1_122__vs__rf00001_7oyc_7d1d_1_119:A:region_001",
+    "RF00001__rf00001_5xxb_3d_1_122__vs__rf00001_7pzy_3d_1_121:A:region_003",
+    "RF00001__rf00001_5xxb_3d_1_122__vs__rf00001_7qiw_5d_1_119:A:region_001",
+    "RF00001__rf00001_5xxb_3d_1_122__vs__rf00001_7s0s_il_3_116:A:region_004",
+    "RF00001__rf00001_5xxb_3d_1_122__vs__rf00001_8eug_9d_51_169:A:region_001",
+    "RF00001__rf00001_5xxb_3d_1_122__vs__rf00001_8fmw_AuBu_2_111:A:region_003",
+    "RF00001__rf00001_5xxb_3d_1_122__vs__rf00001_8hku_Au5dSu_6_120:A:region_003",
+    "RF00001__rf00001_5xxb_3d_1_122__vs__rf00001_9bh5_Au7d_1_119:A:region_001",
+    "RF00001__rf00001_5xxb_3d_1_122__vs__rf00001_9bup_AuBu_1_119:A:region_001",
+    "RF00001__rf00001_6hma_Bu_1_115__vs__rf00001_6tpq_Vu_5_120:A:region_001",
+    "RF00001__rf00001_6hma_Bu_1_115__vs__rf00001_6xu8_Au7d_1_119:A:region_004",
+    "RF00001__rf00001_6hma_Bu_1_115__vs__rf00001_6zj3_LuOu_1_119:A:region_004",
+    "RF00001__rf00001_6tnn_Vu_1_116__vs__rf00001_9qt5_2d_1_117:A:region_001",
+    "RF00001__rf00001_6tpq_Vu_5_120__vs__rf00001_7kgb_Bu_2_114:A:region_003",
+    "RF00001__rf00001_6tpq_Vu_5_120__vs__rf00001_7s0s_il_3_116:A:region_003",
+    "RF00001__rf00001_6tpq_Vu_5_120__vs__rf00001_8hku_Au5dSu_6_120:A:region_002",
+    "RF00001__rf00001_6xu8_Au7d_1_119__vs__rf00001_7kgb_Bu_2_114:A:region_006",
+    "RF00001__rf00001_6xu8_Au7d_1_119__vs__rf00001_8fr8_Bu_3_116:A:region_002",
+    "RF00001__rf00001_6xu8_Au7d_1_119__vs__rf00001_8fr8_Bu_3_116:A:region_005",
+    "RF00001__rf00001_6zj3_LuOu_1_119__vs__rf00001_7pzy_3d_1_121:A:region_002",
+    "RF00001__rf00001_7asm_Bu_1_115__vs__rf00001_7oyc_7d1d_1_119:A:region_004",
+    "RF00001__rf00001_7asm_Bu_1_115__vs__rf00001_7pzy_3d_1_121:A:region_003",
+    "RF00001__rf00001_7asm_Bu_1_115__vs__rf00001_8fle_Lu4d_1_119:A:region_004",
+    "RF00001__rf00001_7asm_Bu_1_115__vs__rf00001_9axt_Bu3d_7_125:A:region_002",
+    "RF00001__rf00001_7asm_Bu_1_115__vs__rf00001_9b1y_Uu_3_116:A:region_001",
+    "RF00001__rf00001_7asm_Bu_1_115__vs__rf00001_9b1y_Uu_3_116:A:region_002",
+    "RF00001__rf00001_7asm_Bu_1_115__vs__rf00001_9cai_Au7d_1_119:A:region_002",
+    "RF00001__rf00001_7asm_Bu_1_115__vs__rf00001_9j1m_Bu_2_114:A:region_002",
+    "RF00001__rf00001_7asm_Bu_1_115__vs__rf00001_9j1m_Bu_2_114:A:region_003",
+    "RF00001__rf00001_7kgb_Bu_2_114__vs__rf00001_8fmw_AuBu_2_111:A:region_002",
+    "RF00001__rf00001_7kgb_Bu_2_114__vs__rf00001_8hku_Au5dSu_6_120:A:region_003",
+    "RF00001__rf00001_7kgb_Bu_2_114__vs__rf00001_9qt5_2d_1_117:A:region_002",
+    "RF00001__rf00001_7s0s_il_3_116__vs__rf00001_9qt5_2d_1_117:A:region_001",
+    "RF00001__rf00001_8fmw_AuBu_2_111__vs__rf00001_8fr8_Bu_3_116:A:region_003",
+    "RF00001__rf00001_8fmw_AuBu_2_111__vs__rf00001_8hku_Au5dSu_6_120:A:region_002",
+    "RF00001__rf00001_8fmw_AuBu_2_111__vs__rf00001_9axt_Bu3d_7_125:A:region_003",
+    "RF00001__rf00001_8fmw_AuBu_2_111__vs__rf00001_9bh5_Au7d_1_119:A:region_003",
+    "RF00001__rf00001_8fmw_AuBu_2_111__vs__rf00001_9bup_AuBu_1_119:A:region_003",
+    "RF00001__rf00001_8fmw_AuBu_2_111__vs__rf00001_9qt5_2d_1_117:A:region_001",
+    "RF00001__rf00001_8hku_Au5dSu_6_120__vs__rf00001_9axt_Bu3d_7_125:A:region_003",
+    "RF00001__rf00001_8hku_Au5dSu_6_120__vs__rf00001_9bh5_Au7d_1_119:A:region_002",
+    "RF00001__rf00001_8hku_Au5dSu_6_120__vs__rf00001_9bup_AuBu_1_119:A:region_002",
+    "RF00001__rf00001_8hku_Au5dSu_6_120__vs__rf00001_9qt5_2d_1_117:A:region_002",
+    "RF00001__rf00001_9axu_3d_7_125__vs__rf00001_9g6j_3d_1_121:A:region_002",
+    "RF00001__rf00001_9buq_AuBu_1_119__vs__rf00001_9g6j_3d_1_121:A:region_002",
+    "RF00001__rf00001_9j1m_Bu_2_114__vs__rf00001_9n5t_Bu_3_116:A:region_001",
+    "RF00002__rf00002_6qzp_Lu8d_2_154__vs__rf00002_6xu8_Au8d_1_123:A:region_001",
+    "RF00002__rf00002_6xu8_Au8d_1_123__vs__rf00002_6zj3_LuAu_1_163:A:region_002",
+    "RF00002__rf00002_6xu8_Au8d_1_123__vs__rf00002_9bh5_Au8d_2_151:A:region_001",
+    "RF00005__rf00005_6pom_Bu_1_72__vs__rf00005_6q9a_7d_1_73:A:region_001",
+    "RF00005__rf00005_6pom_Bu_1_72__vs__rf00005_9hlz_tl_1_73:A:region_003",
+    "RF00005__rf00005_6q9a_7d_1_73__vs__rf00005_8z1g_Tu_1_66:A:region_001",
+    "RF00005__rf00005_8buu_Vu_1_74__vs__rf00005_9hcg_Bu_1_68:A:region_002",
+    "RF00005__rf00005_8g7p_wl_1_73__vs__rf00005_9hcg_Bu_1_68:A:region_001",
+    "RF00026__rf00026_6id1_Fu_1_107__vs__rf00026_9l5r_6d_1_101:A:region_001",
+    "RF00522__rf00522_6vuh_Au_1_33__vs__rf00522_7rex_Au_1_34:A:region_002",
+    "RF03087__rf03087_9j3t_Au_1_580__vs__rf03087_9j6y_Au_1_550:A:region_010",
+    "RF03087__rf03087_9j3t_Au_1_580__vs__rf03087_9j6y_Au_1_550:A:region_011",
+    "RF03087__rf03087_9j3t_Au_1_580__vs__rf03087_9j6y_Au_1_550:A:region_012",
+    "RF03087__rf03087_9j3t_Au_1_580__vs__rf03087_9j6y_Au_1_550:A:region_026"
+   ],
+   "strong_rfam_regions": [
+    "RF00001__rf00001_1yhq_9d_4_120__vs__rf00001_9qt5_2d_1_117:A:region_003",
+    "RF00001__rf00001_4v8p_Bu3d_5_114__vs__rf00001_6hma_Bu_1_115:A:region_005",
+    "RF00001__rf00001_4v8p_Bu3d_5_114__vs__rf00001_6tpq_Vu_5_120:A:region_002",
+    "RF00001__rf00001_4v8p_Bu3d_5_114__vs__rf00001_9qt5_2d_1_117:A:region_002",
+    "RF00001__rf00001_5xxb_3d_1_122__vs__rf00001_7pzy_3d_1_121:A:region_001",
+    "RF00001__rf00001_6lqm_5d_1_119__vs__rf00001_9qt5_2d_1_117:A:region_002",
+    "RF00001__rf00001_6s0x_Bu_1_115__vs__rf00001_9buq_AuBu_1_119:A:region_006",
+    "RF00001__rf00001_6tnn_Vu_1_116__vs__rf00001_9bup_AuBu_1_119:A:region_004",
+    "RF00001__rf00001_7asm_Bu_1_115__vs__rf00001_7qiw_5d_1_119:A:region_004",
+    "RF00001__rf00001_7asm_Bu_1_115__vs__rf00001_9cai_Au7d_1_119:A:region_004",
+    "RF00001__rf00001_7kgb_Bu_2_114__vs__rf00001_8hku_Au5dSu_6_120:A:region_004",
+    "RF00001__rf00001_7oyc_7d1d_1_119__vs__rf00001_9qt5_2d_1_117:A:region_002",
+    "RF00001__rf00001_7qiw_5d_1_119__vs__rf00001_9qt5_2d_1_117:A:region_002",
+    "RF00001__rf00001_8hku_Au5dSu_6_120__vs__rf00001_8vpk_Bu_3_116:A:region_006",
+    "RF00001__rf00001_8hku_Au5dSu_6_120__vs__rf00001_9qt5_2d_1_117:A:region_003",
+    "RF00001__rf00001_9bh5_Au7d_1_119__vs__rf00001_9qt5_2d_1_117:A:region_002",
+    "RF00001__rf00001_9bup_AuBu_1_119__vs__rf00001_9qt5_2d_1_117:A:region_002",
+    "RF00002__rf00002_3j7o_8d_2_154__vs__rf00002_4v8m_BuCu_1_169:A:region_003",
+    "RF00005__rf00005_7ot5_zl_1_82__vs__rf00005_8rqk_Uu_1_72:A:region_004",
+    "RF00005__rf00005_8asw_Xu_1_73__vs__rf00005_8buu_Vu_1_74:A:region_002",
+    "RF00005__rf00005_8rqk_Uu_1_72__vs__rf00005_9hcg_Bu_1_68:A:region_003"
+   ]
+  },
+  "nc_summary": {
+   "cohort": "step2_r8",
+   "direction": "A->B",
+   "bootstrap": {
+    "replicates": 2000,
+    "seed": 20261125,
+    "level": 0.95
+   },
+   "FR3D_noncanonical_share_of_inconsistencies_ci95": {
+    "pair_bootstrap": [
+     0.1471,
+     0.1738
+    ],
+    "sequence_bootstrap": [
+     0.1244,
+     0.2102
+    ]
+   },
+   "FR3D_rate_ratio_noncanonical_vs_canonical_ci95": {
+    "pair_bootstrap": [
+     1.161,
+     1.4013
+    ],
+    "sequence_bootstrap": [
+     0.9901,
+     1.725
+    ]
+   },
+   "FR3D_rate_ratio_noncanonical_vs_unpaired_ci95": {
+    "pair_bootstrap": [
+     0.5439,
+     0.6473
+    ],
+    "sequence_bootstrap": [
+     0.4545,
+     0.7417
+    ]
+   },
+   "MC-Annotate_noncanonical_share_of_inconsistencies_ci95": {
+    "pair_bootstrap": [
+     0.1622,
+     0.1882
+    ],
+    "sequence_bootstrap": [
+     0.1316,
+     0.2315
+    ]
+   },
+   "MC-Annotate_rate_ratio_noncanonical_vs_canonical_ci95": {
+    "pair_bootstrap": [
+     1.2515,
+     1.4936
+    ],
+    "sequence_bootstrap": [
+     1.0657,
+     1.8617
+    ]
+   },
+   "MC-Annotate_rate_ratio_noncanonical_vs_unpaired_ci95": {
+    "pair_bootstrap": [
+     0.6074,
+     0.7163
+    ],
+    "sequence_bootstrap": [
+     0.512,
+     0.827
+    ]
+   },
+   "FR3D_pairs_kept_by_exactly_one_method": {
+    "total": 863,
+    "noncanonical": 247,
+    "noncanonical_share": 0.2862
+   },
+   "MC-Annotate_pairs_kept_by_exactly_one_method": {
+    "total": 831,
+    "noncanonical": 187,
+    "noncanonical_share": 0.225
+   },
+   "headline": {
+    "FR3D|noncanonical": {
+     "assessable": 8495,
+     "inconsistent": 1442,
+     "rate": 0.1697,
+     "share_of_inconsistencies": 0.1603,
+     "rate_ratio_vs_canonical": 1.272,
+     "rate_ratio_vs_unpaired": 0.592,
+     "excess_over_canonical_rate": 308.6
+    },
+    "FR3D|GU_wobble": {
+     "assessable": 1695,
+     "inconsistent": 204,
+     "rate": 0.1204,
+     "share_of_inconsistencies": 0.0227,
+     "rate_ratio_vs_canonical": 0.902,
+     "rate_ratio_vs_unpaired": 0.42,
+     "excess_over_canonical_rate": -22.2
+    },
+    "FR3D|canonical_WC": {
+     "assessable": 23504,
+     "inconsistent": 3136,
+     "rate": 0.1334,
+     "share_of_inconsistencies": 0.3486,
+     "rate_ratio_vs_canonical": 1.0,
+     "rate_ratio_vs_unpaired": 0.466,
+     "excess_over_canonical_rate": 0.0
+    },
+    "FR3D|unpaired": {
+     "assessable": 14705,
+     "inconsistent": 4214,
+     "rate": 0.2866,
+     "share_of_inconsistencies": 0.4684,
+     "rate_ratio_vs_canonical": 2.148,
+     "rate_ratio_vs_unpaired": 1.0,
+     "excess_over_canonical_rate": 2252.0
+    },
+    "MC-Annotate|noncanonical": {
+     "assessable": 8537,
+     "inconsistent": 1572,
+     "rate": 0.1841,
+     "share_of_inconsistencies": 0.1747,
+     "rate_ratio_vs_canonical": 1.365,
+     "rate_ratio_vs_unpaired": 0.66,
+     "excess_over_canonical_rate": 420.6
+    },
+    "MC-Annotate|GU_wobble": {
+     "assessable": 2142,
+     "inconsistent": 303,
+     "rate": 0.1415,
+     "share_of_inconsistencies": 0.0337,
+     "rate_ratio_vs_canonical": 1.049,
+     "rate_ratio_vs_unpaired": 0.507,
+     "excess_over_canonical_rate": 14.1
+    },
+    "MC-Annotate|canonical_WC": {
+     "assessable": 23629,
+     "inconsistent": 3187,
+     "rate": 0.1349,
+     "share_of_inconsistencies": 0.3543,
+     "rate_ratio_vs_canonical": 1.0,
+     "rate_ratio_vs_unpaired": 0.483,
+     "excess_over_canonical_rate": 0.0
+    },
+    "MC-Annotate|unpaired": {
+     "assessable": 14091,
+     "inconsistent": 3934,
+     "rate": 0.2792,
+     "share_of_inconsistencies": 0.4373,
+     "rate_ratio_vs_canonical": 2.07,
+     "rate_ratio_vs_unpaired": 1.0,
+     "excess_over_canonical_rate": 2033.5
+    }
+   },
+   "regions": [
+    {
+     "group": "all",
+     "regions": 1155,
+     "contain_nucleotide_in_noncanonical_pair_FR3D": 465,
+     "contain_nucleotide_in_noncanonical_pair_both_annotators": 378,
+     "favour_STAR3D": 218,
+     "favour_STAR3D_noncanonical_decided": 72,
+     "favour_Rfam": 208,
+     "favour_Rfam_canonical_decided": 150,
+     "strong_Rfam": 55,
+     "strong_Rfam_canonical_decided": 45,
+     "strong_STAR3D": 74,
+     "strong_STAR3D_noncanonical_decided": 27,
+     "favour_STAR3D_canonical_decided": 135,
+     "strong_STAR3D_canonical_decided": 41,
+     "favour_Rfam_mixed": 29,
+     "favour_Rfam_noncanonical_decided": 29,
+     "strong_Rfam_noncanonical_decided": 4,
+     "favour_STAR3D_mixed": 11,
+     "strong_STAR3D_mixed": 6,
+     "strong_Rfam_mixed": 6
+    },
+    {
+     "group": "5S rRNA",
+     "regions": 448,
+     "contain_nucleotide_in_noncanonical_pair_FR3D": 202,
+     "contain_nucleotide_in_noncanonical_pair_both_annotators": 185,
+     "favour_STAR3D": 135,
+     "favour_STAR3D_noncanonical_decided": 57,
+     "favour_Rfam": 78,
+     "favour_Rfam_canonical_decided": 60,
+     "strong_Rfam": 42,
+     "strong_Rfam_canonical_decided": 34,
+     "strong_STAR3D": 60,
+     "strong_STAR3D_noncanonical_decided": 21,
+     "favour_STAR3D_canonical_decided": 75,
+     "strong_STAR3D_canonical_decided": 37,
+     "favour_Rfam_mixed": 10,
+     "favour_Rfam_noncanonical_decided": 8,
+     "strong_Rfam_noncanonical_decided": 2,
+     "favour_STAR3D_mixed": 3,
+     "strong_STAR3D_mixed": 2,
+     "strong_Rfam_mixed": 6
+    },
+    {
+     "group": "tRNA",
+     "regions": 621,
+     "contain_nucleotide_in_noncanonical_pair_FR3D": 235,
+     "contain_nucleotide_in_noncanonical_pair_both_annotators": 169,
+     "favour_Rfam": 120,
+     "favour_Rfam_canonical_decided": 81,
+     "favour_Rfam_mixed": 18,
+     "favour_Rfam_noncanonical_decided": 21,
+     "favour_STAR3D": 67,
+     "favour_STAR3D_noncanonical_decided": 9,
+     "favour_STAR3D_canonical_decided": 52,
+     "strong_Rfam": 10,
+     "strong_Rfam_canonical_decided": 8,
+     "strong_Rfam_noncanonical_decided": 2,
+     "favour_STAR3D_mixed": 6,
+     "strong_STAR3D": 5,
+     "strong_STAR3D_mixed": 2,
+     "strong_STAR3D_noncanonical_decided": 2,
+     "strong_STAR3D_canonical_decided": 1
+    },
+    {
+     "group": "other families",
+     "regions": 86,
+     "contain_nucleotide_in_noncanonical_pair_FR3D": 28,
+     "contain_nucleotide_in_noncanonical_pair_both_annotators": 24,
+     "favour_Rfam": 10,
+     "favour_Rfam_canonical_decided": 9,
+     "strong_Rfam": 3,
+     "strong_Rfam_canonical_decided": 3,
+     "favour_STAR3D": 16,
+     "favour_STAR3D_noncanonical_decided": 6,
+     "strong_STAR3D": 9,
+     "strong_STAR3D_noncanonical_decided": 4,
+     "favour_STAR3D_canonical_decided": 8,
+     "favour_STAR3D_mixed": 2,
+     "strong_STAR3D_mixed": 2,
+     "strong_STAR3D_canonical_decided": 3,
+     "favour_Rfam_mixed": 1
+    }
+   ]
+  }
+ },
+ "funnel": {
+  "families": [
+   [
+    "Rfam 15.1 families",
+    4227
+   ],
+   [
+    "with a candidate PDB chain",
+    169
+   ],
+   [
+    "with a chain matching a whole seed row exactly",
+    105
+   ],
+   [
+    "with \u22652 distinct matched sequences",
+    41
+   ],
+   [
+    "with a possible different-species pair",
+    35
+   ],
+   [
+    "with an eligible pair (cohort)",
+    11
+   ],
+   [
+    "with \u22651 STAR3D alignment",
+    10
+   ]
+  ],
+  "chains": [
+   [
+    "candidate chains screened",
+    26152
+   ],
+   [
+    "chain intervals reviewed (exact seed-row match)",
+    2333
+   ],
+   [
+    "verified natural origin",
+    844
+   ],
+   [
+    "staged for STAR3D (in a selected pair)",
+    138
+   ]
+  ],
+  "pairs": [
+   [
+    "chain combinations considered",
+    174691
+   ],
+   [
+    "eligible combinations (both members pass)",
+    4110
+   ],
+   [
+    "selected pairs (one per sequence pair)",
+    570
+   ],
+   [
+    "valid STAR3D alignments",
+    538
+   ]
+  ]
+ },
+ "ambig": {
+  "rows": 474,
+  "total_rows": 109390,
+  "matchable_rows": 108916,
+  "families": 190,
+  "letters": "N 495, R 133, Y 126, M 36, W 34, K 24, S 23, H 6, V 3, D 1, B 1",
+  "one_code": 298,
+  "with_link": 2,
+  "with_wildcard_chain": 2,
+  "wildcard_chains": 6,
+  "missing_line": 0
+ }
+}

@@ -1,0 +1,62 @@
+=== 8Z1G_T  (66 residues; Rfam seed row AF347015.1/5892-5827)
+STAR3D input checksum: 817bbfe5a15b5b529f3a9e47991457adef8d3b04a6646874d5a37b24c7231bc1  matches run record: True
+Author numbering : 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66
+Modified residues: none
+
+index                 1         2         3         4         5         6      
+sequence     GGUAAAAUGGCUGAGUGAAGCAUUGGACUGUAAAUCUAAAGACAGGGGUUAGGCCUCUUUUUACCA
+Rfam SS_cons (((((((..((((....)))).(((((.......)))))....(((((.....)))))))))))).   21 bp
+FR3D cWW     (((((.(..((........))..(.............)......(.((.....)).).).))))).   12 bp, 12 of the consensus pairs
+MC-Annotate  (((((.(..((........))(.(.(.........).)..)...(.((.....)).).).))))).   14 bp, 13 of the consensus pairs
+STAR3D input (((((.(..((........))(.(.(.........).)..)...(.((.....)).).).))))).   14 bp after pseudoknot removal (.npk.ct)
+
+Rfam consensus helices (i-j, bp): 1-65 (7), 10-21 (4), 23-39 (5), 44-58 (5)
+Helices in STAR3D input (i-j, bp): 1-65 (5), 7-59 (1), 10-21 (2), 22-41 (1), 24-38 (1), 26-36 (1), 45-57 (1), 47-55 (2)
+Stacks usable by STAR3D (>= 3 bp): 1  -> 1-65 (5 bp)
+Consensus helices >= 3 bp: 4
+
+=== 9GXX_Y  (90 residues; Rfam seed row X52797.1/114-203)
+STAR3D input checksum: e645dd17243dffa26f108edee6e0d1b86083929d3fd5ba92cd47703f5ed3fd46  matches run record: True
+Author numbering : 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 18 19 20 20A 20B 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 47A 47B 47C 47D 47E 47F 47G 47H 47I 47J 47K 47L 47M 47N 47O 47P 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73
+Modified residues: 8 4SU, 20A H2U, 32 RSP, 37 T6A, 54 5MU, 55 PSU
+
+index                 1         2         3         4         5         6         7         8         9
+sequence     GGUGAGGNGGCCGAGAGGCNGAAGGCGCUCCCNUGCUNAGGGAGUAUGCGGUCAAAAGCUGCAUCCGGGGNNCGAAUCCCCGCCUCACCG
+Rfam SS_cons (((((((..((((.........)))).(((((.......))))).....................(((((.......)))))))))))).   21 bp
+FR3D cWW     (((((((..(((.....(.....)))((((((.......))))))((((.((.....)).)))).(((((..)....)))))))))))).   28 bp, 20 of the consensus pairs
+MC-Annotate  (((((((..(((.....(.....)))((((((.......))))))(((((((.....))))))).(((((..)....)))))))))))).   29 bp, 20 of the consensus pairs
+STAR3D input (((((((..(((...........)))((((((.......))))))(((((((.....))))))).(((((.......)))))))))))).   28 bp after pseudoknot removal (.npk.ct)
+
+Rfam consensus helices (i-j, bp): 1-89 (7), 10-26 (4), 28-44 (5), 66-82 (5)
+Helices in STAR3D input (i-j, bp): 1-89 (7), 10-26 (3), 27-45 (6), 46-64 (7), 66-82 (5)
+Stacks usable by STAR3D (>= 3 bp): 5  -> 1-89 (7 bp), 10-26 (3 bp), 27-45 (6 bp), 46-64 (7 bp), 66-82 (5 bp)
+Consensus helices >= 3 bp: 4
+
+=== Placement of 8Z1G T residues in 9GXX Y (sequence index; author number in brackets)
+Rfam matchings: 64   STAR3D matchings: 25   identical: 0
+
+  T  1 [  1] G acceptor stem  STAR3D -> Y  4 [  4] G acceptor stem  | Rfam -> Y  1 [  1] acceptor stem  offset 3
+  T  2 [  2] G acceptor stem  STAR3D -> Y  5 [  5] A acceptor stem  | Rfam -> Y  2 [  2] acceptor stem  offset 3
+  T  3 [  3] U acceptor stem  STAR3D -> Y  6 [  6] G acceptor stem  | Rfam -> Y  3 [  3] acceptor stem  offset 3
+  T  4 [  4] A acceptor stem  STAR3D -> Y  7 [  7] G acceptor stem  | Rfam -> Y  4 [  4] acceptor stem  offset 3
+  T  5 [  5] A acceptor stem  STAR3D -> Y 66 [ 49] C T stem         | Rfam -> Y  5 [  5] acceptor stem  offset 61
+  T  6 [  6] A acceptor stem  STAR3D -> Y 67 [ 50] G T stem         | Rfam -> Y  6 [  6] acceptor stem  offset 61
+  T  7 [  7] A acceptor stem  STAR3D -> Y 68 [ 51] G T stem         | Rfam -> Y  7 [  7] acceptor stem  offset 61
+  T 44 [ 44] A T stem         STAR3D -> Y 69 [ 52] G T stem         | Rfam -> Y 66 [ 49] T stem         offset 3
+  T 45 [ 45] G T stem         STAR3D -> Y 70 [ 53] G T stem         | Rfam -> Y 67 [ 50] T stem         offset 3
+  T 46 [ 46] G T stem         STAR3D -> Y 71 [ 54] N loop/junction  | Rfam -> Y 68 [ 51] T stem         offset 3
+  T 47 [ 47] G T stem         STAR3D -> Y 72 [ 55] N loop/junction  | Rfam -> Y 69 [ 52] T stem         offset 3
+  T 53 [ 53] G loop/junction  STAR3D -> Y 74 [ 57] G loop/junction  | Rfam -> Y 76 [ 59] loop/junction  offset -2
+  T 54 [ 54] C T stem         STAR3D -> Y 75 [ 58] A loop/junction  | Rfam -> Y 78 [ 61] T stem         offset -3
+  T 55 [ 55] C T stem         STAR3D -> Y 76 [ 59] A loop/junction  | Rfam -> Y 79 [ 62] T stem         offset -3
+  T 56 [ 56] U T stem         STAR3D -> Y 77 [ 60] U loop/junction  | Rfam -> Y 80 [ 63] T stem         offset -3
+  T 57 [ 57] C T stem         STAR3D -> Y 78 [ 61] C T stem         | Rfam -> Y 81 [ 64] T stem         offset -3
+  T 58 [ 58] U T stem         STAR3D -> Y 79 [ 62] C T stem         | Rfam -> Y 82 [ 65] T stem         offset -3
+  T 59 [ 59] U acceptor stem  STAR3D -> Y 80 [ 63] C T stem         | Rfam -> Y 83 [ 66] acceptor stem  offset -3
+  T 60 [ 60] U acceptor stem  STAR3D -> Y 81 [ 64] C T stem         | Rfam -> Y 84 [ 67] acceptor stem  offset -3
+  T 61 [ 61] U acceptor stem  STAR3D -> Y 82 [ 65] G T stem         | Rfam -> Y 85 [ 68] acceptor stem  offset -3
+  T 62 [ 62] U acceptor stem  STAR3D -> Y 83 [ 66] C acceptor stem  | Rfam -> Y 86 [ 69] acceptor stem  offset -3
+  T 63 [ 63] A acceptor stem  STAR3D -> Y 84 [ 67] C acceptor stem  | Rfam -> Y 87 [ 70] acceptor stem  offset -3
+  T 64 [ 64] C acceptor stem  STAR3D -> Y 85 [ 68] U acceptor stem  | Rfam -> Y 88 [ 71] acceptor stem  offset -3
+  T 65 [ 65] C acceptor stem  STAR3D -> Y 86 [ 69] C acceptor stem  | Rfam -> Y 89 [ 72] acceptor stem  offset -3
+  T 66 [ 66] A loop/junction  STAR3D -> Y 87 [ 70] A acceptor stem  | Rfam -> Y 90 [ 73] loop/junction  offset -3

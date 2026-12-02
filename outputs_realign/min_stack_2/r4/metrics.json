@@ -1,0 +1,282 @@
+{
+ "all": {
+  "pairs": 434,
+  "rfam_matchings": 37476,
+  "star3d_matchings": 35564,
+  "consistent": 30117,
+  "differing": 12806,
+  "differing_shared_residue": 11150,
+  "differing_no_shared_residue": 1656,
+  "disagreement_pct": 29.8,
+  "rfam_not_reproduced_pct": 19.6,
+  "star3d_coverage_median": 0.986
+ },
+ "star3d_coverage_ge_0_9": {
+  "pairs": 382,
+  "rfam_matchings": 32956,
+  "star3d_matchings": 32568,
+  "consistent": 28182,
+  "differing": 9160,
+  "differing_shared_residue": 8816,
+  "differing_no_shared_residue": 344,
+  "disagreement_pct": 24.5,
+  "rfam_not_reproduced_pct": 14.5,
+  "star3d_coverage_median": 1.0
+ },
+ "star3d_coverage_lt_0_9": {
+  "pairs": 52,
+  "rfam_matchings": 4520,
+  "star3d_matchings": 2996,
+  "consistent": 1935,
+  "differing": 3646,
+  "differing_shared_residue": 2334,
+  "differing_no_shared_residue": 1312,
+  "disagreement_pct": 65.3,
+  "rfam_not_reproduced_pct": 57.2,
+  "star3d_coverage_median": 0.8
+ },
+ "pairs_without_alignment": 24,
+ "categories": {
+  "consistent": 30117,
+  "conflict_A": 1400,
+  "conflict_B": 1842,
+  "conflict_AB": 7908,
+  "unmatched_other": 1656
+ },
+ "base_pairs": {
+  "FR3D": {
+   "evaluated_n": 26210,
+   "at_disagreement_n": 4808,
+   "rate_a_noncanonical_pct": 32.0,
+   "excluded_unaligned_by_both": 441,
+   "canonical": {
+    "evaluated_n": 19922,
+    "cases": {
+     "0": 16651,
+     "1": 1203,
+     "2": 2068
+    },
+    "rate_b_at_disagreement_pct": 16.4,
+    "consistent": {
+     "n": 16651,
+     "conserved": 15115,
+     "conserved_pct": 90.8,
+     "substituted": 7969,
+     "substituted_pct_of_conserved": 52.7,
+     "top_substitutions": {
+      "GC>CG": 967,
+      "CG>GC": 963,
+      "GC>AU": 703,
+      "AU>GC": 702,
+      "GC>UA": 558,
+      "UA>GC": 557
+     }
+    },
+    "at_disagreement": {
+     "all": {
+      "n": 3271,
+      "kept_rfam_pct": 42.0,
+      "kept_star3d_pct": 53.9,
+      "kept_rfam_only": 563,
+      "kept_star3d_only": 951,
+      "kept_both": 812,
+      "kept_neither": 945
+     },
+     "one_residue": {
+      "n": 1203,
+      "kept_rfam_pct": 16.3,
+      "kept_star3d_pct": 50.4,
+      "kept_rfam_only": 196,
+      "kept_star3d_only": 606,
+      "kept_both": 0,
+      "kept_neither": 401
+     },
+     "two_residues": {
+      "n": 2068,
+      "kept_rfam_pct": 57.0,
+      "kept_star3d_pct": 55.9,
+      "kept_rfam_only": 367,
+      "kept_star3d_only": 345,
+      "kept_both": 812,
+      "kept_neither": 544
+     }
+    }
+   },
+   "noncanonical": {
+    "evaluated_n": 6288,
+    "cases": {
+     "0": 4751,
+     "1": 979,
+     "2": 558
+    },
+    "rate_b_at_disagreement_pct": 24.4,
+    "consistent": {
+     "n": 4751,
+     "conserved": 2841,
+     "conserved_pct": 59.8,
+     "substituted": 477,
+     "substituted_pct_of_conserved": 16.8,
+     "top_substitutions": {
+      "GA>AG": 55,
+      "AG>GA": 55,
+      "GC>AU": 28,
+      "AU>GC": 28,
+      "CA>GA": 16,
+      "GA>CA": 16
+     }
+    },
+    "at_disagreement": {
+     "all": {
+      "n": 1537,
+      "kept_rfam_pct": 12.7,
+      "kept_star3d_pct": 26.7,
+      "kept_rfam_only": 176,
+      "kept_star3d_only": 392,
+      "kept_both": 19,
+      "kept_neither": 950
+     },
+     "one_residue": {
+      "n": 979,
+      "kept_rfam_pct": 14.3,
+      "kept_star3d_pct": 34.1,
+      "kept_rfam_only": 140,
+      "kept_star3d_only": 334,
+      "kept_both": 0,
+      "kept_neither": 505
+     },
+     "two_residues": {
+      "n": 558,
+      "kept_rfam_pct": 9.9,
+      "kept_star3d_pct": 13.8,
+      "kept_rfam_only": 36,
+      "kept_star3d_only": 58,
+      "kept_both": 19,
+      "kept_neither": 445
+     }
+    }
+   }
+  },
+  "MC-Annotate": {
+   "evaluated_n": 28536,
+   "at_disagreement_n": 5636,
+   "rate_a_noncanonical_pct": 35.7,
+   "excluded_unaligned_by_both": 534,
+   "canonical": {
+    "evaluated_n": 20979,
+    "cases": {
+     "0": 17356,
+     "1": 1335,
+     "2": 2288
+    },
+    "rate_b_at_disagreement_pct": 17.3,
+    "consistent": {
+     "n": 17356,
+     "conserved": 16239,
+     "conserved_pct": 93.6,
+     "substituted": 8713,
+     "substituted_pct_of_conserved": 53.7,
+     "top_substitutions": {
+      "GC>CG": 992,
+      "CG>GC": 992,
+      "AU>GC": 738,
+      "GC>AU": 738,
+      "UA>GC": 592,
+      "GC>UA": 592
+     }
+    },
+    "at_disagreement": {
+     "all": {
+      "n": 3623,
+      "kept_rfam_pct": 47.3,
+      "kept_star3d_pct": 55.9,
+      "kept_rfam_only": 716,
+      "kept_star3d_only": 1026,
+      "kept_both": 998,
+      "kept_neither": 883
+     },
+     "one_residue": {
+      "n": 1335,
+      "kept_rfam_pct": 21.7,
+      "kept_star3d_pct": 49.9,
+      "kept_rfam_only": 290,
+      "kept_star3d_only": 666,
+      "kept_both": 0,
+      "kept_neither": 379
+     },
+     "two_residues": {
+      "n": 2288,
+      "kept_rfam_pct": 62.2,
+      "kept_star3d_pct": 59.4,
+      "kept_rfam_only": 426,
+      "kept_star3d_only": 360,
+      "kept_both": 998,
+      "kept_neither": 504
+     }
+    }
+   },
+   "noncanonical": {
+    "evaluated_n": 7557,
+    "cases": {
+     "0": 5544,
+     "1": 1053,
+     "2": 960
+    },
+    "rate_b_at_disagreement_pct": 26.6,
+    "consistent": {
+     "n": 5544,
+     "conserved": 3017,
+     "conserved_pct": 54.4,
+     "substituted": 635,
+     "substituted_pct_of_conserved": 21.0,
+     "top_substitutions": {
+      "GA>AG": 58,
+      "AG>GA": 58,
+      "GC>AU": 31,
+      "AU>GC": 31,
+      "UU>GC": 28,
+      "GU>AA": 25
+     }
+    },
+    "at_disagreement": {
+     "all": {
+      "n": 2013,
+      "kept_rfam_pct": 11.4,
+      "kept_star3d_pct": 21.8,
+      "kept_rfam_only": 188,
+      "kept_star3d_only": 396,
+      "kept_both": 42,
+      "kept_neither": 1387
+     },
+     "one_residue": {
+      "n": 1053,
+      "kept_rfam_pct": 9.7,
+      "kept_star3d_pct": 29.8,
+      "kept_rfam_only": 102,
+      "kept_star3d_only": 314,
+      "kept_both": 0,
+      "kept_neither": 637
+     },
+     "two_residues": {
+      "n": 960,
+      "kept_rfam_pct": 13.3,
+      "kept_star3d_pct": 12.9,
+      "kept_rfam_only": 86,
+      "kept_star3d_only": 82,
+      "kept_both": 42,
+      "kept_neither": 750
+     }
+    }
+   }
+  }
+ },
+ "geometry": {
+  "residues": 9529,
+  "star3d_closer": 6960,
+  "rfam_closer": 2569,
+  "consensus_frame_residues": 9353,
+  "consensus_star3d_closer": 6355,
+  "consensus_rfam_closer": 2998,
+  "refinement_candidates": 6218,
+  "refinement_pairs": 349
+ }
+}

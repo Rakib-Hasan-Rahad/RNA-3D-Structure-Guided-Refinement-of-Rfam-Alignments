@@ -1,0 +1,3 @@
+pair_id	family	side	pdb_chain	nucleotides	observed	unobserved	same_partner	different_partner	rfam_only	star3d_only	neither	both_mapped	scored_different	different_of_both_mapped
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	RF00005	A	8Z1G_T	66	66	0	0	25	39	0	2	25	25	25/25
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	RF00005	B	9GXX_Y	90	90	0	0	23	41	2	24	23	23	23/23

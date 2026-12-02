@@ -1,0 +1,67 @@
+A_index	A_author	A_base	A_element	A_MCA_partner	A_FR3D_cWW_partner	Rfam_B_index	Rfam_B_author	Rfam_B_element	STAR3D_B_index	STAR3D_B_author	STAR3D_B_element	status	index_offset
+1	1	G	acceptor stem	65	65	1	1	acceptor stem	4	4	acceptor stem	different partner	3
+2	2	G	acceptor stem	64	64	2	2	acceptor stem	5	5	acceptor stem	different partner	3
+3	3	U	acceptor stem	63	63	3	3	acceptor stem	6	6	acceptor stem	different partner	3
+4	4	A	acceptor stem	62	62	4	4	acceptor stem	7	7	acceptor stem	different partner	3
+5	5	A	acceptor stem	61	61	5	5	acceptor stem	66	49	T stem	different partner	61
+6	6	A	acceptor stem			6	6	acceptor stem	67	50	T stem	different partner	61
+7	7	A	acceptor stem	59	59	7	7	acceptor stem	68	51	T stem	different partner	61
+8	8	U	loop/junction			8	8	loop/junction				Rfam only	
+9	9	G	loop/junction			9	9	loop/junction				Rfam only	
+10	10	G	D stem	21	21	10	10	D stem				Rfam only	
+11	11	C	D stem	20	20	11	11	D stem				Rfam only	
+12	12	U	D stem			12	12	D stem				Rfam only	
+13	13	G	D stem			13	13	D stem				Rfam only	
+14	14	A	loop/junction			14	14	loop/junction				Rfam only	
+15	15	G	loop/junction			15	15	loop/junction				Rfam only	
+16	16	U	loop/junction			16	16	loop/junction				Rfam only	
+17	17	G	loop/junction			22	21	loop/junction				Rfam only	
+18	18	A	D stem			23	22	D stem				Rfam only	
+19	19	A	D stem			24	23	D stem				Rfam only	
+20	20	G	D stem	11	11	25	24	D stem				Rfam only	
+21	21	C	D stem	10	10	26	25	D stem				Rfam only	
+22	22	A	loop/junction	41		27	26	loop/junction				Rfam only	
+23	23	U	anticodon stem			28	27	anticodon stem				Rfam only	
+24	24	U	anticodon stem	38	38	29	28	anticodon stem				Rfam only	
+25	25	G	anticodon stem			30	29	anticodon stem				Rfam only	
+26	26	G	anticodon stem	36		31	30	anticodon stem				Rfam only	
+27	27	A	anticodon stem			32	31	anticodon stem				Rfam only	
+28	28	C	loop/junction			33	32	loop/junction				Rfam only	
+29	29	U	loop/junction			34	33	loop/junction				Rfam only	
+30	30	G	loop/junction			35	34	loop/junction				Rfam only	
+31	31	U	loop/junction			36	35	loop/junction				Rfam only	
+32	32	A	loop/junction			37	36	loop/junction				Rfam only	
+33	33	A	loop/junction			38	37	loop/junction				Rfam only	
+34	34	A	loop/junction			39	38	loop/junction				Rfam only	
+35	35	U	anticodon stem			40	39	anticodon stem				Rfam only	
+36	36	C	anticodon stem	26		41	40	anticodon stem				Rfam only	
+37	37	U	anticodon stem			42	41	anticodon stem				Rfam only	
+38	38	A	anticodon stem	24	24	43	42	anticodon stem				Rfam only	
+39	39	A	anticodon stem			44	43	anticodon stem				Rfam only	
+40	40	A	loop/junction			45	44	loop/junction				Rfam only	
+41	41	G	loop/junction	22								neither	
+42	42	A	loop/junction									neither	
+43	43	C	loop/junction			65	48	loop/junction				Rfam only	
+44	44	A	T stem			66	49	T stem	69	52	T stem	different partner	3
+45	45	G	T stem	57	57	67	50	T stem	70	53	T stem	different partner	3
+46	46	G	T stem			68	51	T stem	71	54	loop/junction	different partner	3
+47	47	G	T stem	55	55	69	52	T stem	72	55	loop/junction	different partner	3
+48	48	G	T stem	54	54	70	53	T stem				Rfam only	
+49	49	U	loop/junction			72	55	loop/junction				Rfam only	
+50	50	U	loop/junction			73	56	loop/junction				Rfam only	
+51	51	A	loop/junction			74	57	loop/junction				Rfam only	
+52	52	G	loop/junction			75	58	loop/junction				Rfam only	
+53	53	G	loop/junction			76	59	loop/junction	74	57	loop/junction	different partner	-2
+54	54	C	T stem	48	48	78	61	T stem	75	58	loop/junction	different partner	-3
+55	55	C	T stem	47	47	79	62	T stem	76	59	loop/junction	different partner	-3
+56	56	U	T stem			80	63	T stem	77	60	loop/junction	different partner	-3
+57	57	C	T stem	45	45	81	64	T stem	78	61	T stem	different partner	-3
+58	58	U	T stem			82	65	T stem	79	62	T stem	different partner	-3
+59	59	U	acceptor stem	7	7	83	66	acceptor stem	80	63	T stem	different partner	-3
+60	60	U	acceptor stem			84	67	acceptor stem	81	64	T stem	different partner	-3
+61	61	U	acceptor stem	5	5	85	68	acceptor stem	82	65	T stem	different partner	-3
+62	62	U	acceptor stem	4	4	86	69	acceptor stem	83	66	acceptor stem	different partner	-3
+63	63	A	acceptor stem	3	3	87	70	acceptor stem	84	67	acceptor stem	different partner	-3
+64	64	C	acceptor stem	2	2	88	71	acceptor stem	85	68	acceptor stem	different partner	-3
+65	65	C	acceptor stem	1	1	89	72	acceptor stem	86	69	acceptor stem	different partner	-3
+66	66	A	loop/junction			90	73	loop/junction	87	70	acceptor stem	different partner	-3
