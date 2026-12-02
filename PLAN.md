@@ -73,7 +73,7 @@ self-contained; data collection figure = data/action zigzag with counts.
 | FR3D (81 entries, all annotated in the from-scratch run) | r5_fr3d.py (REALIGN_FRESH=1), r5/fr3d/run_fr3d.py | r5/fr3d/ |
 | Comparison (correspondences, base pairs, geometry) | r4_analysis.py | r4/*.tsv(.gz), summary.json |
 | Metrics | r4b_metrics.py | r4/metrics.json, family_metrics.tsv |
-| Systematic evaluation of the discrepancies (spatial proximity + base-pair conservation) | r4c_evaluation.py, r6e_evaluation_figure.py | r4/evaluation_residues.tsv.gz, evaluation.json, r6/figures/fig10_evaluation (also for min_stack_2) |
+| Systematic evaluation of the discrepancies (spatial proximity + base-pair conservation) | r4c_evaluation.py, r6e_evaluation_figure.py; independent check r4d_evaluation_check.py | r4/evaluation_residues.tsv.gz, evaluation.json, r6/figures/fig10_evaluation (also for min_stack_2) |
 | Supplementary: minimum stack size 2 | outputs_realign/min_stack_2/recompute.py, figures.py | min_stack_2/r4/, figures/, comparison_with_default.txt |
 | Figures 1-9, methods figure (A4) | r6_figures.py, r6d_methods_figure_a4.py | r6/figures/ |
 | Results website | r7_results_site.py | outputs_realign/results_site/ (http://127.0.0.1:8791/) |
@@ -248,3 +248,6 @@ matching; "these two cases are the ones you want to analyze"; one denominator th
 - Methodology site: task 8.5 with rules, worked example (9J1M B A83-A86), tables and figure 10; results browser:
   structural-evidence section and per-residue verdicts; glossary and term definitions; the shared-residue breakdown of
   differing correspondences is shown only in the methodology site.
+- Independent check (r4d_evaluation_check.py: gemmi coordinates, scipy superposition, browser correspondences, raw
+  base-pair table): frame, every distance in both superpositions and every base-pair count reproduced for all
+  residues of both parameter sets (default 17,579; stack size 2 16,083).

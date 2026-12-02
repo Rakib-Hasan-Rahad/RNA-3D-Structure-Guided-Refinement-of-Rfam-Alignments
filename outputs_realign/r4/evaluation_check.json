@@ -1,0 +1,13 @@
+{
+ "checks": {
+  "residues": 17579,
+  "frame_agrees": 17579,
+  "distance_checked": 27328,
+  "distance_agrees": 27328,
+  "star3d_frame_checked": 35158,
+  "star3d_frame_agrees": 35158,
+  "base_pairs_agree": 17579,
+  "evaluated_rows": 17579
+ },
+ "problems": []
+}
