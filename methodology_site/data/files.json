@@ -1,6 +1,6 @@
 {
 "repo:PLAN.md": {
-"bytes": 24577,
+"bytes": 24918,
 "dir": false
 },
 "repo:config.yaml": {
@@ -439,7 +439,7 @@
 "repo:outputs_realign/r4/": {
 "bytes": 0,
 "dir": true,
-"entries": 9
+"entries": 10
 },
 "repo:outputs_realign/r4/base_pairs.tsv.gz": {
 "bytes": 321999,
@@ -684,6 +684,10 @@
 },
 "repo:scripts/realign/r4c_evaluation.py": {
 "bytes": 17739,
+"dir": false
+},
+"repo:scripts/realign/r4d_evaluation_check.py": {
+"bytes": 7137,
 "dir": false
 },
 "repo:scripts/realign/r5_fr3d.py": {

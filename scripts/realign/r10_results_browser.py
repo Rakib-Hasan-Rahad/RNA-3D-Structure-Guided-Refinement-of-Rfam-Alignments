@@ -446,6 +446,13 @@ def main():
                 methods=dict(steps=[dict(id=i, num=n, title=t, text=x) for i, n, t, x in STEPS], limitations=LIMITATIONS))
     json.dump(meta, open(os.path.join(OUT, "data", "meta.json"), "w"), indent=1)
     bundle_methodology()
+    # guard: every data folder holds exactly the files written here (no stray copies, e.g. "<name> 2.json" made by file sync)
+    for key in SETS:
+        for sub, n in (("pairs", 458), ("structures", None), ("alignments", None)):
+            names = os.listdir(os.path.join(OUT, "data", key, sub))
+            stray = [x for x in names if " " in x]
+            assert not stray, f"stray files in data/{key}/{sub}: {stray[:3]}"
+            assert n is None or len(names) == n, f"data/{key}/{sub}: {len(names)} files"
     print("results browser:", OUT)
 
 
