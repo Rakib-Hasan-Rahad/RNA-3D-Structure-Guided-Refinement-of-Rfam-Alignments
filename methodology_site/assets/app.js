@@ -591,7 +591,12 @@ function md(src) {
 async function pageDoc(name) {
   const p = ({ PLAN: "repo:PLAN.md", DECISIONS: "repo:docs/DECISIONS_v2.md" })[name] || `repo:docs/${name}.md`;
   setMain(`<div class="crumb"><a href="#/">Overview</a> / Reference</div><div class="docbar"><button class="btn ghost small" data-open="${p}">Open as file</button></div><div class="mdv" id="doc">Loading…</div>`);
-  try { const d = await api("text", { path: p, max: 1000000 }); $("#doc").innerHTML = md(d.text); } catch (e) { $("#doc").innerHTML = errBox(e); }
+  try { const d = await api("text", { path: p, max: 1000000 }); $("#doc").innerHTML = md(d.text); }
+  catch (e) {
+    // static copy (no server): the document itself is bundled under f/repo/, read it directly
+    try { const r = await fetch(rawUrl(p)); if (!r.ok) throw new Error(r.status); $("#doc").innerHTML = md(await r.text()); }
+    catch (e2) { $("#doc").innerHTML = errBox(e); }
+  }
 }
 function pageGlossary() {
   return `<h1>Glossary</h1><dl class="gloss">${S.glossary.map(([t, d]) => `<dt>${esc(t)}</dt><dd>${esc(d)}</dd>`).join("")}</dl>`;
@@ -617,7 +622,13 @@ async function pageFiles(p) {
       return it.dir ? `<tr class="dir" onclick="location.hash='#/files/${esc(encodeURI(vp))}'"><td>📁 ${esc(it.name)}</td><td></td><td>${esc(it.modified)}</td><td>${st}</td></tr>`
         : `<tr data-open="${esc(vp)}"><td>${icon(it.name, {})} ${esc(it.name)}</td><td>${kb(it.bytes)}</td><td>${esc(it.modified)}</td><td>${st}</td></tr>`;
     }).join("")}</tbody></table></div>`;
-  } catch (e) { $("#lst").innerHTML = errBox(e); }
+  } catch (e) {
+    // static copy (no server, e.g. the published results browser): list the files the steps link to, with direct links
+    const where = {};
+    S.steps.forEach(s => { const io = ioOf(s); [...io.inputs.map(f => f.p), ...io.outputs.map(f => f.p), ...s.scripts.map(f => f[0])].forEach(q => { (where[q] = where[q] || new Set()).add(s.num); }); });
+    const L = Object.entries(FILES || {}).filter(([k, m]) => k.startsWith("repo:") && !m.dir).sort((a, b) => a[0].localeCompare(b[0]));
+    $("#lst").innerHTML = `<p class="muted small">Folder browsing needs the local server (python3 methodology_site/serve.py). This copy lists the ${L.length} files the steps link to; files over 25 MB (pinned inputs) are fetched by setup.sh and are not included here.</p><div class="tscroll"><table class="dt ls"><thead><tr><th>File</th><th>Size</th><th>Used in step</th><th></th></tr></thead><tbody>${L.map(([k, m]) => `<tr><td>${icon(k, {})} ${esc(k.slice(5))}</td><td>${kb(m.bytes)}</td><td>${where[k] ? [...where[k]].join(", ") : ""}</td><td>${m.bytes > 25 * 1048576 ? `<span class="muted small">not included</span>` : `<a href="${rawUrl(k)}" target="_blank" rel="noopener">Raw</a>`}</td></tr>`).join("")}</tbody></table></div>`;
+  }
 }
 
 /* ---------- SQL ---------- */
