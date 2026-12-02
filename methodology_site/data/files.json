@@ -1,0 +1,739 @@
+{
+"repo:PLAN.md": {
+"bytes": 22524,
+"dir": false
+},
+"repo:config.yaml": {
+"bytes": 3777,
+"dir": false
+},
+"repo:docs/": {
+"bytes": 0,
+"dir": true,
+"entries": 7
+},
+"repo:docs/DECISIONS_v2.md": {
+"bytes": 4604,
+"dir": false
+},
+"repo:inputs/ncbi_taxonomy/taxdump.tar.gz": {
+"bytes": 80323030,
+"dir": false
+},
+"repo:inputs/pdb/pdb_seqres.txt.gz": {
+"bytes": 68268404,
+"dir": false
+},
+"repo:inputs/rfam/15.1/Rfam.pdb.gz": {
+"bytes": 87290,
+"dir": false
+},
+"repo:inputs/rfam/15.1/Rfam.seed.gz": {
+"bytes": 5928432,
+"dir": false
+},
+"repo:inputs/rfam/15.1/database_files/pdb_full_region.txt.gz": {
+"bytes": 244642,
+"dir": false
+},
+"repo:inputs/software/STAR3D_v1.2.tar.gz": {
+"bytes": 5637749,
+"dir": false
+},
+"repo:outputs/01_inventory/RF00522_raw_record.sto": {
+"bytes": 11882,
+"dir": false
+},
+"repo:outputs/01_inventory/families.tsv": {
+"bytes": 524868,
+"dir": false,
+"rows": 4227,
+"columns": [
+"family",
+"family_id",
+"description",
+"rfam_type",
+"alignment_width",
+"total_seed_rows",
+"distinct_row_sequences",
+"linked_rows",
+"distinct_linked_sequences",
+"distinct_pdb_entries",
+"distinct_pdb_chains",
+"unresolved_leads",
+"link_status"
+]
+},
+"repo:outputs/01_inventory/pdb_leads.tsv": {
+"bytes": 39049,
+"dir": false,
+"rows": 195,
+"columns": [
+"family",
+"seed_row_id",
+"candidate_pdb_id",
+"candidate_chain",
+"raw_tag",
+"evidence_source",
+"also_explicitly_linked_in_family",
+"reason",
+"original_evidence"
+]
+},
+"repo:outputs/01_inventory/row_pdb_links.tsv": {
+"bytes": 225873,
+"dir": false,
+"rows": 383,
+"columns": [
+"family",
+"family_id",
+"seed_row_id",
+"source_accession",
+"source_start",
+"source_end",
+"source_strand",
+"pdb_id",
+"chain_id",
+"evidence_type",
+"raw_tag",
+"sequence_group_hash",
+"ungapped_length",
+"ungapped_sequence",
+"original_gapped_sequence",
+"structure_annotation"
+]
+},
+"repo:outputs/01_inventory/seed_rows.jsonl.gz": {
+"bytes": 11941811,
+"dir": false,
+"rows": 109390
+},
+"repo:outputs/02_structure_preparation/snapshots/step2_r8/chain_review.tsv": {
+"bytes": 1359596,
+"dir": false,
+"rows": 2333,
+"columns": [
+"candidate_id",
+"family",
+"pdb_id",
+"auth_chain",
+"label_asym_id",
+"entity_id",
+"seed_row_id",
+"matching_rows",
+"screening_status",
+"seqres_interval",
+"mmcif_interval_confirmed",
+"species_taxid",
+"species_name",
+"species_basis",
+"decision",
+"reason",
+"origin_evidence",
+"technical_status",
+"technical_problems",
+"observed_fraction",
+"backbone_complete_fraction",
+"interval_length",
+"cropped_5prime",
+"cropped_3prime",
+"author_number_range",
+"author_numbers_monotonic",
+"backbone_complete",
+"decision_mode",
+"decision_utc",
+"deposited_equals_seqres",
+"deposited_length",
+"deposited_parent_sha256",
+"doc_description",
+"doc_details",
+"doc_documented_engineering",
+"doc_engineering_words",
+"doc_mutation_documented",
+"doc_pdbx_mutation",
+"doc_src_method",
+"evidence_key",
+"expression_hosts",
+"insertion_codes",
+"longest_internal_missing",
+"method",
+"mmcif_row_occurrences",
+"mmcif_sha256",
+"mmcif_status",
+"modified_residues",
+"observed",
+"other_rows_inside_interval",
+"residues_missing_backbone_atoms",
+"resolution",
+"rna_sources",
+"screen_species",
+"species_source_taxa",
+"unobserved_residues"
+]
+},
+"repo:outputs_realign/min_stack_2": {
+"bytes": 0,
+"dir": true,
+"entries": 10
+},
+"repo:outputs_realign/min_stack_2/comparison_with_default.txt": {
+"bytes": 2259,
+"dir": false
+},
+"repo:outputs_realign/min_stack_2/recompute.py": {
+"bytes": 4262,
+"dir": false
+},
+"repo:outputs_realign/r2/": {
+"bytes": 0,
+"dir": true,
+"entries": 8
+},
+"repo:outputs_realign/r2/candidate_review.tsv": {
+"bytes": 913611,
+"dir": false,
+"rows": 2333,
+"columns": [
+"candidate_id",
+"family",
+"pdb_id",
+"auth_chain",
+"label_asym_id",
+"seed_row_id",
+"screening_status",
+"equivalent_seed_rows",
+"seqres_interval",
+"interval_sequence",
+"species_taxid",
+"species_name",
+"method",
+"resolution",
+"deposited_length",
+"interval_length",
+"cropped_5prime",
+"cropped_3prime",
+"modified_residues",
+"unobserved_residues",
+"technical_status",
+"doc_description",
+"exclusion",
+"all_exclusions"
+]
+},
+"repo:outputs_realign/r2/eligible_intervals.tsv": {
+"bytes": 331059,
+"dir": false,
+"rows": 1122,
+"columns": [
+"candidate_id",
+"family",
+"pdb_id",
+"auth_chain",
+"label_asym_id",
+"seed_row_id",
+"screening_status",
+"equivalent_seed_rows",
+"seqres_interval",
+"interval_sequence",
+"species_taxid",
+"species_name",
+"method",
+"resolution",
+"deposited_length",
+"interval_length",
+"cropped_5prime",
+"cropped_3prime",
+"modified_residues",
+"unobserved_residues",
+"technical_status",
+"doc_description",
+"exclusion",
+"all_exclusions"
+]
+},
+"repo:outputs_realign/r2/funnel.json": {
+"bytes": 729,
+"dir": false
+},
+"repo:outputs_realign/r2/funnel_figure.json": {
+"bytes": 1180,
+"dir": false
+},
+"repo:outputs_realign/r2/inputs_star3d": {
+"bytes": 0,
+"dir": true,
+"entries": 166
+},
+"repo:outputs_realign/r2/inputs_star3d/rf00001_9j1m_Bu_2_114.conversion.tsv": {
+"bytes": 3070,
+"dir": false,
+"rows": 113,
+"columns": [
+"staged_index0",
+"label_asym_id",
+"label_seq_id",
+"auth_chain",
+"staged_chain",
+"auth_seq_num",
+"auth_ins_code",
+"comp_id",
+"record",
+"n_atoms"
+]
+},
+"repo:outputs_realign/r2/inputs_star3d/rf00001_9j1m_Bu_2_114.pdb": {
+"bytes": 195858,
+"dir": false
+},
+"repo:outputs_realign/r2/pairs.tsv": {
+"bytes": 78521,
+"dir": false,
+"rows": 458,
+"columns": [
+"family",
+"query_candidate",
+"target_candidate",
+"query_pdb_chain",
+"target_pdb_chain",
+"query_species",
+"target_species",
+"query_resolution",
+"target_resolution",
+"query_seed_row",
+"target_seed_row",
+"same_as_v1_pair"
+]
+},
+"repo:outputs_realign/r2/review_new.tsv": {
+"bytes": 937990,
+"dir": false,
+"rows": 848,
+"columns": [
+"candidate_id",
+"mmcif_sha256",
+"mmcif_status",
+"label_asym_id",
+"entity_id",
+"auth_chain",
+"mmcif_interval_confirmed",
+"mmcif_row_occurrences",
+"other_rows_inside_interval",
+"deposited_parent_sequence",
+"deposited_length",
+"deposited_parent_sha256",
+"deposited_equals_seqres",
+"cropped_5prime",
+"cropped_3prime",
+"interval_length",
+"observed",
+"observed_fraction",
+"backbone_complete",
+"backbone_complete_fraction",
+"residues_missing_backbone_atoms",
+"unobserved_residues",
+"longest_internal_missing",
+"modified_residues",
+"insertion_codes",
+"author_numbers_monotonic",
+"author_number_range",
+"technical_status",
+"technical_problems",
+"species_taxid",
+"species_name",
+"species_basis",
+"species_source_taxa",
+"rna_sources",
+"expression_hosts",
+"method",
+"resolution",
+"doc_pdbx_mutation",
+"doc_mutation_documented",
+"doc_engineering_words",
+"doc_documented_engineering",
+"doc_description",
+"doc_details",
+"doc_src_method",
+"family",
+"pdb_id",
+"seed_row_id",
+"seqres_interval",
+"screening_status",
+"interval_sequence",
+"seed_symbols",
+"equivalent_seed_rows",
+"source"
+]
+},
+"repo:outputs_realign/r2/staged.tsv": {
+"bytes": 12981,
+"dir": false,
+"rows": 83,
+"columns": [
+"candidate_id",
+"mmcif_same_as_reviewed",
+"stem",
+"star3d_id",
+"staged_chain",
+"how",
+"reader_ok",
+"sha256"
+]
+},
+"repo:outputs_realign/r3/": {
+"bytes": 0,
+"dir": true,
+"entries": 5
+},
+"repo:outputs_realign/r3/aln": {
+"bytes": 0,
+"dir": true,
+"entries": 858
+},
+"repo:outputs_realign/r3/aln/": {
+"bytes": 0,
+"dir": true,
+"entries": 858
+},
+"repo:outputs_realign/r3/aln/RF00001__rf00001_9j1m_Bu_2_114__vs__rf00001_9n5t_Bu_3_116.aln": {
+"bytes": 1741,
+"dir": false
+},
+"repo:outputs_realign/r3/jobs.tsv": {
+"bytes": 81680,
+"dir": false,
+"rows": 458,
+"columns": [
+"pair_id",
+"family",
+"query_candidate",
+"target_candidate",
+"a_star3d_id",
+"a_chain",
+"b_star3d_id",
+"b_chain",
+"alignment"
+]
+},
+"repo:outputs_realign/r3/returned": {
+"bytes": 0,
+"dir": true,
+"entries": 9
+},
+"repo:outputs_realign/r3/returned/pre": {
+"bytes": 0,
+"dir": true,
+"entries": 83
+},
+"repo:outputs_realign/r3/returned/pre/rf00001_9j1m_bu_2_114/STAR3D_struct_info/rf00001_9j1m_bu_2_114.mca": {
+"bytes": 8325,
+"dir": false
+},
+"repo:outputs_realign/r3/returned/star3d_runner.py": {
+"bytes": 4849,
+"dir": false
+},
+"repo:outputs_realign/r3/returned/tools.json": {
+"bytes": 379,
+"dir": false
+},
+"repo:outputs_realign/r4/": {
+"bytes": 0,
+"dir": true,
+"entries": 7
+},
+"repo:outputs_realign/r4/base_pairs.tsv.gz": {
+"bytes": 321999,
+"dir": false,
+"rows": 55165,
+"columns": [
+"pair_id",
+"family",
+"annotator",
+"side",
+"i",
+"j",
+"cls",
+"letters",
+"type",
+"status",
+"joint",
+"residues_differing",
+"rfam_mapped",
+"rfam_preserved",
+"rfam_same_class",
+"rfam_target_letters",
+"star3d_mapped",
+"star3d_preserved",
+"star3d_same_class",
+"star3d_target_letters"
+]
+},
+"repo:outputs_realign/r4/family_metrics.tsv": {
+"bytes": 668,
+"dir": false,
+"rows": 10,
+"columns": [
+"family",
+"pairs",
+"rfam_matchings",
+"star3d_matchings",
+"consistent",
+"differing",
+"differing_shared_residue",
+"differing_no_shared_residue",
+"disagreement_pct",
+"rfam_not_reproduced_pct",
+"star3d_coverage_median"
+]
+},
+"repo:outputs_realign/r4/geometry.tsv.gz": {
+"bytes": 147114,
+"dir": false,
+"rows": 9417,
+"columns": [
+"pair_id",
+"family",
+"side",
+"residue",
+"rfam_partner",
+"star3d_partner",
+"c1_dist_rfam",
+"c1_dist_star3d",
+"closer",
+"c1_dist_rfam_consensus_frame",
+"c1_dist_star3d_consensus_frame",
+"closer_consensus_frame"
+]
+},
+"repo:outputs_realign/r4/inconsistent_matchings.tsv.gz": {
+"bytes": 68475,
+"dir": false,
+"rows": 13498,
+"columns": [
+"pair_id",
+"family",
+"method_only",
+"a",
+"b",
+"category"
+]
+},
+"repo:outputs_realign/r4/metrics.json": {
+"bytes": 6265,
+"dir": false
+},
+"repo:outputs_realign/r4/pairs.tsv": {
+"bytes": 46857,
+"dir": false,
+"rows": 458,
+"columns": [
+"pair_id",
+"family",
+"status",
+"rfam_matchings",
+"star3d_matchings",
+"consistent",
+"rfam_only",
+"star3d_only",
+"union",
+"differing",
+"differing_shared_residue",
+"differing_no_shared_residue",
+"disagreement_rate"
+]
+},
+"repo:outputs_realign/r4/summary.json": {
+"bytes": 642,
+"dir": false
+},
+"repo:outputs_realign/r5/fr3d": {
+"bytes": 0,
+"dir": true,
+"entries": 85
+},
+"repo:outputs_realign/r5/fr3d/9J1M_basepair.txt": {
+"bytes": 3204,
+"dir": false
+},
+"repo:outputs_realign/r6/figures": {
+"bytes": 0,
+"dir": true,
+"entries": 20
+},
+"repo:outputs_realign/r6/figures/": {
+"bytes": 0,
+"dir": true,
+"entries": 20
+},
+"repo:outputs_realign/r6/figures/fig_methods_a4.png": {
+"bytes": 1129937,
+"dir": false
+},
+"repo:reference_checks/cropcheck_20261201/cropcheck_results.tsv": {
+"bytes": 58169,
+"dir": false,
+"rows": 513,
+"columns": [
+"pair_id",
+"family",
+"a_cut",
+"b_cut",
+"prod_n",
+"crop_n",
+"rerun_equals_production",
+"status",
+"full_n",
+"full_inside_n",
+"full_cross_boundary_n",
+"full_outside_n",
+"shared",
+"only_crop",
+"only_full_inside",
+"identical_inside",
+"jaccard"
+]
+},
+"repo:scripts/fetch_sources.py": {
+"bytes": 3309,
+"dir": false
+},
+"repo:scripts/realign/r2a_review_new.py": {
+"bytes": 7567,
+"dir": false
+},
+"repo:scripts/realign/r2b_select.py": {
+"bytes": 10906,
+"dir": false
+},
+"repo:scripts/realign/r2c_stage.py": {
+"bytes": 3990,
+"dir": false
+},
+"repo:scripts/realign/r2d_funnel.py": {
+"bytes": 4952,
+"dir": false
+},
+"repo:scripts/realign/r3_jobs.py": {
+"bytes": 4062,
+"dir": false
+},
+"repo:scripts/realign/r4_analysis.py": {
+"bytes": 15173,
+"dir": false
+},
+"repo:scripts/realign/r4b_metrics.py": {
+"bytes": 7565,
+"dir": false
+},
+"repo:scripts/realign/r5_fr3d.py": {
+"bytes": 3308,
+"dir": false
+},
+"repo:scripts/realign/r6_figures.py": {
+"bytes": 23029,
+"dir": false
+},
+"repo:scripts/step1_inventory.py": {
+"bytes": 28850,
+"dir": false
+},
+"repo:scripts/step2/s01_discover.py": {
+"bytes": 16210,
+"dir": false
+},
+"stages:candidate_chains.tsv": {
+"bytes": 4160620,
+"dir": false,
+"rows": 26152,
+"columns": [
+"family",
+"pdb_id",
+"auth_chain",
+"sources",
+"evidence_ids",
+"seqres_status",
+"seqres_length",
+"seqres_name",
+"deposited_seq_sha256",
+"deposited_has_non_ACGU",
+"n_intervals",
+"screening",
+"diagnostic",
+"explicit_tag_rows"
+]
+},
+"stages:derived/ambiguous_seed_rows.tsv": {
+"bytes": 161255,
+"dir": false,
+"rows": 474,
+"columns": [
+"family",
+"seed_row_id",
+"rfam_seed_line",
+"ungapped_length",
+"ambiguity_codes",
+"n_codes",
+"positions_in_row",
+"explicit_pdb_links",
+"pdb_chains_matching_only_with_wildcards",
+"ungapped_sequence"
+]
+},
+"stages:discovery_evidence.tsv": {
+"bytes": 4986269,
+"dir": false,
+"rows": 39514,
+"columns": [
+"evidence_id",
+"family",
+"source",
+"pdb_id",
+"chain_hint",
+"seed_row_id",
+"searched",
+"detail"
+]
+},
+"stages:interval_screening.tsv": {
+"bytes": 1226010,
+"dir": false,
+"rows": 2319,
+"columns": [
+"candidate_id",
+"family",
+"pdb_id",
+"auth_chain",
+"seqres_start",
+"seqres_end",
+"screening_status",
+"row_basis",
+"seed_row_id",
+"matching_rows",
+"n_matching_rows",
+"explicit_tag_rows",
+"interval_sequence",
+"deposited_length",
+"deposited_seq_sha256",
+"sources",
+"screen_status",
+"entity_id",
+"label_asym_id",
+"seqres_equals_entity_can",
+"source_taxids",
+"source_names",
+"source_types",
+"src_method",
+"rna_description",
+"pdbx_mutation",
+"entity_details",
+"screen_species_taxid",
+"screen_species_name",
+"screen_species_note",
+"superkingdom",
+"screen_observed_fraction",
+"screen_complete_fraction",
+"method",
+"resolution"
+]
+}
+}

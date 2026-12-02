@@ -1,4 +1,5 @@
-# Publishes the results browser (outputs/05_results/step2_r8/app) to GitHub Pages.
+# Publishes the version-2 results browser (outputs_realign/results_browser) to GitHub Pages.
+# The version-1 browser remains in the v1.2.0 release (browser_and_database.tar.gz).
 # The site is not stored in git: it is unpacked from the release archive after its checksum is verified.
 # When the site is rebuilt and attached to a new release, update TAG and SHA256 below.
 name: Publish results browser
@@ -12,9 +13,9 @@ concurrency:
   group: pages
   cancel-in-progress: false
 env:
-  TAG: v1.2.0
-  ASSET: browser_and_database.tar.gz
-  SHA256: d9ad3198c21fc8417519d6b9bdc6239c4d4e98cfc676b7efab3fd525091e6d30
+  TAG: v2.0.0
+  ASSET: results_browser.tar.gz
+  SHA256: fc35024e2fe0febb2744cb46e7f88fe6e8dae1163470f95563bf85a35db6f277
 jobs:
   deploy:
     runs-on: ubuntu-latest
@@ -29,10 +30,10 @@ jobs:
           gh release download "$TAG" -R "$GITHUB_REPOSITORY" -p "$ASSET"
           echo "$SHA256  $ASSET" | sha256sum -c -
           tar xzf "$ASSET"
-          test -f outputs/05_results/step2_r8/app/index.html
+          test -f outputs_realign/results_browser/index.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: outputs/05_results/step2_r8/app
+          path: outputs_realign/results_browser
       - id: deployment
         uses: actions/deploy-pages@v4

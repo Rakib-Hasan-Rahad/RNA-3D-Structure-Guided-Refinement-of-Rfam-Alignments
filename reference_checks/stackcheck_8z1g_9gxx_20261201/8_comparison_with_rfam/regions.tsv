@@ -1,0 +1,9 @@
+region_id	pair_id	side	length	start_position	end_position	start_unit	end_unit	rf_composition	ss_composition
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90:A:region_001	RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	A	7	1	7	8Z1G|1|T|G|1	8Z1G|1|T|A|7	consensus:7	paired:7
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90:A:region_002	RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	A	4	44	47	8Z1G|1|T|A|44	8Z1G|1|T|G|47	consensus:4	paired:4
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90:A:region_003	RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	A	14	53	66	8Z1G|1|T|G|53	8Z1G|1|T|A|66	consensus:14	exterior:1;hairpin_loop:1;paired:12
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90:B:region_001	RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	B	4	4	7	9GXX|1|Y|G|4	9GXX|1|Y|G|7	consensus:4	paired:4
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90:B:region_002	RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	B	5	66	70	9GXX|1|Y|C|49	9GXX|1|Y|G|53	consensus:5	paired:5
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90:B:region_003	RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	B	1	72	72	9GXX|1|Y|PSU|55	9GXX|1|Y|PSU|55	consensus:1	hairpin_loop:1
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90:B:region_004	RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	B	3	74	76	9GXX|1|Y|G|57	9GXX|1|Y|A|59	consensus:3	hairpin_loop:3
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90:B:region_005	RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	B	10	78	87	9GXX|1|Y|C|61	9GXX|1|Y|A|70	consensus:10	paired:10

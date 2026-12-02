@@ -1,0 +1,128 @@
+Residue conformations -------------------------------------------
+T1 : G C3p_endo anti
+T2 : G C3p_endo anti
+T3 : U C3p_endo anti
+T4 : A C3p_endo anti
+T5 : A C3p_endo anti
+T6 : A C3p_endo anti
+T7 : A C2p_endo anti
+T8 : U C3p_endo anti
+T9 : G C2p_endo anti
+T10 : G C3p_endo anti
+T11 : C C3p_endo anti
+T12 : U C2p_endo anti
+T13 : G C3p_endo anti
+T14 : A C3p_endo anti
+T15 : G C2p_endo anti
+T16 : U C2p_endo anti
+T17 : G C2p_endo syn
+T18 : A C3p_endo anti
+T19 : A C2p_endo anti
+T20 : G C3p_endo anti
+T21 : C C3p_endo anti
+T22 : A C3p_endo anti
+T23 : U C2p_endo anti
+T24 : U C3p_endo anti
+T25 : G C3p_endo anti
+T26 : G C3p_endo anti
+T27 : A C3p_endo anti
+T28 : C C3p_endo anti
+T29 : U C3p_endo anti
+T30 : G C3p_endo syn
+T31 : U C2p_endo anti
+T32 : A C3p_endo anti
+T33 : A C3p_endo anti
+T34 : A C2p_endo anti
+T35 : U C3p_endo anti
+T36 : C C3p_endo syn
+T37 : U C3p_endo syn
+T38 : A C3p_endo anti
+T39 : A C3p_endo anti
+T40 : A C3p_endo anti
+T41 : G C3p_endo anti
+T42 : A C2p_endo anti
+T43 : C C2p_endo anti
+T44 : A C3p_endo syn
+T45 : G C3p_endo anti
+T46 : G C3p_endo syn
+T47 : G C2p_endo anti
+T48 : G C3p_endo anti
+T49 : U C3p_endo anti
+T50 : U C3p_endo anti
+T51 : A C3p_endo anti
+T52 : G C2p_endo syn
+T53 : G C3p_endo anti
+T54 : C C3p_endo anti
+T55 : C C3p_endo anti
+T56 : U C3p_endo anti
+T57 : C C3p_endo anti
+T58 : U C3p_endo anti
+T59 : U C3p_endo anti
+T60 : U C3p_endo syn
+T61 : U C3p_endo anti
+T62 : U C3p_endo anti
+T63 : A C3p_endo anti
+T64 : C C3p_endo anti
+T65 : C C3p_endo anti
+T66 : A C3p_endo anti
+Adjacent stackings ----------------------------------------------
+T1-T2 : adjacent_5p upward 
+T2-T3 : adjacent_5p upward 
+T3-T4 : adjacent_5p upward 
+T4-T5 : adjacent_5p upward 
+T5-T6 : adjacent_5p upward 
+T6-T7 : adjacent_5p upward 
+T10-T11 : adjacent_5p upward 
+T11-T12 : adjacent_5p upward 
+T19-T20 : adjacent_5p upward 
+T20-T21 : adjacent_5p upward 
+T21-T22 : adjacent_5p upward 
+T28-T29 : adjacent_5p upward 
+T38-T39 : adjacent_5p upward 
+T45-T46 : adjacent_5p inward 
+T46-T47 : adjacent_5p outward 
+T47-T48 : adjacent_5p upward 
+T48-T49 : adjacent_5p upward 
+T58-T59 : adjacent_5p upward 
+T59-T60 : adjacent_5p inward 
+T63-T64 : adjacent_5p upward 
+T64-T65 : adjacent_5p upward 
+Non-Adjacent stackings ------------------------------------------
+T4-T63 : outward 
+T7-T44 : inward pairing 
+T10-T22 : outward 
+T13-T19 : outward 
+Number of stackings = 25
+Number of adjacent stackings = 21
+Number of non adjacent stackings = 4
+Base-pairs ------------------------------------------------------
+T1-T65 : G-C Ww/Ww pairing antiparallel cis XIX 
+T2-T64 : G-C Ww/Ww pairing antiparallel cis XIX 
+T3-T63 : U-A Ww/Ww pairing antiparallel cis XX 
+T4-T62 : A-U Ww/Ww pairing antiparallel cis XX 
+T5-T61 : A-U Ww/Ww pairing antiparallel cis XX 
+T6-T60 : A-U Ww/Hh pairing parallel cis 49 
+T7-T44 : A-A O2'/Ss inward pairing 
+T7-T59 : A-U Ww/Ww pairing antiparallel cis XX 
+T9-T19 : G-A Wh/Hw pairing parallel trans one_hbond 
+T10-T21 : G-C Ww/Ww pairing antiparallel cis XIX 
+T11-T20 : C-G Ww/Ww pairing antiparallel cis XIX 
+T13-T18 : G-A Wh/Bs pairing antiparallel cis one_hbond 
+T15-T53 : G-G Ww/O2P pairing 
+T17-T52 : G-G O2P/Ww pairing 
+T18-T42 : A-A Hw/Ss pairing antiparallel trans one_hbond 41 
+T22-T41 : A-G Ww/Ws pairing antiparallel cis one_hbond 
+T24-T38 : U-A Ww/Ww pairing antiparallel cis XX 
+T26-T27 : G-A O2'/C8 adjacent_5p pairing 
+T26-T36 : G-C Ww/Ww pairing antiparallel cis XIX 
+T26-T37 : G-U Ws/Hw pairing parallel cis one_hbond 90 
+T36-T37 : C-U O2'/Hh adjacent_5p pairing 
+T37-T38 : U-A Ww/Hh adjacent_5p pairing parallel cis one_hbond 
+T41-T42 : G-A O2P/Hh adjacent_5p pairing 
+T44-T58 : A-U Hw/Wh pairing parallel cis one_hbond 
+T45-T57 : G-C Ww/Ww pairing antiparallel cis XIX 
+T46-T56 : G-U Hw/Ww pairing parallel cis one_hbond 
+T47-T55 : G-C Ww/Ww pairing antiparallel cis XIX 
+T48-T54 : G-C Ww/Ww pairing antiparallel cis XIX 
+T52-T53 : G-G O2P/Hh adjacent_5p pairing 
+T52-T54 : G-C O2P/Bh pairing 

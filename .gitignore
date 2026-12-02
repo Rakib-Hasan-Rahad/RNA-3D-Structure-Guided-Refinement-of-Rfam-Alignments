@@ -28,3 +28,25 @@ outputs/05_results/*/site/
 # Word drafts of the manuscript (private)
 *.docx
 ~$*
+
+# version 2 (Rfam3DRealign): large outputs shipped as release archives (v2.0.0)
+outputs_realign/r2/inputs_star3d/
+outputs_realign/r3/aln/
+outputs_realign/r3/returned/pre/
+outputs_realign/r3/upload/
+outputs_realign/r5/_tmp/
+outputs_realign/min_stack_2/r3_aln/
+outputs_realign/min_stack_2/r3_view/
+outputs_realign/min_stack_2/run_records/earlier_runs/*/aln/
+outputs_realign/min_stack_2/run_records/earlier_runs/*/pre/
+outputs_realign/results_browser/
+outputs_realign/results_site/
+outputs_realign/methods_site/
+reference_checks/stackcheck_8z1g_9gxx_20261201/7_dataset_stack_size_2/
+reference_checks/cropcheck_20261201/inputs_full_pdb/
+methodology_site/f/
+# internal working notes (not published)
+methodology_review_plan.md
+meeting*
+reference_checks/untitled folder/
+reference_checks/*_evidence.zip

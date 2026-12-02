@@ -1,0 +1,650 @@
+[
+{
+"pdb": "1LNG",
+"chains": "B",
+"rc": 0,
+"ok": true,
+"seconds": 12.0,
+"err": ""
+},
+{
+"pdb": "1YHQ",
+"chains": "9",
+"rc": 0,
+"ok": true,
+"seconds": 16.1,
+"err": ""
+},
+{
+"pdb": "2YGH",
+"chains": "A",
+"rc": 0,
+"ok": true,
+"seconds": 11.8,
+"err": ""
+},
+{
+"pdb": "3ADB",
+"chains": "C",
+"rc": 0,
+"ok": true,
+"seconds": 9.1,
+"err": ""
+},
+{
+"pdb": "3IYQ",
+"chains": "A",
+"rc": 0,
+"ok": true,
+"seconds": 9.4,
+"err": ""
+},
+{
+"pdb": "3RG5",
+"chains": "A",
+"rc": 0,
+"ok": true,
+"seconds": 11.9,
+"err": ""
+},
+{
+"pdb": "3W3S",
+"chains": "B",
+"rc": 0,
+"ok": true,
+"seconds": 11.9,
+"err": ""
+},
+{
+"pdb": "4AOB",
+"chains": "A",
+"rc": 0,
+"ok": true,
+"seconds": 11.9,
+"err": ""
+},
+{
+"pdb": "4B5R",
+"chains": "A",
+"rc": 0,
+"ok": true,
+"seconds": 12.1,
+"err": ""
+},
+{
+"pdb": "4KQY",
+"chains": "A",
+"rc": 0,
+"ok": true,
+"seconds": 9.2,
+"err": ""
+},
+{
+"pdb": "4R0D",
+"chains": "A",
+"rc": 0,
+"ok": true,
+"seconds": 12.7,
+"err": ""
+},
+{
+"pdb": "4V4P",
+"chains": "BB",
+"rc": 0,
+"ok": true,
+"seconds": 19.6,
+"err": ""
+},
+{
+"pdb": "4V7E",
+"chains": "Ae",
+"rc": 0,
+"ok": true,
+"seconds": 22.3,
+"err": ""
+},
+{
+"pdb": "4V8M",
+"chains": "BC",
+"rc": 0,
+"ok": true,
+"seconds": 24.1,
+"err": ""
+},
+{
+"pdb": "4V8P",
+"chains": "B3",
+"rc": 0,
+"ok": true,
+"seconds": 42.3,
+"err": ""
+},
+{
+"pdb": "5AKA",
+"chains": "7",
+"rc": 0,
+"ok": true,
+"seconds": 15.8,
+"err": ""
+},
+{
+"pdb": "5CCB",
+"chains": "N",
+"rc": 0,
+"ok": true,
+"seconds": 12.0,
+"err": ""
+},
+{
+"pdb": "5EL4",
+"chains": "3K",
+"rc": 0,
+"ok": true,
+"seconds": 28.5,
+"err": ""
+},
+{
+"pdb": "5FK1",
+"chains": "A",
+"rc": 0,
+"ok": true,
+"seconds": 11.4,
+"err": ""
+},
+{
+"pdb": "5FK2",
+"chains": "A",
+"rc": 0,
+"ok": true,
+"seconds": 9.0,
+"err": ""
+},
+{
+"pdb": "5FK3",
+"chains": "A",
+"rc": 0,
+"ok": true,
+"seconds": 9.0,
+"err": ""
+},
+{
+"pdb": "5FK4",
+"chains": "A",
+"rc": 0,
+"ok": true,
+"seconds": 8.8,
+"err": ""
+},
+{
+"pdb": "5FK5",
+"chains": "A",
+"rc": 0,
+"ok": true,
+"seconds": 11.7,
+"err": ""
+},
+{
+"pdb": "5FK6",
+"chains": "A",
+"rc": 0,
+"ok": true,
+"seconds": 9.0,
+"err": ""
+},
+{
+"pdb": "5FKD",
+"chains": "A",
+"rc": 0,
+"ok": true,
+"seconds": 11.8,
+"err": ""
+},
+{
+"pdb": "5FKE",
+"chains": "A",
+"rc": 0,
+"ok": true,
+"seconds": 11.5,
+"err": ""
+},
+{
+"pdb": "5FKF",
+"chains": "A",
+"rc": 0,
+"ok": true,
+"seconds": 11.8,
+"err": ""
+},
+{
+"pdb": "5FKG",
+"chains": "A",
+"rc": 0,
+"ok": true,
+"seconds": 11.5,
+"err": ""
+},
+{
+"pdb": "5FKH",
+"chains": "A",
+"rc": 0,
+"ok": true,
+"seconds": 10.3,
+"err": ""
+},
+{
+"pdb": "5NCO",
+"chains": "1",
+"rc": 0,
+"ok": true,
+"seconds": 15.9,
+"err": ""
+},
+{
+"pdb": "5O2R",
+"chains": "x",
+"rc": 0,
+"ok": true,
+"seconds": 18.5,
+"err": ""
+},
+{
+"pdb": "5ZEY",
+"chains": "A",
+"rc": 0,
+"ok": true,
+"seconds": 11.8,
+"err": ""
+},
+{
+"pdb": "6K0B",
+"chains": "U",
+"rc": 0,
+"ok": true,
+"seconds": 12.0,
+"err": ""
+},
+{
+"pdb": "6POM",
+"chains": "B",
+"rc": 0,
+"ok": true,
+"seconds": 11.5,
+"err": ""
+},
+{
+"pdb": "6Q9A",
+"chains": "4",
+"rc": 0,
+"ok": true,
+"seconds": 19.0,
+"err": ""
+},
+{
+"pdb": "6S0X",
+"chains": "B",
+"rc": 0,
+"ok": true,
+"seconds": 18.1,
+"err": ""
+},
+{
+"pdb": "6T7T",
+"chains": "6",
+"rc": 0,
+"ok": true,
+"seconds": 22.2,
+"err": ""
+},
+{
+"pdb": "6TNN",
+"chains": "V",
+"rc": 0,
+"ok": true,
+"seconds": 15.5,
+"err": ""
+},
+{
+"pdb": "6TNU",
+"chains": "m",
+"rc": 0,
+"ok": true,
+"seconds": 21.2,
+"err": ""
+},
+{
+"pdb": "6VUH",
+"chains": "A",
+"rc": 0,
+"ok": true,
+"seconds": 11.1,
+"err": ""
+},
+{
+"pdb": "6XIR",
+"chains": "AX",
+"rc": 0,
+"ok": true,
+"seconds": 20.8,
+"err": ""
+},
+{
+"pdb": "6XU8",
+"chains": "A7,A8",
+"rc": 0,
+"ok": true,
+"seconds": 22.2,
+"err": ""
+},
+{
+"pdb": "6ZJ3",
+"chains": "LO",
+"rc": 0,
+"ok": true,
+"seconds": 22.6,
+"err": ""
+},
+{
+"pdb": "6ZM6",
+"chains": "B,w",
+"rc": 0,
+"ok": true,
+"seconds": 25.8,
+"err": ""
+},
+{
+"pdb": "7AQC",
+"chains": "T",
+"rc": 0,
+"ok": true,
+"seconds": 17.3,
+"err": ""
+},
+{
+"pdb": "7EAF",
+"chains": "A",
+"rc": 0,
+"ok": true,
+"seconds": 12.0,
+"err": ""
+},
+{
+"pdb": "7EQJ",
+"chains": "A",
+"rc": 0,
+"ok": true,
+"seconds": 12.1,
+"err": ""
+},
+{
+"pdb": "7LJ3",
+"chains": "A",
+"rc": 0,
+"ok": true,
+"seconds": 13.1,
+"err": ""
+},
+{
+"pdb": "7O5B",
+"chains": "U",
+"rc": 0,
+"ok": true,
+"seconds": 19.5,
+"err": ""
+},
+{
+"pdb": "7OYC",
+"chains": "71",
+"rc": 0,
+"ok": true,
+"seconds": 21.7,
+"err": ""
+},
+{
+"pdb": "7QR3",
+"chains": "C",
+"rc": 0,
+"ok": true,
+"seconds": 12.2,
+"err": ""
+},
+{
+"pdb": "7QR4",
+"chains": "B",
+"rc": 0,
+"ok": true,
+"seconds": 9.5,
+"err": ""
+},
+{
+"pdb": "7R81",
+"chains": "t1",
+"rc": 0,
+"ok": true,
+"seconds": 21.9,
+"err": ""
+},
+{
+"pdb": "7REX",
+"chains": "A",
+"rc": 0,
+"ok": true,
+"seconds": 11.9,
+"err": ""
+},
+{
+"pdb": "7Z20",
+"chains": "v",
+"rc": 0,
+"ok": true,
+"seconds": 16.1,
+"err": ""
+},
+{
+"pdb": "7ZJW",
+"chains": "F",
+"rc": 0,
+"ok": true,
+"seconds": 23.5,
+"err": ""
+},
+{
+"pdb": "8A3D",
+"chains": "B",
+"rc": 0,
+"ok": true,
+"seconds": 19.2,
+"err": ""
+},
+{
+"pdb": "8ASW",
+"chains": "X",
+"rc": 0,
+"ok": true,
+"seconds": 12.7,
+"err": ""
+},
+{
+"pdb": "8AZW",
+"chains": "C",
+"rc": 0,
+"ok": true,
+"seconds": 21.8,
+"err": ""
+},
+{
+"pdb": "8B2L",
+"chains": "W2",
+"rc": 0,
+"ok": true,
+"seconds": 28.4,
+"err": ""
+},
+{
+"pdb": "8CCS",
+"chains": "CC",
+"rc": 0,
+"ok": true,
+"seconds": 22.3,
+"err": ""
+},
+{
+"pdb": "8FMW",
+"chains": "AB",
+"rc": 0,
+"ok": true,
+"seconds": 19.0,
+"err": ""
+},
+{
+"pdb": "8H2H",
+"chains": "A",
+"rc": 0,
+"ok": true,
+"seconds": 13.1,
+"err": ""
+},
+{
+"pdb": "8HKU",
+"chains": "A5S",
+"rc": 0,
+"ok": true,
+"seconds": 16.9,
+"err": ""
+},
+{
+"pdb": "8IP8",
+"chains": "SB",
+"rc": 0,
+"ok": true,
+"seconds": 21.8,
+"err": ""
+},
+{
+"pdb": "8K2C",
+"chains": "CC",
+"rc": 0,
+"ok": true,
+"seconds": 22.8,
+"err": ""
+},
+{
+"pdb": "8QBT",
+"chains": "7",
+"rc": 0,
+"ok": true,
+"seconds": 18.4,
+"err": ""
+},
+{
+"pdb": "8QCQ",
+"chains": "w",
+"rc": 0,
+"ok": true,
+"seconds": 18.3,
+"err": ""
+},
+{
+"pdb": "8QOA",
+"chains": "Y",
+"rc": 0,
+"ok": true,
+"seconds": 19.3,
+"err": ""
+},
+{
+"pdb": "8UXB",
+"chains": "5",
+"rc": 0,
+"ok": true,
+"seconds": 18.2,
+"err": ""
+},
+{
+"pdb": "8YOO",
+"chains": "L8",
+"rc": 0,
+"ok": true,
+"seconds": 23.4,
+"err": ""
+},
+{
+"pdb": "8Z1G",
+"chains": "T",
+"rc": 0,
+"ok": true,
+"seconds": 12.0,
+"err": ""
+},
+{
+"pdb": "9AXU",
+"chains": "3",
+"rc": 0,
+"ok": true,
+"seconds": 17.2,
+"err": ""
+},
+{
+"pdb": "9CAI",
+"chains": "A7",
+"rc": 0,
+"ok": true,
+"seconds": 26.1,
+"err": ""
+},
+{
+"pdb": "9G6J",
+"chains": "3",
+"rc": 0,
+"ok": true,
+"seconds": 21.9,
+"err": ""
+},
+{
+"pdb": "9H4N",
+"chains": "n2",
+"rc": 0,
+"ok": true,
+"seconds": 21.5,
+"err": ""
+},
+{
+"pdb": "9HM0",
+"chains": "t",
+"rc": 0,
+"ok": true,
+"seconds": 21.4,
+"err": ""
+},
+{
+"pdb": "9J1M",
+"chains": "B",
+"rc": 0,
+"ok": true,
+"seconds": 18.3,
+"err": ""
+},
+{
+"pdb": "9KZU",
+"chains": "zy",
+"rc": 0,
+"ok": true,
+"seconds": 24.2,
+"err": ""
+},
+{
+"pdb": "9LPC",
+"chains": "C",
+"rc": 0,
+"ok": true,
+"seconds": 11.8,
+"err": ""
+},
+{
+"pdb": "9N5T",
+"chains": "B",
+"rc": 0,
+"ok": true,
+"seconds": 19.2,
+"err": ""
+}
+]

@@ -2,75 +2,110 @@
 
 **Testing Rfam seed-alignment correspondences against 3D structural alignment.**
 
-Rfam seed alignments are curated multiple sequence alignments of RNA families. They are guided by a consensus
-secondary structure, and Rfam has begun to revise families with 3D structures (65 in Rfam 15.0), but most seed
-alignments have not been checked against 3D structure. This project links Rfam 15.1 seed rows to experimentally
-determined, natural RNA structures, aligns pairs of those structures from different species with the 3D aligner
-STAR3D, and compares the two sets of nucleotide correspondences. Where they disagree, it asks which correspondence
-preserves the base pairs, canonical and noncanonical, annotated by two independent tools (MC-Annotate and FR3D),
-without treating either alignment as ground truth, and reports candidate corrections for curator review.
+Rfam seed alignments are curated multiple sequence alignments of RNA families, guided by a consensus secondary
+structure; most have never been checked against 3D structure. This project links Rfam 15.1 seed sequences to
+experimentally determined RNA structures, aligns pairs of those structures from different species with the 3D aligner
+STAR3D, and compares the two alignments residue correspondence by residue correspondence. Where they disagree, it asks
+which alignment keeps the base pairs of the two RNAs (FR3D and MC-Annotate) and which partner is closer in space, without
+treating either alignment as ground truth, and derives candidate corrections of the seed alignment.
 
-*Formerly developed under the working name SQARMA; that name still appears in some internal identifiers.*
+## Versions
 
-## Main results (cohort `step2_r8`)
+| Version | Date | What it is | Where |
+|---|---|---|---|
+| **2.0.0 (current)** | 2 Dec 2026 | Rebuilt dataset and analysis (working name *Rfam3DRealign*): revised selection rules, disagreement counted on correspondences of both RNAs, STAR3D default parameters with minimum stack size 2 as a supplement, whole pipeline rerun from scratch and verified | this branch (`main`), [release v2.0.0](https://github.com/Rakib-Hasan-Rahad/RNA-3D-Structure-Guided-Refinement-of-Rfam-Alignments/releases/tag/v2.0.0) |
+| 1.2.0 | 29 Nov 2026 | First version (cohort `step2_r8`, 538 aligned pairs, 18.6% of RNA-A nucleotides placed differently) | [release v1.2.0](https://github.com/Rakib-Hasan-Rahad/RNA-3D-Structure-Guided-Refinement-of-Rfam-Alignments/releases/tag/v1.2.0), branch [`v1`](https://github.com/Rakib-Hasan-Rahad/RNA-3D-Structure-Guided-Refinement-of-Rfam-Alignments/tree/v1) |
 
-| | Value |
-|---|---|
-| Rfam 15.1 families screened | 4,227 |
-| Families with a seed row matching a PDB chain exactly | 105 |
-| Chains verified as natural sequences | 844 (142 more not evaluated because they could not outrank a selected chain) |
-| Cross-species pairs aligned with STAR3D | 570 (11 families); 538 aligned (10 families) |
-| Assessable nucleotides placed differently by the two methods | **18.6%** (95% CI 16.8–20.5%, resampling pairs) |
-| …of which: different partner / Rfam only / STAR3D only | 4,676 / 3,234 / 1,086 nucleotides |
-| Differences that are one-nucleotide shifts | 83.3% (80.4–86.1%) |
-| Difference rate in BGSU hairpin loops vs outside | 14.4% vs 9.4% (difference 4.9 points, 3.6–6.1) |
-| Canonical A–U/G–C pairs preserved at disagreements, Rfam vs STAR3D | 50.2% vs 49.3% (648 and 636 of 1,290; similar observed rates) |
-| Noncanonical pairs preserved at disagreements, pooled | 13.8% vs 27.6% (588 pairs); not robust to shared sequences (sequence bootstrap −4.2 to +32.2 points) |
-| **…5S rRNA** | **11.9% vs 43.7%** (293 pairs; FR3D 10.8% vs 50.6%) |
-| **…tRNA** | **18.0% vs 8.8%** (250 pairs; FR3D 21.5% vs 13.1%): here the seed alignment does better |
-| Disagreement regions favoured by interactions (both annotators) | STAR3D 218 (74 strong), Rfam 208 (55 strong), of 1,155 |
-| Candidate seed correction | RF00001 *M. tuberculosis* and *M. smegmatis* rows, helix IV ([`outputs/06_audit/step2_r8/correction_case/`](outputs/06_audit/step2_r8/correction_case/)) |
+Version 2 keeps every file of version 1 (`outputs/`, `scripts/step*`, `docs/` describe version 1) and adds the
+rebuilt analysis in `scripts/realign/` and `outputs_realign/`. Why the rate is 32.1% now and was 18.6% before: the
+measure changed (correspondences of both RNAs instead of nucleotides of RNA A; 18.6% becomes 25.9% on the version-1
+pairs) and so did the dataset; see [`reports/why_disagreement_increased.md`](reports/why_disagreement_increased.md).
 
-"Preserved" means the two mapped nucleotides form a base pair of the same Leontis–Westhof class, compared in mapped
-order, counted over pairs whose both nucleotides are mapped under both methods. Definitions, the earlier (withdrawn)
-region verdicts and the reasons are in [`docs/DECISIONS.md`](docs/DECISIONS.md) (audit A1–A6). Intervals labelled
-"resampling pairs" treat RNA pairs as independent although one sequence occurs in many pairs; read them as descriptive.
+## Results of version 2
 
-Every number is generated by the pipeline; `docs/results.json` holds them all and `scripts/verify.py` recounts the
-headline ones from the raw tables.
+**Interactive results browser:** <https://rakib-hasan-rahad.github.io/RNA-3D-Structure-Guided-Refinement-of-Rfam-Alignments/>
+— overview, disagreement, structural evidence, families, every pair (correspondence map, STAR3D superposition with
+bases, base pairs and distances), a worked correction example, methods with the full methodology site. A switch at the
+top shows the results for STAR3D default parameters or minimum stack size 2.
 
-## Check it yourself
+| | STAR3D default (main) | Minimum stack size 2 (supplement) |
+|---|---|---|
+| Rfam 15.1 families screened | 4,227 | |
+| Families / sequences / chains with a 3D structure | 118 / 294 / 2,299 | |
+| … wild type | 105 / 242 / 2,143 | |
+| … complete and unmodified region | 49 / 125 / 1,117 | |
+| Cross-species RNA pairs | 458 (10 families) | 458 |
+| Pairs aligned by STAR3D | 429 | 434 |
+| **Disagreement** = differing / (consistent + differing) | **32.1%** (13,498 / (28,535 + 13,498)) | 29.8% |
+| … pairs where STAR3D aligns ≥ 90% of the molecule | 22.8% (347 pairs) | 24.5% (382 pairs) |
+| … pairs where STAR3D aligns < 90% | 71.2% (82 pairs) | 65.3% (52 pairs) |
+| Canonical base pairs kept at a disagreement, Rfam / STAR3D (FR3D) | 54.4% / 38.7% | 42.0% / 53.9% |
+| Noncanonical base pairs kept at a disagreement, Rfam / STAR3D (FR3D) | 19.1% / 21.9% | 12.7% / 26.7% |
+| Residues whose STAR3D partner is closer in both superpositions | 5,548 (326 pairs) | 6,218 (349 pairs) |
+
+*Consistent*: a correspondence made by both methods; *differing*: made by one method only (its residues are matched
+elsewhere, or left unaligned, by the other). Pairs without a STAR3D alignment are not counted as disagreement.
+Disagreement is concentrated in pairs where STAR3D aligns only part of the molecule, in the 15 SAM-I riboswitch pairs
+(very probably engineered variants that Rfam imported as seed sequences; under review) and in pairs with the two
+mitochondrial tRNAs. Without SAM-I and the mitochondrial tRNA pairs the default rate is 25.1%.
+
+**Correction example** (browser, "Correction example"): 5S rRNA helix V of *M. tuberculosis* (9J1M B) and
+*M. smegmatis* (9N5T B). A realignment of seed row X55251.1/3-116 derived from STAR3D agrees with STAR3D at 9 of 9
+residues (Rfam 0), keeps the 4 helix V base pairs of 9J1M (Rfam 0), leaves the fit to Rfam's consensus structure
+unchanged, and gives the row the residue/gap pattern of 6 other seed rows (the current pattern is unique to this row).
+
+## Verification
+- The whole pipeline was rerun from scratch on 2 Dec 2026 without reusing earlier files (staging, STAR3D preprocessing
+  and alignment of every pair with both parameter sets, FR3D, every analysis); every result was reproduced
+  ([`outputs_realign/FRESH_RUN_20261202.md`](outputs_realign/FRESH_RUN_20261202.md)).
+- The browser build (`scripts/realign/r10_results_browser.py`) stops unless, for every pair of both parameter sets,
+  the status agrees with the STAR3D run record, the counts recomputed from the two alignments equal the analysis
+  outputs, the C1′ distances agree, and the RMSD recomputed from the superposed coordinates equals the RMSD STAR3D
+  reports (STAR3D superposes residue centroids of C3′, C4′, C5′, O3′, O5′ and P).
+
+## Reproduce version 2
 ```bash
-python3 scripts/verify.py        # checksums + independent recount; standard library only
+./setup.sh                                          # environment and pinned sources (see docs/REPRODUCE.md)
+.venv/bin/python scripts/realign/r2a_review_new.py  # Step 2: regions not reviewed in version 1, IUPAC matches
+.venv/bin/python scripts/realign/r2b_select.py      # Steps 2-5: eligibility and pairs
+.venv/bin/python scripts/realign/r2c_stage.py       # Step 6: STAR3D input files
+.venv/bin/python scripts/realign/r2d_funnel.py      # funnel counts
+.venv/bin/python scripts/realign/r3_jobs.py <run>   # Step 7: STAR3D job list and runner inputs
+# STAR3D (Java 8): copy outputs_realign/r3/returned/star3d_runner.py into outputs_realign/r3/upload/<run>/, run there
+#   python3 star3d_runner.py <STAR3D_source> <workers>   (default parameters; one fresh STAR3D home per job)
+# then copy its aln/star/ to outputs_realign/r3/aln/ and pre/<id>/ to outputs_realign/r3/returned/pre/
+.venv/bin/python scripts/realign/r5_fr3d.py         # FR3D base pairs
+.venv/bin/python scripts/realign/r4_analysis.py && .venv/bin/python scripts/realign/r4b_metrics.py   # Step 8
+.venv/bin/python outputs_realign/min_stack_2/recompute.py   # supplement: minimum stack size 2
+.venv/bin/python scripts/realign/r6_figures.py && .venv/bin/python scripts/realign/r6d_methods_figure_a4.py
+.venv/bin/python scripts/realign/r9_disagreement_change.py  # comparison with version 1
+.venv/bin/python scripts/realign/r7_results_site.py && .venv/bin/python methodology_site/build_site.py
+.venv/bin/python scripts/realign/r10_results_browser.py     # results browser (outputs_realign/results_browser)
 ```
-**Interactive browser:** <https://rakib-hasan-rahad.github.io/RNA-3D-Structure-Guided-Refinement-of-Rfam-Alignments/> (all 570 pairs, 3D superpositions, the structural evidence page and the SQLite database; deployed from the v1.2.0 release archive by [`.github/workflows/pages.yml`](.github/workflows/pages.yml)).
+`REALIGN_FRESH=1` makes staging, the job list, the comparison and FR3D ignore every earlier file. STAR3D alignments,
+superpositions, MC-Annotate files and run records of both parameter sets, the staged inputs and the results browser are
+in the [v2.0.0 release](https://github.com/Rakib-Hasan-Rahad/RNA-3D-Structure-Guided-Refinement-of-Rfam-Alignments/releases/tag/v2.0.0).
 
-See [`docs/REPRODUCE.md`](docs/REPRODUCE.md) for the release archives, the interactive browser and full reruns.
-
-## Repository map
+## Repository map (version 2 additions)
 | Path | Contents |
 |---|---|
-| `docs/` | [Methods](docs/METHODS.md), [decisions and justifications](docs/DECISIONS.md), [limitations](docs/LIMITATIONS.md), [data dictionary](docs/DATA_DICTIONARY.md), [reproduce](docs/REPRODUCE.md), `results.json` |
-| `scripts/` | Pipeline: `step1_inventory.py`, `step2/` (structures and verification), `step3/` (STAR3D), `step4/` (comparison, statistics), `step5/` (evidence, database, browser), `step6/` (origin reconciliation, FR3D, interaction preservation, regions, correction case, figures), `verify.py` |
-| `config.yaml` | Pinned sources (URLs + sha256) and fixed policies |
-| `outputs/01_inventory/` | Rfam 15.1 seed inventory |
-| `outputs/02_structure_preparation/` | Step 2 policy and revisions, closure record, frozen snapshots `step2_final` and `step2_r8` (structures, chain review, pairs, residue crosswalk, staged STAR3D inputs, sha256 manifest) |
-| `outputs/03_star3d/` | STAR3D job list, run provenance, checksums (raw runs in the release archive) |
-| `outputs/reconciliation/` | Record that `step2_r8` keeps all 535 pairs of `step2_final` unchanged and adds 35 |
-| `outputs/04_comparison/` | Residue-level comparison, pair scores, regions, diagnostics, motif context, overall metric, statistics, audit |
-| `outputs/05_results/` | Per-pair records, summary report (browser and database in the release archive); s52/s53 tables kept for provenance, superseded by step 6 |
-| `outputs/06_audit/` | Origin-check reconciliation, FR3D annotations, interaction preservation by family, region support, claim–evidence table, proposed RF00001 Stockholm patch, figures |
-| `outputs/verification_archive/` | Checksum list of the archived verification evidence and STAR3D run outputs (files in the release archive) |
-| `cache/` | Evidence behind each decision: NCBI origin evidence, exact local genome-search cross-checks, BGSU loops, Rfam motif hits, CCD |
-| `logs/` | Source manifest, environment record, Step 2 run logs |
-| `tests/` | 35 unit tests |
-| `env/` | Docker image definition for STAR3D (Ubuntu 22.04, OpenJDK 8) |
+| `PLAN.md` | Methods of version 2, status, headline numbers, revision history |
+| `docs/DECISIONS_v2.md` | Decisions of version 2 and their reasons; open questions |
+| `reports/why_disagreement_increased.md` | Why the rate differs from version 1, with examples |
+| `scripts/realign/` | Pipeline of version 2 (r2a–r2d selection and staging, r3 jobs, r4 comparison, r5 FR3D, r6 figures, r7 site data, r9 comparison with version 1, r10 results browser) |
+| `methodology_site/` | Methodology website (every step: rules, examples, input/output files, scripts); `python3 methodology_site/serve.py` |
+| `site_v1_reference/` | Version-1 Step 2 stage tables read by the version-2 selection |
+| `outputs_realign/r2/` | Reviewed regions, eligibility, pairs, staged-file list, funnel |
+| `outputs_realign/r3/` | STAR3D job list and run records (alignments in the release) |
+| `outputs_realign/r4/`, `r5/`, `r6/`, `r9/` | Comparison tables and metrics, FR3D annotations, figures, comparison with version 1 |
+| `outputs_realign/min_stack_2/` | Supplement with minimum stack size 2: results, figures, comparison with the defaults, run records |
+| `reference_checks/` | Checks of STAR3D inputs and of cropping (README in each folder; large data in the release) |
+| Version 1 | `docs/` (methods, decisions, limitations of version 1), `scripts/step*`, `outputs/`, `cache/`, `tests/`, `env/` |
 
 ## Data sources and versions
-Rfam 15.1 (seed alignments, PDB mapping, motif matches) · RCSB PDB mmCIF files (revision recorded per entry) ·
-NCBI taxonomy (snapshot 2026-11-13) and NCBI sequence records · STAR3D v1.2 with its bundled MC-Annotate · FR3D (fr3d-python, commit 288f98c) ·
-BGSU RNA 3D Hub loops and RNA 3D Motif Atlas 4.16. Checksums are in `config.yaml`, `logs/sources_manifest.tsv` and the
-snapshot manifest.
+Rfam 15.1 seed alignments · wwPDB `pdb_seqres` (snapshot 7 Nov 2026) and RCSB PDB mmCIF files · NCBI taxonomy ·
+STAR3D v1.2 with its bundled MC-Annotate · FR3D (fr3d-python, commit 288f98c). Checksums are in `config.yaml` and
+`logs/sources_manifest.tsv`.
 
 ## Citation
 See [`CITATION.cff`](CITATION.cff). Manuscript in preparation (ICCABS 2027).

@@ -1,0 +1,11 @@
+kind	candidate_id	family	pdb_id	auth_chain	screening_status	matching_rows	mmcif_occurrences	seqres_equals_mmcif_parent	reproduced
+mapping_only_match	RF00025__7UY5_B__1-159	RF00025	7UY5	B	exact_unique	URS0000402983_5911/1-159	"{""URS0000402983_5911/1-159"": [1]}"	True	True
+mapping_only_match	RF00075__7ELD_B__18-118	RF00075	7ELD	B	exact_unique	AB016875.1/40211-40311	"{""AB016875.1/40211-40311"": [18]}"	True	True
+mapping_only_match	RF00177__7MSZ_a__4-1535	RF00177	7MSZ	a	exact_unique	AEZG01000028.1/4341-5872	"{""AEZG01000028.1/4341-5872"": [4]}"	True	True
+mapping_only_match	RF00174__8SA4_B__1-210	RF00174	8SA4	B	resolved_by_row_organism	URS000080E34D_119072/1-210;URS000080E34D_408172/1-187	"{""URS000080E34D_119072/1-210"": [1], ""URS000080E34D_408172/1-187"": [1]}"	True	True
+ambiguous	RF01854__4UE4_A__136-188	RF01854	4UE4	A	ambiguous_rows	CP000560.1/27594-27646;CP000813.1/551215-551244;U15684.1/154-183	"{""CP000560.1/27594-27646"": [136], ""CP000813.1/551215-551244"": [145], ""U15684.1/154-183"": [145]}"	True	True
+mapping_only_match	RF03054__8Q6N_A__2-46	RF03054	8Q6N	A	exact_unique	URS00023119C1_137716/1-45	"{""URS00023119C1_137716/1-45"": [2]}"	True	True
+mapping_only_match	RF00618__8Y6O_J__3-129	RF00618	8Y6O	J	exact_unique	U62822.1/2-128	"{""U62822.1/2-128"": [3]}"	True	True
+mapping_only_match	RF00024__8OUE_B__1-451	RF00024	8OUE	B	exact_unique	U85256.1/1-451	"{""U85256.1/1-451"": [1]}"	True	True
+ambiguous	RF00002__5JUT_C__2-155	RF00002	5JUT	C	ambiguous_rows	AB011808.1/289-442;AJ229062.1/241-389	"{""AB011808.1/289-442"": [2], ""AJ229062.1/241-389"": [2]}"	True	True
+rejected_no_exact_match	RF00005__8VTV_1y	RF00005	8VTV	1y	no_exact_seed_match				True

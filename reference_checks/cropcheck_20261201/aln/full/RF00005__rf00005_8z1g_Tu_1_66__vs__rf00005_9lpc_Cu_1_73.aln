@@ -1,0 +1,63 @@
+#STAR3d alignment for ff00005_8z1g_tu_1_66_T and ff00005_9lpc_cu_1_73_C (2026/12/01 06:36:26)
+############
+#Parameters#
+############
+#RMSD cutoff: 4.0A
+#Minimum stack size: 3
+#Gap open penalty: -5.0
+#Gap extension penalty: -2.0
+#Match score: 3.0
+#Mismatch score: 0.0
+#########
+#Results#
+#########
+#Aligned nucleotide: 47
+#Alignment RMSD: 3.78A
+#Nucleotide mapping:
+T:1<->C:1
+T:2<->C:2
+T:3<->C:3
+T:4<->C:4
+T:5<->C:5
+T:6<->C:6
+T:7<->C:7
+T:8<->C:8
+T:9<->C:9
+T:10<->C:10
+T:11<->C:11
+T:12<->C:12
+T:13<->C:15
+T:14<->C:16
+T:15<->C:18
+T:16<->C:19
+T:17<->C:20
+T:18<->C:21
+T:19<->C:22
+T:20<->C:23
+T:23<->C:28
+T:24<->C:29
+T:27<->C:30
+T:28<->C:31
+T:29<->C:32
+T:34<->C:41
+T:35<->C:42
+T:36<->C:43
+T:41<->C:47
+T:42<->C:48
+T:43<->C:49
+T:44<->C:50
+T:45<->C:51
+T:46<->C:52
+T:54<->C:61
+T:55<->C:62
+T:56<->C:63
+T:57<->C:64
+T:58<->C:65
+T:59<->C:66
+T:60<->C:67
+T:61<->C:68
+T:62<->C:69
+T:63<->C:70
+T:64<->C:71
+T:65<->C:72
+T:66<->C:73

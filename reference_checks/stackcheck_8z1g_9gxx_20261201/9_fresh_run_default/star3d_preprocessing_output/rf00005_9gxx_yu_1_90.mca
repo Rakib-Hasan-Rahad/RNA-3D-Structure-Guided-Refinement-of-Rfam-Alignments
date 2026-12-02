@@ -1,0 +1,212 @@
+Residue conformations -------------------------------------------
+Y1 : G C3p_endo anti
+Y2 : G C3p_endo anti
+Y3 : U C3p_endo anti
+Y4 : G C3p_endo anti
+Y5 : A C3p_endo anti
+Y6 : G C3p_endo anti
+Y7 : G C1p_exo anti
+Y8 : 4SU
+Y9 : G C2p_endo anti
+Y10 : G C3p_endo anti
+Y11 : C C3p_endo anti
+Y12 : C C4p_exo anti
+Y13 : G C2p_exo anti
+Y14 : A C2p_exo anti
+Y15 : G C3p_endo anti
+Y16 : A C3p_exo syn
+Y18 : G C2p_endo anti
+Y19 : G C2p_endo anti
+Y20 : C C4p_exo anti
+Y20.A : H2U
+Y20.B : G C2p_endo anti
+Y21 : A C3p_endo anti
+Y22 : A C3p_endo anti
+Y23 : G C3p_endo anti
+Y24 : G C3p_endo anti
+Y25 : C C3p_endo anti
+Y26 : G C3p_endo anti
+Y27 : C C3p_endo anti
+Y28 : U C3p_endo anti
+Y29 : C C3p_endo anti
+Y30 : C C3p_endo anti
+Y31 : C C3p_endo anti
+Y32 : RSP
+Y33 : U C3p_endo anti
+Y34 : G C3p_endo anti
+Y35 : C C3p_endo anti
+Y36 : U C2p_exo anti
+Y37 : T6A
+Y38 : A C3p_endo anti
+Y39 : G C3p_endo anti
+Y40 : G C3p_endo anti
+Y41 : G C3p_endo anti
+Y42 : A C3p_endo anti
+Y43 : G C3p_endo anti
+Y44 : U C3p_endo anti
+Y45 : A C3p_endo anti
+Y46 : U C3p_endo anti
+Y47 : G C2p_exo anti
+Y47.A : C C3p_endo anti
+Y47.B : G C3p_endo anti
+Y47.C : G C3p_endo anti
+Y47.D : U C3p_endo anti
+Y47.E : C C3p_endo anti
+Y47.F : A C3p_endo anti
+Y47.G : A C3p_endo anti
+Y47.H : A C3p_endo anti
+Y47.I : A C2p_exo anti
+Y47.J : G C4p_exo anti
+Y47.K : C C3p_endo anti
+Y47.L : U C3p_endo anti
+Y47.M : G C3p_endo anti
+Y47.N : C C3p_endo anti
+Y47.O : A C3p_endo anti
+Y47.P : U C3p_endo anti
+Y48 : C C3p_exo anti
+Y49 : C C3p_endo anti
+Y50 : G C3p_endo anti
+Y51 : G C3p_endo anti
+Y52 : G C3p_endo anti
+Y53 : G C3p_endo anti
+Y54 : 5MU
+Y55 : PSU
+Y56 : C C3p_endo anti
+Y57 : G C3p_endo anti
+Y58 : A C2p_endo syn
+Y59 : A C3p_endo anti
+Y60 : U C1p_exo syn
+Y61 : C C3p_endo anti
+Y62 : C C3p_endo anti
+Y63 : C C3p_endo anti
+Y64 : C C3p_endo anti
+Y65 : G C3p_endo anti
+Y66 : C C3p_endo anti
+Y67 : C C3p_endo anti
+Y68 : U C3p_endo anti
+Y69 : C C2p_exo anti
+Y70 : A C3p_endo anti
+Y71 : C C4p_exo anti
+Y72 : C C3p_endo anti
+Y73 : G C3p_endo anti
+Adjacent stackings ----------------------------------------------
+Y1-Y2 : adjacent_5p upward 
+Y2-Y3 : adjacent_5p upward 
+Y4-Y5 : adjacent_5p upward 
+Y5-Y6 : adjacent_5p upward 
+Y6-Y7 : adjacent_5p upward 
+Y10-Y11 : adjacent_5p upward 
+Y12-Y13 : adjacent_5p upward 
+Y14-Y15 : adjacent_5p upward 
+Y22-Y23 : adjacent_5p upward 
+Y23-Y24 : adjacent_5p upward 
+Y24-Y25 : adjacent_5p upward 
+Y25-Y26 : adjacent_5p upward 
+Y26-Y27 : adjacent_5p upward 
+Y27-Y28 : adjacent_5p upward 
+Y28-Y29 : adjacent_5p upward 
+Y29-Y30 : adjacent_5p upward 
+Y30-Y31 : adjacent_5p upward 
+Y34-Y35 : adjacent_5p upward 
+Y35-Y36 : adjacent_5p upward 
+Y38-Y39 : adjacent_5p upward 
+Y39-Y40 : adjacent_5p upward 
+Y40-Y41 : adjacent_5p upward 
+Y41-Y42 : adjacent_5p upward 
+Y42-Y43 : adjacent_5p upward 
+Y43-Y44 : adjacent_5p upward 
+Y45-Y46 : adjacent_5p upward 
+Y46-Y47 : adjacent_5p upward 
+Y47-Y47.A : adjacent_5p upward 
+Y47.B-Y47.C : adjacent_5p upward 
+Y47.C-Y47.D : adjacent_5p upward 
+Y47.D-Y47.E : adjacent_5p upward 
+Y47.F-Y47.G : adjacent_5p upward pairing 
+Y47.G-Y47.H : adjacent_5p upward 
+Y47.H-Y47.I : adjacent_5p upward 
+Y47.J-Y47.K : adjacent_5p upward 
+Y47.K-Y47.L : adjacent_5p upward 
+Y47.M-Y47.N : adjacent_5p upward 
+Y47.O-Y47.P : adjacent_5p upward 
+Y49-Y50 : adjacent_5p upward 
+Y50-Y51 : adjacent_5p upward 
+Y51-Y52 : adjacent_5p upward 
+Y52-Y53 : adjacent_5p upward 
+Y56-Y57 : adjacent_5p upward 
+Y59-Y60 : adjacent_5p inward 
+Y61-Y62 : adjacent_5p upward 
+Y62-Y63 : adjacent_5p upward 
+Y63-Y64 : adjacent_5p upward 
+Y64-Y65 : adjacent_5p upward 
+Y65-Y66 : adjacent_5p upward 
+Y66-Y67 : adjacent_5p upward 
+Y68-Y69 : adjacent_5p upward 
+Y70-Y71 : adjacent_5p upward 
+Y71-Y72 : adjacent_5p upward 
+Y72-Y73 : adjacent_5p upward 
+Non-Adjacent stackings ------------------------------------------
+Y1-Y73 : outward 
+Y4-Y70 : outward 
+Y7-Y49 : upward 
+Y9-Y21 : downward 
+Y14-Y22 : outward 
+Y15-Y59 : upward 
+Y16-Y20 : inward 
+Y18-Y57 : inward pairing 
+Y18-Y58 : outward 
+Y19-Y57 : outward 
+Y20.B-Y45 : upward 
+Y21-Y48 : outward 
+Y47-Y47.O : outward 
+Y47.B-Y47.M : outward 
+Y50-Y65 : outward 
+Y58-Y61 : upward pairing 
+Number of stackings = 70
+Number of adjacent stackings = 54
+Number of non adjacent stackings = 16
+Base-pairs ------------------------------------------------------
+Y1-Y72 : G-C Ww/Ww pairing antiparallel cis XIX 
+Y2-Y71 : G-C Ww/Ww pairing antiparallel cis XIX 
+Y3-Y70 : U-A Ww/Ww pairing antiparallel cis XX 
+Y4-Y69 : G-C Ww/Ww pairing antiparallel cis XIX 
+Y5-Y68 : A-U Ww/Ww pairing antiparallel cis XX 
+Y6-Y67 : G-C Ww/Ww pairing antiparallel cis XIX 
+Y7-Y66 : G-C Ww/Ww pairing antiparallel cis XIX 
+Y9-Y11 : G-C O2'/Bh pairing 
+Y9-Y13 : G-G Hh/Ww pairing antiparallel trans VII 
+Y9-Y22 : G-A Ww/O2P Bs/O2P pairing 
+Y10-Y25 : G-C Ww/Ww pairing antiparallel cis XIX 
+Y11-Y24 : C-G Ww/Ww pairing antiparallel cis XIX 
+Y12-Y23 : C-G Ww/Ww pairing antiparallel cis XIX 
+Y13-Y22 : G-A Ss/Hh O2'/Bh pairing antiparallel trans XI 
+Y14-Y21 : A-A Wh/Ss Ww/O2' pairing antiparallel trans one_hbond 40 
+Y15-Y48 : G-C Ww/Ww pairing parallel trans XXII 
+Y18-Y57 : G-G O2'/Ww O2'/Bs inward pairing 
+Y19-Y20 : G-C O2P/Bh adjacent_5p pairing 
+Y19-Y56 : G-C Ww/Ww pairing antiparallel cis XIX 
+Y26-Y44 : G-U Ww/Ws pairing antiparallel cis XXVIII 
+Y27-Y43 : C-G Ww/Ww pairing antiparallel cis XIX 
+Y28-Y42 : U-A Ww/Ww pairing antiparallel cis XX 
+Y29-Y41 : C-G Ww/Ww pairing antiparallel cis XIX 
+Y30-Y40 : C-G Ww/Ww pairing antiparallel cis XIX 
+Y31-Y39 : C-G Ww/Ww pairing antiparallel cis XIX 
+Y33-Y35 : U-C Hh/O2P Ww/O2P pairing 
+Y45-Y47.P : A-U Ww/Ww pairing antiparallel cis XX 
+Y46-Y47.O : U-A Ww/Ww pairing antiparallel cis XX 
+Y47-Y47.N : G-C Ww/Ww pairing antiparallel cis XIX 
+Y47.A-Y47.M : C-G Ww/Ww pairing antiparallel cis XIX 
+Y47.B-Y47.L : G-U Ww/Ws pairing antiparallel cis XXVIII 
+Y47.C-Y47.K : G-C Ww/Ww pairing antiparallel cis XIX 
+Y47.D-Y47.J : U-G Ws/Ww pairing antiparallel cis XXVIII 
+Y47.E-Y47.G : C-A Hh/O2P pairing 
+Y47.E-Y47.H : C-A O2'/Bh Ww/O2P pairing 
+Y47.E-Y47.I : C-A Ss/Hw O2'/Bh pairing antiparallel trans one_hbond 77 
+Y47.F-Y47.G : A-A O2P/Bh O2P/Hh adjacent_5p upward pairing 
+Y47.F-Y47.H : A-A O2P/Bh pairing 
+Y49-Y65 : C-G Ww/Ww pairing antiparallel cis XIX 
+Y50-Y64 : G-C Ww/Ww pairing antiparallel cis XIX 
+Y51-Y63 : G-C Ww/Ww pairing antiparallel cis XIX 
+Y52-Y62 : G-C Ww/Ww pairing antiparallel cis XIX 
+Y53-Y61 : G-C Ww/Ww pairing antiparallel cis XIX 
+Y58-Y61 : A-C O2'/Bh upward pairing 
+Y60-Y61 : U-C O2P/Bh adjacent_5p pairing 

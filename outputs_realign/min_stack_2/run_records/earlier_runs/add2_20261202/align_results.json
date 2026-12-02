@@ -1,0 +1,50 @@
+[
+{
+"mode": "s2",
+"pair_id": "RF00002__rf00002_4v8m_BuCu_1_169__vs__rf00002_8ccs_CuCu_2_155",
+"rc": 0,
+"elapsed": 0.49,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "s2",
+"pair_id": "RF00002__rf00002_6xu8_Au8d_1_123__vs__rf00002_8ccs_CuCu_2_155",
+"rc": 0,
+"elapsed": 0.48,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "s2",
+"pair_id": "RF00002__rf00002_8ccs_CuCu_2_155__vs__rf00002_8ip8_SuBu_2_157",
+"rc": 0,
+"elapsed": 0.47,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "s2",
+"pair_id": "RF00002__rf00002_8ccs_CuCu_2_155__vs__rf00002_8yoo_Lu8d_2_154",
+"rc": 0,
+"elapsed": 0.5,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "s2",
+"pair_id": "RF00023__rf00023_5zey_Au_1_369__vs__rf00023_6q9a_4d_1_363",
+"rc": 0,
+"elapsed": 2.01,
+"has_aln": true,
+"no_similar_stacks": false
+},
+{
+"mode": "s2",
+"pair_id": "RF00023__rf00023_6q9a_4d_1_363__vs__rf00023_3iyq_Au_1_349",
+"rc": 0,
+"elapsed": 1.36,
+"has_aln": true,
+"no_similar_stacks": false
+}
+]

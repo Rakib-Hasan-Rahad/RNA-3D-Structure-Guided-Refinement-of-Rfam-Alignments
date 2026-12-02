@@ -1,0 +1,52 @@
+#STAR3d alignment for rf00005_7aqc_tu_1_73_T and rf00005_7pd3_bu_1_69_B (2026/12/01 06:35:30)
+############
+#Parameters#
+############
+#RMSD cutoff: 4.0A
+#Minimum stack size: 3
+#Gap open penalty: -5.0
+#Gap extension penalty: -2.0
+#Match score: 3.0
+#Mismatch score: 0.0
+#########
+#Results#
+#########
+#Aligned nucleotide: 36
+#Alignment RMSD: 3.90A
+#Nucleotide mapping:
+T:1<->B:1602
+T:2<->B:1603
+T:3<->B:1604
+T:4<->B:1605
+T:5<->B:1606
+T:6<->B:1607
+T:7<->B:1608
+T:8<->B:1609
+T:9<->B:1610
+T:10<->B:1611
+T:11<->B:1612
+T:12<->B:1613
+T:13<->B:1614
+T:14<->B:1615
+T:24<->B:1622
+T:25<->B:1623
+T:26<->B:1624
+T:50<->B:1648
+T:51<->B:1649
+T:52<->B:1650
+T:53<->B:1651
+T:54<->B:1652
+T:59<->B:1657
+T:60<->B:1658
+T:61<->B:1659
+T:63<->B:1660
+T:64<->B:1661
+T:65<->B:1662
+T:66<->B:1663
+T:67<->B:1664
+T:68<->B:1665
+T:69<->B:1666
+T:70<->B:1667
+T:71<->B:1668
+T:72<->B:1669
+T:73<->B:1670

@@ -1,0 +1,48 @@
+#STAR3d alignment for rf00169_1lng_bu_55_87_B and rf00169_2xxa_fu_4_103_F (2026/12/01 06:36:28)
+############
+#Parameters#
+############
+#RMSD cutoff: 4.0A
+#Minimum stack size: 3
+#Gap open penalty: -5.0
+#Gap extension penalty: -2.0
+#Match score: 3.0
+#Mismatch score: 0.0
+#########
+#Results#
+#########
+#Aligned nucleotide: 32
+#Alignment RMSD: 3.76A
+#Nucleotide mapping:
+B:194<->F:25
+B:195<->F:26
+B:196<->F:27
+B:197<->F:28
+B:198<->F:29
+B:199<->F:30
+B:200<->F:31
+B:201<->F:32
+B:202<->F:33
+B:203<->F:35
+B:204<->F:36
+B:205<->F:37
+B:206<->F:38
+B:207<->F:39
+B:208<->F:40
+B:209<->F:41
+B:210<->F:42
+B:211<->F:57
+B:212<->F:58
+B:213<->F:59
+B:214<->F:60
+B:215<->F:61
+B:216<->F:62
+B:218<->F:63
+B:219<->F:64
+B:220<->F:65
+B:221<->F:66
+B:222<->F:67
+B:223<->F:68
+B:224<->F:69
+B:225<->F:70
+B:226<->F:71

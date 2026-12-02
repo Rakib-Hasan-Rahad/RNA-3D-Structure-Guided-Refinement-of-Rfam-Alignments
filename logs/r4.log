@@ -1,0 +1,29 @@
+{
+ "pairs": 450,
+ "pairs_aligned": 422,
+ "families": 9,
+ "rfam_matchings": 35534,
+ "star3d_matchings": 33104,
+ "consistent": 27824,
+ "rfam_only": 7710,
+ "star3d_only": 5280,
+ "union": 40814,
+ "disagreement_rate": 0.3183,
+ "rfam_matchings_not_in_star3d": 0.217,
+ "inconsistent_categories": {
+  "conflict_B": 1834,
+  "conflict_A": 1376,
+  "conflict_AB": 7632,
+  "unmatched_other": 2148
+ },
+ "geometry": {
+  "STAR3D": 6908,
+  "Rfam": 2328,
+  "tie": 1
+ },
+ "geometry_consensus_frame": {
+  "STAR3D": 5585,
+  "Rfam": 2785,
+  "no_coordinates": 867
+ }
+}

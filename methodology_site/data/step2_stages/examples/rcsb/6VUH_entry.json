@@ -1,0 +1,309 @@
+{
+ "note": "RCSB GraphQL entry record for 6VUH, extracted from the cached batch response used by s02",
+ "entries": [
+  {
+   "rcsb_id": "6VUH",
+   "struct": {
+    "title": "APO PreQ1 riboswitch aptamer grown in Mn2+"
+   },
+   "exptl": [
+    {
+     "method": "X-RAY DIFFRACTION"
+    }
+   ],
+   "rcsb_entry_info": {
+    "resolution_combined": [
+     1.999
+    ],
+    "deposited_model_count": 1
+   },
+   "rcsb_accession_info": {
+    "deposit_date": "2020-02-15T00:00:00Z",
+    "initial_release_date": "2020-06-24T00:00:00Z",
+    "revision_date": "2023-10-11T00:00:00Z",
+    "major_revision": 1,
+    "minor_revision": 4
+   },
+   "polymer_entities": [
+    {
+     "rcsb_id": "6VUH_1",
+     "entity_poly": {
+      "type": "polyribonucleotide",
+      "pdbx_seq_one_letter_code_can": "CUGGGUCGCAGUAACCCCAGUUAACAAAACAAG"
+     },
+     "rcsb_polymer_entity": {
+      "pdbx_description": "PREQ1 RIBOSWITCH",
+      "pdbx_mutation": null,
+      "details": null,
+      "src_method": "syn"
+     },
+     "rcsb_entity_source_organism": [
+      {
+       "ncbi_taxonomy_id": 119072,
+       "ncbi_scientific_name": "Caldanaerobacter subterraneus subsp. tengcongensis",
+       "source_type": "synthetic",
+       "provenance_source": "Primary Data"
+      }
+     ],
+     "rcsb_polymer_entity_container_identifiers": {
+      "entity_id": "1",
+      "asym_ids": [
+       "A"
+      ],
+      "auth_asym_ids": [
+       "A"
+      ]
+     },
+     "polymer_entity_instances": [
+      {
+       "rcsb_polymer_entity_instance_container_identifiers": {
+        "asym_id": "A",
+        "auth_asym_id": "A"
+       },
+       "rcsb_polymer_instance_feature": [
+        {
+         "type": "BINDING_SITE",
+         "feature_positions": [
+          {
+           "beg_seq_id": 5,
+           "end_seq_id": null
+          }
+         ]
+        },
+        {
+         "type": "BINDING_SITE",
+         "feature_positions": [
+          {
+           "beg_seq_id": 8,
+           "end_seq_id": null
+          }
+         ]
+        },
+        {
+         "type": "BINDING_SITE",
+         "feature_positions": [
+          {
+           "beg_seq_id": 9,
+           "end_seq_id": null
+          },
+          {
+           "beg_seq_id": 32,
+           "end_seq_id": null
+          },
+          {
+           "beg_seq_id": 33,
+           "end_seq_id": null
+          }
+         ]
+        },
+        {
+         "type": "BINDING_SITE",
+         "feature_positions": [
+          {
+           "beg_seq_id": 13,
+           "end_seq_id": null
+          },
+          {
+           "beg_seq_id": 14,
+           "end_seq_id": null
+          }
+         ]
+        },
+        {
+         "type": "BINDING_SITE",
+         "feature_positions": [
+          {
+           "beg_seq_id": 23,
+           "end_seq_id": null
+          }
+         ]
+        },
+        {
+         "type": "LIGAND_INTERACTION",
+         "feature_positions": [
+          {
+           "beg_seq_id": 5,
+           "end_seq_id": null
+          }
+         ]
+        },
+        {
+         "type": "LIGAND_METAL_COORDINATION_LINKAGE",
+         "feature_positions": [
+          {
+           "beg_seq_id": 5,
+           "end_seq_id": null
+          }
+         ]
+        },
+        {
+         "type": "LIGAND_INTERACTION",
+         "feature_positions": [
+          {
+           "beg_seq_id": 8,
+           "end_seq_id": null
+          }
+         ]
+        },
+        {
+         "type": "LIGAND_METAL_COORDINATION_LINKAGE",
+         "feature_positions": [
+          {
+           "beg_seq_id": 8,
+           "end_seq_id": null
+          }
+         ]
+        },
+        {
+         "type": "LIGAND_INTERACTION",
+         "feature_positions": [
+          {
+           "beg_seq_id": 33,
+           "end_seq_id": null
+          },
+          {
+           "beg_seq_id": 32,
+           "end_seq_id": null
+          }
+         ]
+        },
+        {
+         "type": "LIGAND_METAL_COORDINATION_LINKAGE",
+         "feature_positions": [
+          {
+           "beg_seq_id": 33,
+           "end_seq_id": null
+          },
+          {
+           "beg_seq_id": 32,
+           "end_seq_id": null
+          }
+         ]
+        },
+        {
+         "type": "LIGAND_INTERACTION",
+         "feature_positions": [
+          {
+           "beg_seq_id": 14,
+           "end_seq_id": null
+          },
+          {
+           "beg_seq_id": 13,
+           "end_seq_id": null
+          },
+          {
+           "beg_seq_id": 4,
+           "end_seq_id": null
+          }
+         ]
+        },
+        {
+         "type": "LIGAND_INTERACTION",
+         "feature_positions": [
+          {
+           "beg_seq_id": 23,
+           "end_seq_id": null
+          },
+          {
+           "beg_seq_id": 22,
+           "end_seq_id": null
+          }
+         ]
+        },
+        {
+         "type": "LIGAND_METAL_COORDINATION_LINKAGE",
+         "feature_positions": [
+          {
+           "beg_seq_id": 23,
+           "end_seq_id": null
+          }
+         ]
+        },
+        {
+         "type": "LIGAND_INTERACTION",
+         "feature_positions": [
+          {
+           "beg_seq_id": 19,
+           "end_seq_id": null
+          },
+          {
+           "beg_seq_id": 1,
+           "end_seq_id": null
+          },
+          {
+           "beg_seq_id": 20,
+           "end_seq_id": null
+          }
+         ]
+        },
+        {
+         "type": "RSCC",
+         "feature_positions": [
+          {
+           "beg_seq_id": 1,
+           "end_seq_id": null
+          }
+         ]
+        },
+        {
+         "type": "RSR",
+         "feature_positions": [
+          {
+           "beg_seq_id": 1,
+           "end_seq_id": null
+          }
+         ]
+        },
+        {
+         "type": "RSRZ",
+         "feature_positions": [
+          {
+           "beg_seq_id": 1,
+           "end_seq_id": null
+          }
+         ]
+        },
+        {
+         "type": "NATOMS_EDS",
+         "feature_positions": [
+          {
+           "beg_seq_id": 1,
+           "end_seq_id": null
+          }
+         ]
+        },
+        {
+         "type": "OWAB",
+         "feature_positions": [
+          {
+           "beg_seq_id": 1,
+           "end_seq_id": null
+          }
+         ]
+        },
+        {
+         "type": "AVERAGE_OCCUPANCY",
+         "feature_positions": [
+          {
+           "beg_seq_id": 1,
+           "end_seq_id": null
+          }
+         ]
+        },
+        {
+         "type": "ASA",
+         "feature_positions": [
+          {
+           "beg_seq_id": 1,
+           "end_seq_id": 33
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

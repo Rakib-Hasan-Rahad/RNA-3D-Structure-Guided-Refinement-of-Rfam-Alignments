@@ -1,0 +1,35 @@
+STAR3D v1.2 rerun of 8Z1G T vs 9GXX Y on the identical inputs (same staged PDB files and MC-Annotate files; checksums verified).
+Only the minimum stack size differs.
+
+-s 3: Minimum stack size: 3; Aligned nucleotide: 25; Alignment RMSD: 2.91A; identical to Rfam: 0 of 25 (Rfam matchings: 64)
+-s 2: Minimum stack size: 2; Aligned nucleotide: 64; Alignment RMSD: 2.73A; identical to Rfam: 37 of 64 (Rfam matchings: 64)
+-s 3 output is identical to the original run (4_star3d/*.aln), apart from the date line.
+
+Residues placed differently by Rfam and by STAR3D at -s 2 (author numbering):
+  8Z1G T   9 (loop/junction ) Rfam -> 9GXX Y    9   STAR3D ->   10
+  8Z1G T  10 (D stem        ) Rfam -> 9GXX Y   10   STAR3D ->   11
+  8Z1G T  11 (D stem        ) Rfam -> 9GXX Y   11   STAR3D ->   12
+  8Z1G T  12 (D stem        ) Rfam -> 9GXX Y   12   STAR3D ->   13
+  8Z1G T  13 (D stem        ) Rfam -> 9GXX Y   13   STAR3D ->   14
+  8Z1G T  14 (loop/junction ) Rfam -> 9GXX Y   14   STAR3D ->   15
+  8Z1G T  15 (loop/junction ) Rfam -> 9GXX Y   15   STAR3D ->   16
+  8Z1G T  16 (loop/junction ) Rfam -> 9GXX Y   16   STAR3D ->  20A
+  8Z1G T  17 (loop/junction ) Rfam -> 9GXX Y   21   STAR3D ->  20B
+  8Z1G T  18 (D stem        ) Rfam -> 9GXX Y   22   STAR3D ->   21
+  8Z1G T  19 (D stem        ) Rfam -> 9GXX Y   23   STAR3D ->   22
+  8Z1G T  20 (D stem        ) Rfam -> 9GXX Y   24   STAR3D ->   23
+  8Z1G T  21 (D stem        ) Rfam -> 9GXX Y   25   STAR3D ->   24
+  8Z1G T  22 (loop/junction ) Rfam -> 9GXX Y   26   STAR3D ->   25
+  8Z1G T  33 (loop/junction ) Rfam -> 9GXX Y   37   STAR3D ->   38
+  8Z1G T  34 (loop/junction ) Rfam -> 9GXX Y   38   STAR3D ->   39
+  8Z1G T  35 (anticodon stem) Rfam -> 9GXX Y   39   STAR3D ->   40
+  8Z1G T  36 (anticodon stem) Rfam -> 9GXX Y   40   STAR3D ->   41
+  8Z1G T  37 (anticodon stem) Rfam -> 9GXX Y   41   STAR3D ->   42
+  8Z1G T  38 (anticodon stem) Rfam -> 9GXX Y   42   STAR3D ->   43
+  8Z1G T  39 (anticodon stem) Rfam -> 9GXX Y   43   STAR3D ->   44
+  8Z1G T  40 (loop/junction ) Rfam -> 9GXX Y   44   STAR3D ->   45
+  8Z1G T  49 (loop/junction ) Rfam -> 9GXX Y   55   STAR3D ->   54
+  8Z1G T  50 (loop/junction ) Rfam -> 9GXX Y   56   STAR3D ->   57
+  8Z1G T  51 (loop/junction ) Rfam -> 9GXX Y   57   STAR3D ->   58
+  8Z1G T  52 (loop/junction ) Rfam -> 9GXX Y   58   STAR3D ->   59
+  8Z1G T  53 (loop/junction ) Rfam -> 9GXX Y   59   STAR3D ->   60

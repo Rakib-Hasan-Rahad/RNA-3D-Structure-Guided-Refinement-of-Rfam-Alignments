@@ -1,0 +1,461 @@
+{
+ "two_by_two": {
+  "earlier_data": {
+   "pairs": 538,
+   "per_nucleotide": {
+    "placed_differently": 8996,
+    "assessable": 48399,
+    "pct": 18.6,
+    "different_partner": 4676,
+    "rfam_only": 3234,
+    "star3d_only": 1086
+   },
+   "correspondences": {
+    "consistent": 39403,
+    "differing": 13737,
+    "pct": 25.9
+   }
+  },
+  "current_data": {
+   "pairs": 429,
+   "per_nucleotide": {
+    "placed_differently": 8902,
+    "assessable": 37437,
+    "pct": 23.8,
+    "different_partner": 4596,
+    "rfam_only": 3517,
+    "star3d_only": 789
+   },
+   "correspondences": {
+    "consistent": 28535,
+    "differing": 13498,
+    "pct": 32.1
+   }
+  }
+ },
+ "kinds": {
+  "earlier": {
+   "conflict_AB": 7937,
+   "conflict_B": 2251,
+   "conflict_A": 1415,
+   "consistent": 39403,
+   "unmatched_other": 2134
+  },
+  "current": {
+   "consistent": 28535,
+   "conflict_A": 1440,
+   "conflict_B": 1890,
+   "conflict_AB": 7752,
+   "unmatched_other": 2416
+  }
+ },
+ "path": {
+  "s0_earlier_per_nucleotide": 18.6,
+  "s1_earlier_correspondences": 25.9,
+  "s2_earlier_pairs_kept": {
+   "pairs": 259,
+   "pct": 24.1
+  },
+  "removed": {
+   "pairs": 279,
+   "pct": 27.6,
+   "families": {
+    "RF00001": 51,
+    "RF00002": 7,
+    "RF00005": 216,
+    "RF00015": 1,
+    "RF00026": 1,
+    "RF00169": 1,
+    "RF00177": 1,
+    "RF03087": 1
+   },
+   "reasons": {
+    "unobserved_residue_in_region": 100,
+    "modified_nucleotide_in_region": 127,
+    "modified_nucleotide_in_region + unobserved_residue_in_region": 45,
+    "both chains eligible; sequence pair not formed": 7
+   }
+  },
+  "same_structures": {
+   "pairs": 82,
+   "pct_earlier": 23.2,
+   "pct_current": 23.2
+  },
+  "other_structures": {
+   "pairs": 177,
+   "pct_earlier": 24.5,
+   "pct_current": 29.6,
+   "families": {
+    "RF00001": 84,
+    "RF00002": 3,
+    "RF00005": 90
+   },
+   "reasons": {
+    "earlier structures still eligible; another combination ranks first now": 130,
+    "modified_nucleotide_in_region": 35,
+    "unobserved_residue_in_region": 12
+   }
+  },
+  "s3_same_sequence_pairs_current": {
+   "pairs": 259,
+   "pct": 27.6
+  },
+  "added": {
+   "pairs": 170,
+   "pct": 40.0,
+   "families": {
+    "RF00002": 7,
+    "RF00005": 138,
+    "RF00023": 1,
+    "RF00029": 1,
+    "RF00162": 15,
+    "RF00169": 2,
+    "RF00622": 1,
+    "RF01852": 5
+   },
+   "by_family": {
+    "RF00002": {
+     "pairs": 7,
+     "pct": 22.5,
+     "differing": 251
+    },
+    "RF00005": {
+     "pairs": 138,
+     "pct": 30.4,
+     "differing": 3398
+    },
+    "RF00023": {
+     "pairs": 1,
+     "pct": 100.0,
+     "differing": 341
+    },
+    "RF00029": {
+     "pairs": 1,
+     "pct": 49.4,
+     "differing": 44
+    },
+    "RF00162": {
+     "pairs": 15,
+     "pct": 100.0,
+     "differing": 1778
+    },
+    "RF00169": {
+     "pairs": 2,
+     "pct": 37.2,
+     "differing": 29
+    },
+    "RF00622": {
+     "pairs": 1,
+     "pct": 0.0,
+     "differing": 0
+    },
+    "RF01852": {
+     "pairs": 5,
+     "pct": 43.9,
+     "differing": 231
+    }
+   }
+  },
+  "s4_current": 32.1
+ },
+ "earlier_trna_modified": {
+  "with_modified": {
+   "pairs": 200,
+   "pct": 23.8
+  },
+  "without": {
+   "pairs": 150,
+   "pct": 35.4
+  }
+ },
+ "families": [
+  {
+   "family": "RF00001",
+   "earlier_pairs": 171,
+   "earlier_pct": 21.6,
+   "earlier_differing": 4648,
+   "current_pairs": 120,
+   "current_pct": 24.0,
+   "current_differing": 3678
+  },
+  {
+   "family": "RF00002",
+   "earlier_pairs": 10,
+   "earlier_pct": 30.2,
+   "earlier_differing": 473,
+   "current_pairs": 10,
+   "current_pct": 27.4,
+   "current_differing": 437
+  },
+  {
+   "family": "RF00005",
+   "earlier_pairs": 350,
+   "earlier_pct": 28.9,
+   "earlier_differing": 7928,
+   "current_pairs": 272,
+   "current_pct": 31.3,
+   "current_differing": 6918
+  },
+  {
+   "family": "RF00015",
+   "earlier_pairs": 1,
+   "earlier_pct": 7.8,
+   "earlier_differing": 5,
+   "current_pairs": 0,
+   "current_pct": "",
+   "current_differing": 0
+  },
+  {
+   "family": "RF00023",
+   "earlier_pairs": 0,
+   "earlier_pct": "",
+   "earlier_differing": 0,
+   "current_pairs": 1,
+   "current_pct": 100.0,
+   "current_differing": 341
+  },
+  {
+   "family": "RF00026",
+   "earlier_pairs": 1,
+   "earlier_pct": 13.5,
+   "earlier_differing": 13,
+   "current_pairs": 0,
+   "current_pct": "",
+   "current_differing": 0
+  },
+  {
+   "family": "RF00029",
+   "earlier_pairs": 0,
+   "earlier_pct": "",
+   "earlier_differing": 0,
+   "current_pairs": 1,
+   "current_pct": 49.4,
+   "current_differing": 44
+  },
+  {
+   "family": "RF00162",
+   "earlier_pairs": 0,
+   "earlier_pct": "",
+   "earlier_differing": 0,
+   "current_pairs": 15,
+   "current_pct": 100.0,
+   "current_differing": 1778
+  },
+  {
+   "family": "RF00169",
+   "earlier_pairs": 1,
+   "earlier_pct": 100.0,
+   "earlier_differing": 65,
+   "current_pairs": 2,
+   "current_pct": 37.2,
+   "current_differing": 29
+  },
+  {
+   "family": "RF00177",
+   "earlier_pairs": 1,
+   "earlier_pct": 11.6,
+   "earlier_differing": 184,
+   "current_pairs": 0,
+   "current_pct": "",
+   "current_differing": 0
+  },
+  {
+   "family": "RF00522",
+   "earlier_pairs": 1,
+   "earlier_pct": 66.7,
+   "earlier_differing": 32,
+   "current_pairs": 1,
+   "current_pct": 66.7,
+   "current_differing": 32
+  },
+  {
+   "family": "RF00622",
+   "earlier_pairs": 0,
+   "earlier_pct": "",
+   "earlier_differing": 0,
+   "current_pairs": 1,
+   "current_pct": 0.0,
+   "current_differing": 0
+  },
+  {
+   "family": "RF01852",
+   "earlier_pairs": 1,
+   "earlier_pct": 11.0,
+   "earlier_differing": 10,
+   "current_pairs": 6,
+   "current_pct": 39.1,
+   "current_differing": 241
+  },
+  {
+   "family": "RF03087",
+   "earlier_pairs": 1,
+   "earlier_pct": 63.2,
+   "earlier_differing": 379,
+   "current_pairs": 0,
+   "current_pct": "",
+   "current_differing": 0
+  }
+ ],
+ "coverage": {
+  "earlier": {
+   "ge_0_9": {
+    "pairs": 458,
+    "pct": 19.4
+   },
+   "lt_0_9": {
+    "pairs": 80,
+    "pct": 67.1,
+    "share_of_differing": 35.2
+   }
+  },
+  "current": {
+   "ge_0_9": {
+    "pairs": 347,
+    "pct": 22.8
+   },
+   "lt_0_9": {
+    "pairs": 82,
+    "pct": 71.2,
+    "share_of_differing": 42.8
+   }
+  }
+ },
+ "stacks": {
+  "earlier": {
+   "adequate": {
+    "pairs": 442,
+    "pct": 21.3
+   },
+   "with_stack_poor_chain": {
+    "pairs": 96,
+    "pct": 46.8
+   },
+   "stack_poor_chains": 15,
+   "family_median_stacks": {
+    "RF00026": 3.0,
+    "RF01852": 6.0,
+    "RF03087": 25.5,
+    "RF00002": 4.0,
+    "RF00522": 1.0,
+    "RF00005": 4.0,
+    "RF00001": 5.0,
+    "RF00015": 4.0,
+    "RF00177": 75.5,
+    "RF00169": 4.0
+   }
+  },
+  "current": {
+   "adequate": {
+    "pairs": 373,
+    "pct": 29.1
+   },
+   "with_stack_poor_chain": {
+    "pairs": 56,
+    "pct": 51.3
+   },
+   "stack_poor_chains": 7,
+   "family_median_stacks": {
+    "RF01852": 5.0,
+    "RF00622": 3.0,
+    "RF00002": 4.0,
+    "RF00169": 2.0,
+    "RF00522": 1.0,
+    "RF00029": 5.0,
+    "RF00005": 4.0,
+    "RF00001": 5.0,
+    "RF00023": 8.5,
+    "RF00162": 5.0
+   }
+  }
+ },
+ "earlier_genome_check": {
+  "chains": {
+   "verified_natural / WHOLE_CHAIN_INDEPENDENT_RECORD": 43,
+   "not_primary_ambiguous_rows / ": 4,
+   "provisional_origin / GENOME_NOT_FOUND": 26,
+   "provisional_origin / TRNA_3PRIME_CCA_POSSIBLY_NOT_ENCODED": 5,
+   "excluded_engineered / NON_NATIVE_FLANK_AT_LOCUS": 3
+  },
+  "pairs_with_genome_not_found_chain": {
+   "pairs": 133,
+   "pct": 39.3
+  },
+  "pairs_without": {
+   "pairs": 296,
+   "pct": 29.4
+  }
+ },
+ "without_family": {
+  "RF00162": 29.1,
+  "RF00023": 31.6
+ },
+ "without_sam_i_and_tmrna": 28.5,
+ "sam_i": {
+  "pairs": 15,
+  "consistent": 0,
+  "differing": 1778,
+  "coverage_median": 0.29
+ },
+ "mitochondrial_trna": {
+  "earlier": {
+   "with_mitochondrial": {
+    "pairs": 26,
+    "pct": 65.1
+   },
+   "other_trna": {
+    "pairs": 324,
+    "pct": 25.6
+   },
+   "chains": [
+    "8Z1F T",
+    "8Z1G T"
+   ]
+  },
+  "current": {
+   "with_mitochondrial": {
+    "pairs": 38,
+    "pct": 71.0
+   },
+   "other_trna": {
+    "pairs": 234,
+    "pct": 23.7
+   },
+   "chains": [
+    "6ZM6 B",
+    "8Z1G T"
+   ]
+  }
+ },
+ "sensitivity": {
+  "all": {
+   "pairs": 429,
+   "pct": 32.1
+  },
+  "without SAM-I": {
+   "pairs": 414,
+   "pct": 29.1
+  },
+  "without mitochondrial tRNA pairs": {
+   "pairs": 391,
+   "pct": 28.5
+  },
+  "without SAM-I and mitochondrial tRNA pairs": {
+   "pairs": 376,
+   "pct": 25.1
+  },
+  "without SAM-I, mitochondrial tRNA pairs; STAR3D coverage >= 90%": {
+   "pairs": 337,
+   "pct": 21.3
+  }
+ },
+ "sensitivity_earlier": {
+  "all": {
+   "pairs": 538,
+   "pct": 25.9
+  },
+  "without mitochondrial tRNA pairs": {
+   "pairs": 512,
+   "pct": 24.1
+  }
+ }
+}

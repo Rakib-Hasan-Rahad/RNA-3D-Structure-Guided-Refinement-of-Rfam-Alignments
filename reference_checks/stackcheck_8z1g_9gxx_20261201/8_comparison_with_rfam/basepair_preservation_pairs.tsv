@@ -1,0 +1,31 @@
+pair_id	family	u1	u2	source_class	mc_annotate	rfam_outcome	rfam_target_class	star3d_outcome	star3d_target_class	touches_disagreement
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	RF00005	8Z1G|1|T|G|1	8Z1G|1|T|C|65	cWW	G-C Ww/Ww pairing antiparallel cis XIX	same_class	cWW	same_class	cWW	yes
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	RF00005	8Z1G|1|T|G|2	8Z1G|1|T|C|64	cWW	G-C Ww/Ww pairing antiparallel cis XIX	same_class	cWW	same_class	cWW	yes
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	RF00005	8Z1G|1|T|U|3	8Z1G|1|T|A|63	cWW	U-A Ww/Ww pairing antiparallel cis XX	same_class	cWW	same_class	cWW	yes
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	RF00005	8Z1G|1|T|A|4	8Z1G|1|T|U|62	cWW	A-U Ww/Ww pairing antiparallel cis XX	same_class	cWW	same_class	cWW	yes
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	RF00005	8Z1G|1|T|A|5	8Z1G|1|T|U|61	cWW	A-U Ww/Ww pairing antiparallel cis XX	same_class	cWW	same_class	cWW	yes
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	RF00005	8Z1G|1|T|A|6	8Z1G|1|T|U|60	cWH	A-U Ww/Hh pairing parallel cis 49	different_class	cWW	different_class	cWW	yes
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	RF00005	8Z1G|1|T|A|7	8Z1G|1|T|A|44		A-A O2'/Ss inward pairing	no_annotation		no_annotation		yes
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	RF00005	8Z1G|1|T|A|7	8Z1G|1|T|U|59	cWW	A-U Ww/Ww pairing antiparallel cis XX	same_class	cWW	same_class	cWW	yes
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	RF00005	8Z1G|1|T|G|9	8Z1G|1|T|A|19	tWH	G-A Wh/Hw pairing parallel trans one_hbond	no_annotation		unassessable		no
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	RF00005	8Z1G|1|T|G|10	8Z1G|1|T|C|21	cWW	G-C Ww/Ww pairing antiparallel cis XIX	same_class	cWW	unassessable		no
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	RF00005	8Z1G|1|T|C|11	8Z1G|1|T|G|20	cWW	C-G Ww/Ww pairing antiparallel cis XIX	same_class	cWW	unassessable		no
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	RF00005	8Z1G|1|T|G|13	8Z1G|1|T|A|18		G-A Wh/Bs pairing antiparallel cis one_hbond	not_comparable	tSH	unassessable		no
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	RF00005	8Z1G|1|T|G|15	8Z1G|1|T|G|53		G-G Ww/O2P pairing	no_annotation		unassessable		yes
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	RF00005	8Z1G|1|T|G|17	8Z1G|1|T|G|52		G-G O2P/Ww pairing	no_annotation		unassessable		no
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	RF00005	8Z1G|1|T|A|18	8Z1G|1|T|A|42	tHS	A-A Hw/Ss pairing antiparallel trans one_hbond 41	unassessable		unassessable		no
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	RF00005	8Z1G|1|T|A|22	8Z1G|1|T|G|41	cWW	A-G Ww/Ws pairing antiparallel cis one_hbond	unassessable		unassessable		no
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	RF00005	8Z1G|1|T|U|24	8Z1G|1|T|A|38	cWW	U-A Ww/Ww pairing antiparallel cis XX	same_class	cWW	unassessable		no
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	RF00005	8Z1G|1|T|G|26	8Z1G|1|T|A|27		G-A O2'/C8 adjacent_5p pairing	no_annotation		unassessable		no
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	RF00005	8Z1G|1|T|G|26	8Z1G|1|T|C|36	cWW	G-C Ww/Ww pairing antiparallel cis XIX	same_class	cWW	unassessable		no
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	RF00005	8Z1G|1|T|G|26	8Z1G|1|T|U|37	cWH	G-U Ws/Hw pairing parallel cis one_hbond 90	no_annotation		unassessable		no
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	RF00005	8Z1G|1|T|C|36	8Z1G|1|T|U|37		C-U O2'/Hh adjacent_5p pairing	no_annotation		unassessable		no
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	RF00005	8Z1G|1|T|U|37	8Z1G|1|T|A|38	cWH	U-A Ww/Hh adjacent_5p pairing parallel cis one_hbond	no_annotation		unassessable		no
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	RF00005	8Z1G|1|T|G|41	8Z1G|1|T|A|42		G-A O2P/Hh adjacent_5p pairing	unassessable		unassessable		no
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	RF00005	8Z1G|1|T|A|44	8Z1G|1|T|U|58	cHW	A-U Hw/Wh pairing parallel cis one_hbond	different_class	cWW	different_class	cWW	yes
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	RF00005	8Z1G|1|T|G|45	8Z1G|1|T|C|57	cWW	G-C Ww/Ww pairing antiparallel cis XIX	same_class	cWW	same_class	cWW	yes
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	RF00005	8Z1G|1|T|G|46	8Z1G|1|T|U|56	cHW	G-U Hw/Ww pairing parallel cis one_hbond	different_class	cWW	no_annotation		yes
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	RF00005	8Z1G|1|T|G|47	8Z1G|1|T|C|55	cWW	G-C Ww/Ww pairing antiparallel cis XIX	same_class	cWW	no_annotation		yes
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	RF00005	8Z1G|1|T|G|48	8Z1G|1|T|C|54	cWW	G-C Ww/Ww pairing antiparallel cis XIX	same_class	cWW	unassessable		yes
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	RF00005	8Z1G|1|T|G|52	8Z1G|1|T|G|53		G-G O2P/Hh adjacent_5p pairing	no_annotation		unassessable		yes
+RF00005__rf00005_8z1g_Tu_1_66__vs__rf00005_9gxx_Yu_1_90	RF00005	8Z1G|1|T|G|52	8Z1G|1|T|C|54		G-C O2P/Bh pairing	not_comparable		unassessable		yes

@@ -1,0 +1,63 @@
+#STAR3d alignment for ff00005_6k0b_uu_1_82_U and ff00005_8z1f_tu_1_66_T (2026/12/01 06:35:17)
+############
+#Parameters#
+############
+#RMSD cutoff: 4.0A
+#Minimum stack size: 3
+#Gap open penalty: -5.0
+#Gap extension penalty: -2.0
+#Match score: 3.0
+#Mismatch score: 0.0
+#########
+#Results#
+#########
+#Aligned nucleotide: 47
+#Alignment RMSD: 4.21A
+#Nucleotide mapping:
+U:1<->T:1
+U:2<->T:2
+U:3<->T:3
+U:4<->T:4
+U:5<->T:5
+U:6<->T:6
+U:7<->T:7
+U:8<->T:8
+U:9<->T:9
+U:10<->T:10
+U:13<->T:12
+U:14<->T:13
+U:15<->T:14
+U:16<->T:15
+U:17<->T:16
+U:18<->T:17
+U:19<->T:18
+U:20<->T:19
+U:21<->T:20
+U:45<->T:22
+U:46<->T:23
+U:47<->T:24
+U:48<->T:25
+U:49<->T:26
+U:50<->T:34
+U:51<->T:36
+U:52<->T:37
+U:53<->T:38
+U:54<->T:39
+U:55<->T:40
+U:56<->T:41
+U:57<->T:42
+U:58<->T:43
+U:59<->T:44
+U:60<->T:45
+U:70<->T:54
+U:71<->T:55
+U:73<->T:57
+U:74<->T:58
+U:75<->T:59
+U:76<->T:60
+U:77<->T:61
+U:78<->T:62
+U:79<->T:63
+U:80<->T:64
+U:81<->T:65
+U:82<->T:66
