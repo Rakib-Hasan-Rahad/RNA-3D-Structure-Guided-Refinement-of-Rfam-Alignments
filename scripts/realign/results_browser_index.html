@@ -199,7 +199,7 @@ function pairs(fam){const fams=[...new Set(IDX.map(p=>p.fam))];
  <div class="card scroll"><table id="pl"></table></div>`}
 
 async function getPair(id){const k=SET+"|"+id;if(!PAIRS[k]){const r=await fetch(D(`pairs/${encodeURIComponent(id)}.json`));if(!r.ok)throw new Error("pair data "+r.status);PAIRS[k]=await r.json()}return PAIRS[k]}
-let PRESEL=null,CUR=null,V=null,VS={bases:true,bp:false,lines:false,labels:true},SEL=null;
+let PRESEL=null,CUR=null,V=null,VS={bases:false,bp:false,lines:false,labels:true},SEL=null;
 const bpRow=x=>`<tr><td>${x[0]}</td><td>${x[1]}</td><td>${E(x[2])}–${E(x[3])}</td><td>${x[4]}</td><td>${x[5]}</td><td>${x[6]}</td><td>${x[7]==="consistent"?"both match identically":"matched differently"}</td><td class="${x[8]==="yes"?"k-rf":""}">${x[8]||"–"}</td><td class="${x[9]==="yes"?"k-st":""}">${x[9]||"–"}</td></tr>`;
 async function pairView(pid){const d=await getPair(pid);CUR=d;SEL=null;V=null;
  const side=(k,x)=>`<div class="card" style="border-left:5px solid var(--rna${k})"><b class="t-${k}">RNA ${k}</b> ${E(x.chain)} · <i>${E(x.species)}</i><div class="sm mut">${E(x.description)} · ${E(x.method)}, ${E(x.resolution||"–")} Å · region ${E(x.region)} · seed sequence <code>${E(x.seed_row)}</code></div></div>`;
@@ -210,7 +210,7 @@ async function pairView(pid){const d=await getPair(pid);CUR=d;SEL=null;V=null;
  $("#app").innerHTML=head+`<div class="grid g4" style="margin-top:12px">${[[d.rfam.length,"<span class='k-rf'>Rfam</span> correspondences"],[d.star3d.length,`<span class='k-st'>STAR3D</span> correspondences (coverage ${Math.round(100*cov)}%)`],[c.consistent,"consistent (both)"],[c.differing,`differing (${c.differing_no_shared_residue} with no shared residue)`],[pc(c.differing,c.consistent+c.differing),"disagreement"],[f2(d.rmsd.star3d_reported)+" Å","STAR3D RMSD ("+d.rmsd.aligned+" residues)"]].map(([v,l])=>`<div class="card kpi"><div class="v">${v}</div><div class="l">${l}</div></div>`).join("")}</div>
  <h2>Correspondence map</h2>${lineLegend()}<div class="card scroll" id="map"></div><p class="sm mut">Top: <span class="t-A">RNA A</span>; bottom: <span class="t-B">RNA B</span>. Click a residue to select it in the 3D view and the table.</p>
  <div class="two"><div><h2>STAR3D superposition</h2><div class="vtools" id="vt"></div><div class="viewer" id="viewer"></div>
- <div class="legend"><span><i class="sw c-A"></i>RNA A</span><span><i class="sw c-B"></i>RNA B</span><span><i class="sw c-dif"></i>residues matched differently</span><span><i class="ln c-rf"></i>to Rfam partner (dashed)</span><span><i class="ln c-st"></i>to STAR3D partner</span><span><i class="ln" style="background:#2b3a42"></i>FR3D base pair (dashed: noncanonical)</span></div>
+ <div class="legend"><span><i class="sw c-A"></i>RNA A</span><span><i class="sw c-B"></i>RNA B</span><span><i class="sw c-dif"></i>residues matched differently (ribbon)</span><span><i class="sw" style="background:#4a1442"></i>selected residue</span><span><i class="sw c-rf"></i>its Rfam partner (dashed line)</span><span><i class="sw c-st"></i>its STAR3D partner</span><span><i class="ln" style="background:#2b3a42"></i>FR3D base pair (dashed: noncanonical)</span></div>
  <div class="selinfo" id="selinfo">Select a residue (in the map, the table or the structure) to see its Rfam and STAR3D partners and their distances.</div>
  <p class="sm mut">The structures are placed exactly as STAR3D superposed them: RNA A rotated onto RNA B by a least-squares fit over all residues STAR3D aligns (residue centroid of C3′, C4′, C5′, O3′, O5′, P). The RMSD recomputed from these coordinates, ${f2(d.rmsd.star3d_recomputed)} Å, equals STAR3D's reported ${f2(d.rmsd.star3d_reported)} Å.</p></div>
  <div><h2>Residues of RNA A</h2><div class="card scroll" style="max-height:640px;overflow:auto;padding:8px"><table id="rt"><tr><th>A</th><th></th><th><span class="k-rf">Rfam</span> partner</th><th><span class="k-st">STAR3D</span> partner</th><th>Outcome</th><th class="r">C1′ to <span class="k-rf">Rfam</span> partner (Å)</th><th class="r">C1′ to <span class="k-st">STAR3D</span> partner (Å)</th></tr>
@@ -251,7 +251,7 @@ const BACKBONE=new Set(["P","OP1","OP2","OP3","O1P","O2P","O5'","C5'","C4'","O4'
 const rid=a=>String(a.resi)+(a.icode&&String(a.icode).trim()?String(a.icode).trim():"");
 async function viewer3d(d){const vt=$("#vt");
  const btn=(k,l)=>`<button data-k="${k}" class="${VS[k]?"on":""}">${l}</button>`;
- vt.innerHTML=btn("bases","Bases")+btn("bp","Base pairs (FR3D)")+btn("lines","Partner lines, all differing residues")+btn("labels","Distance labels")+`<button data-k="reset">Reset view</button>`;
+ vt.innerHTML=btn("bases","Bases (all)")+btn("bp","Base pairs (FR3D)")+btn("lines","Partner lines, all differing residues")+btn("labels","Distance labels")+`<button data-k="reset">Reset view</button>`;
  if(typeof $3Dmol==="undefined"){$("#viewer").innerHTML='<p class="sm mut" style="padding:12px">3D viewer library not available.</p>';return}
  const txt=await (await fetch(d.structure)).text();let v=null;try{v=$3Dmol.createViewer($("#viewer"),{backgroundColor:"white"})}catch(e){v=null}
  if(!v){$("#viewer").innerHTML='<p class="sm mut" style="padding:12px">This browser cannot show the 3D view (WebGL unavailable). <a href="'+d.structure+'">Download the superposed structures</a>.</p>';return}
@@ -262,16 +262,18 @@ async function viewer3d(d){const vt=$("#vt");
 function style3d(){if(!V)return;const d=CUR;V.removeAllShapes();V.removeAllLabels();
  const difA=new Set(d.resA.filter(r=>r[4]!=="same"&&r[4]!=="neither").map(r=>r[0])),difB=new Set(d.resB.filter(r=>r[4]!=="same"&&r[4]!=="neither").map(r=>r[0]));
  const base=a=>!BACKBONE.has(a.atom),dif=css("--dif")||"#9c3d8a",rf=css("--rf")||"#D55E00",st=css("--st")||"#0072B2";
- V.setStyle({model:0},{cartoon:{color:"#0f9e96",thickness:.5}});V.setStyle({model:1},{cartoon:{color:"#e0a800",thickness:.5}});
+ const op=SEL?0.45:1;  // ribbons fade while a residue is selected, so its bases stand out
+ V.setStyle({model:0},{cartoon:{color:"#0f9e96",thickness:.5,opacity:op}});V.setStyle({model:1},{cartoon:{color:"#e0a800",thickness:.5,opacity:op}});
+ V.setStyle({model:0,predicate:a=>difA.has(rid(a))},{cartoon:{color:dif,thickness:.5,opacity:op}});V.setStyle({model:1,predicate:a=>difB.has(rid(a))},{cartoon:{color:dif,thickness:.5,opacity:op}});
  if(VS.bases){V.addStyle({model:0,predicate:base},{stick:{radius:.13,color:"#0b7a74"}});V.addStyle({model:1,predicate:base},{stick:{radius:.13,color:"#b98a00"}})}
- V.addStyle({model:0,predicate:a=>difA.has(rid(a))&&base(a)},{stick:{radius:.24,color:dif}});V.addStyle({model:1,predicate:a=>difB.has(rid(a))&&base(a)},{stick:{radius:.24,color:dif}});
  const P=(m,r)=>{const c=(m===0?d.c1.A:d.c1.B)[r];return c?{x:c[0],y:c[1],z:c[2]}:null};
  if(VS.bp)d.base_pairs.filter(x=>x[0]==="FR3D").forEach(x=>{const m=x[1]==="A"?0:1,p=P(m,x[2]),q=P(m,x[3]);if(p&&q)V.addCylinder({start:p,end:q,radius:.15,color:x[6]==="canonical"?"#2b3a42":"#6b7a83",dashed:x[6]!=="canonical",fromCap:1,toCap:1})});
  const pl=(r,big)=>{const x=d.resA.find(y=>y[0]===r);if(!x)return;const a=P(0,r);if(!a)return;
   [[x[2],rf,x[5],true,"Rfam"],[x[3],st,x[6],false,"STAR3D"]].forEach(([p,col,dd,dash,lab])=>{const b=p?P(1,p):null;if(!b)return;V.addCylinder({start:a,end:b,radius:big?.12:.06,color:col,dashed:dash,fromCap:1,toCap:1});
    if(big&&VS.labels)V.addLabel(`${lab} partner B${p}: ${f1(dd)} Å`,{position:{x:(a.x+b.x)/2,y:(a.y+b.y)/2,z:(a.z+b.z)/2},fontColor:"white",backgroundColor:col,fontSize:11,backgroundOpacity:.9,inFront:true})})};
  if(VS.lines)d.resA.filter(r=>difA.has(r[0])&&r[0]!==SEL).forEach(r=>pl(r[0],false));
- if(SEL){pl(SEL,true);V.addStyle({model:0,predicate:a=>rid(a)===SEL},{stick:{radius:.32,color:dif}});if(VS.labels){const a=P(0,SEL);if(a)V.addLabel("A"+SEL,{position:a,fontColor:"#1b2125",backgroundColor:"white",fontSize:11,backgroundOpacity:.85,inFront:true})}}
+ if(SEL){pl(SEL,true);const xs=d.resA.find(y=>y[0]===SEL)||[];V.addStyle({model:0,predicate:a=>rid(a)===SEL&&base(a)},{stick:{radius:.36,color:"#4a1442"}});
+  if(xs[2])V.addStyle({model:1,predicate:a=>rid(a)===xs[2]&&base(a)},{stick:{radius:.36,color:rf}});if(xs[3]&&xs[3]!==xs[2])V.addStyle({model:1,predicate:a=>rid(a)===xs[3]&&base(a)},{stick:{radius:.36,color:st}});if(VS.labels){const a=P(0,SEL);if(a)V.addLabel("A"+SEL,{position:a,fontColor:"#1b2125",backgroundColor:"white",fontSize:11,backgroundOpacity:.85,inFront:true})}}
  V.render()}
 function select(r){const d=CUR;const x=d.resA.find(y=>y[0]===r);if(!x)return;SEL=r;
  $$("#rt tr.sel").forEach(t=>t.classList.remove("sel"));const tr=$(`#rt tr[data-r="${CSS.escape(r)}"]`);if(tr){tr.classList.add("sel");tr.scrollIntoView({block:"nearest"})}
