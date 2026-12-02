@@ -490,6 +490,126 @@
    "refinement_pairs": 326
   }
  },
+ "eval": {
+  "residues": 17579,
+  "different": 9417,
+  "rfam_only": 6809,
+  "star3d_only": 1353,
+  "frames": {
+   "local": 9832,
+   "consensus": 3832,
+   "none": 3915
+  },
+  "star3d_frame": 75.0,
+  "global_frame": 66.7,
+  "local_frame": 58.0,
+  "unbiased": 61.8,
+  "unbiased_star3d": 4410,
+  "unbiased_rfam": 2729,
+  "unbiased_indist": 1355,
+  "unbiased_none": 923,
+  "base_agree": 83.0,
+  "base_share": 57.7,
+  "backbone_share": 77.2,
+  "both_star3d": 1030,
+  "both_rfam": 434,
+  "conflict": 942,
+  "undecided": 3303,
+  "geo_star3d": 6517,
+  "geo_rfam": 3384,
+  "bp_star3d": 217,
+  "bp_rfam": 1752,
+  "any_star3d": 7764,
+  "any_rfam": 5570,
+  "concord_n": 2406,
+  "concord_agree": 1464,
+  "concord_pct": 60.8,
+  "concord_star3dframe_pct": 38.2,
+  "ann_n": 3789,
+  "ann_agree": 3789,
+  "share": {
+   "star3d": {
+    "c1": 77.9,
+    "base": 73.2,
+    "backbone": 80.2
+   },
+   "consensus": {
+    "c1": 68.5,
+    "base": 62.4,
+    "backbone": 71.1
+   },
+   "local": {
+    "c1": 59.3,
+    "base": 55.6,
+    "backbone": 61.9
+   },
+   "unbiased": {
+    "c1": 61.8,
+    "base": 57.7,
+    "backbone": 63.8
+   }
+  }
+ },
+ "eval_s2": {
+  "residues": 16083,
+  "different": 9529,
+  "rfam_only": 5189,
+  "star3d_only": 1365,
+  "frames": {
+   "local": 10603,
+   "consensus": 4647,
+   "none": 833
+  },
+  "star3d_frame": 73.0,
+  "global_frame": 67.9,
+  "local_frame": 59.4,
+  "unbiased": 65.3,
+  "unbiased_star3d": 5161,
+  "unbiased_rfam": 2748,
+  "unbiased_indist": 1445,
+  "unbiased_none": 175,
+  "base_agree": 83.6,
+  "base_share": 61.1,
+  "backbone_share": 75.1,
+  "both_star3d": 1243,
+  "both_rfam": 394,
+  "conflict": 862,
+  "undecided": 1927,
+  "geo_star3d": 7861,
+  "geo_rfam": 3443,
+  "bp_star3d": 162,
+  "bp_rfam": 191,
+  "any_star3d": 9266,
+  "any_rfam": 4028,
+  "concord_n": 2499,
+  "concord_agree": 1637,
+  "concord_pct": 65.5,
+  "concord_star3dframe_pct": 63.4,
+  "ann_n": 2336,
+  "ann_agree": 2335,
+  "share": {
+   "star3d": {
+    "c1": 75.7,
+    "base": 70.3,
+    "backbone": 78.0
+   },
+   "consensus": {
+    "c1": 70.1,
+    "base": 64.3,
+    "backbone": 72.2
+   },
+   "local": {
+    "c1": 61.1,
+    "base": 57.7,
+    "backbone": 62.7
+   },
+   "unbiased": {
+    "c1": 65.3,
+    "base": 61.1,
+    "backbone": 67.0
+   }
+  }
+ },
  "s2": {
   "aligned": 434,
   "no_alignment": 24,

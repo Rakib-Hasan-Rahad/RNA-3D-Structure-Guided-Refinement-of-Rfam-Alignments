@@ -28,6 +28,13 @@ methodology site.
 | 2026-12-02 | Main results use STAR3D default parameters (minimum stack size 3); the same pairs aligned with minimum stack size 2 are a supplementary analysis. | STAR3D as distributed is the reference method; the stack size is a sensitivity question. |
 | 2026-12-02 | The whole pipeline was rerun from scratch without reusing earlier files; every result was reproduced. | Verification of the reported numbers (`outputs_realign/FRESH_RUN_20261202.md`). |
 
+## Evaluation of the discrepancies
+
+| Date | Decision | Reason |
+|---|---|---|
+| 2026-12-02 | Every discrepancy (a residue whose two alignments differ) is evaluated by two complementary criteria: spatial proximity of the aligned nucleotides (C1′ distance to each proposed partner; the partner closer by more than 1.0 Å is supported; a residue aligned by one method only is supported if its partner lies within 4.0 Å, STAR3D's own cutoff) and conservation of their base pairs (FR3D, same Leontis–Westhof class). | The two criteria test the alignment independently: geometry without annotation, interactions without coordinates. |
+| 2026-12-02 | Proximity is measured in a superposition fitted only on the correspondences both methods share (local, ±10 residues, where at least 5 exist; otherwise global), not in STAR3D's own superposition. | STAR3D's superposition is fitted on STAR3D's correspondences and favours them (STAR3D partner closer for 77.9% vs 61.8% of decided residues). |
+
 ## Open questions
 
 - SAM-I riboswitch: 15 pairs pair one *B. subtilis* structure with 15 *Caldanaerobacter* sequences that differ from each

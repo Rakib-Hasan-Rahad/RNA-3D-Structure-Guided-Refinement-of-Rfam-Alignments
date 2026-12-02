@@ -73,6 +73,7 @@ self-contained; data collection figure = data/action zigzag with counts.
 | FR3D (81 entries, all annotated in the from-scratch run) | r5_fr3d.py (REALIGN_FRESH=1), r5/fr3d/run_fr3d.py | r5/fr3d/ |
 | Comparison (correspondences, base pairs, geometry) | r4_analysis.py | r4/*.tsv(.gz), summary.json |
 | Metrics | r4b_metrics.py | r4/metrics.json, family_metrics.tsv |
+| Systematic evaluation of the discrepancies (spatial proximity + base-pair conservation) | r4c_evaluation.py, r6e_evaluation_figure.py | r4/evaluation_residues.tsv.gz, evaluation.json, r6/figures/fig10_evaluation (also for min_stack_2) |
 | Supplementary: minimum stack size 2 | outputs_realign/min_stack_2/recompute.py, figures.py | min_stack_2/r4/, figures/, comparison_with_default.txt |
 | Figures 1-9, methods figure (A4) | r6_figures.py, r6d_methods_figure_a4.py | r6/figures/ |
 | Results website | r7_results_site.py | outputs_realign/results_site/ (http://127.0.0.1:8791/) |
@@ -229,3 +230,21 @@ matching; "these two cases are the ones you want to analyze"; one denominator th
 - Correction example (9J1M B / 9N5T B, 5S helix V): candidate realignment of seed row X55251.1/3-116 derived from
   STAR3D; agreement with STAR3D 0/9 -> 9/9; helix V base pairs of 9J1M kept 0/4 -> 4/4; fit to SS_cons unchanged
   (22/30); the Rfam row's gap pattern is unique among the 712 seed rows, the candidate's is shared by 6 rows.
+
+## Revision (2026-12-02): systematic evaluation of the discrepancies (professor's two criteria)
+- Every residue whose two alignments differ (both RNAs; 17,579 by default: 9,417 different partners, 6,809 Rfam only,
+  1,353 STAR3D only) is evaluated by spatial proximity of the aligned nucleotides and by conservation of their base pairs
+  (meeting with the professor: C1' distance to each proposed partner, the closer one is better, no length constraints;
+  whoever keeps the base pair suggests the correct alignment).
+- Most accurate implementation, chosen by comparison (r4c_evaluation.py, evaluation.json): STAR3D's own superposition
+  favours STAR3D (fitted on its own correspondences): STAR3D partner closer for 77.9% of decided residues (1.0 A margin)
+  vs 61.8% in a superposition fitted only on the correspondences both methods share (local, +-10 residues, >= 5 shared,
+  else global). C1' (professor) as representative; base centroid agrees for 83%; backbone centroid (STAR3D's fit atoms)
+  is the most biased. Margin 1.0 A (coordinate error). One-method residues: partner within STAR3D's 4.0 A cutoff.
+  Base pairs: FR3D, same Leontis-Westhof class; MC-Annotate agrees for all 3,789 residues both decide.
+- Verdicts (default): both criteria STAR3D 1,030, both Rfam 434, conflict 942, proximity only STAR3D 6,517 / Rfam 3,384,
+  base pairs only STAR3D 217 / Rfam 1,752, undecided 3,303. Criteria agree for 60.8% where both decide (38.2% in
+  STAR3D's own superposition). No unbiased superposition for 3,915 residues (pairs with < 3 shared correspondences, SAM-I).
+- Methodology site: task 8.5 with rules, worked example (9J1M B A83-A86), tables and figure 10; results browser:
+  structural-evidence section and per-residue verdicts; glossary and term definitions; the shared-residue breakdown of
+  differing correspondences is shown only in the methodology site.

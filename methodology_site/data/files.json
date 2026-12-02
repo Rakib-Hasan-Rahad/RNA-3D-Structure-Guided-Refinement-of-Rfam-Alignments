@@ -1,6 +1,6 @@
 {
 "repo:PLAN.md": {
-"bytes": 22524,
+"bytes": 24577,
 "dir": false
 },
 "repo:config.yaml": {
@@ -13,7 +13,7 @@
 "entries": 7
 },
 "repo:docs/DECISIONS_v2.md": {
-"bytes": 4604,
+"bytes": 5597,
 "dir": false
 },
 "repo:inputs/ncbi_taxonomy/taxdump.tar.gz": {
@@ -439,7 +439,7 @@
 "repo:outputs_realign/r4/": {
 "bytes": 0,
 "dir": true,
-"entries": 7
+"entries": 9
 },
 "repo:outputs_realign/r4/base_pairs.tsv.gz": {
 "bytes": 321999,
@@ -466,6 +466,59 @@
 "star3d_preserved",
 "star3d_same_class",
 "star3d_target_letters"
+]
+},
+"repo:outputs_realign/r4/evaluation.json": {
+"bytes": 17061,
+"dir": false
+},
+"repo:outputs_realign/r4/evaluation_residues.tsv.gz": {
+"bytes": 686571,
+"dir": false,
+"rows": 17579,
+"columns": [
+"set",
+"pair_id",
+"family",
+"side",
+"residue",
+"outcome",
+"rfam_partner",
+"star3d_partner",
+"local_fit_n",
+"d_rfam_c1_star3d",
+"d_star3d_c1_star3d",
+"d_rfam_base_star3d",
+"d_star3d_base_star3d",
+"d_rfam_backbone_star3d",
+"d_star3d_backbone_star3d",
+"d_rfam_c1_consensus",
+"d_star3d_c1_consensus",
+"d_rfam_base_consensus",
+"d_star3d_base_consensus",
+"d_rfam_backbone_consensus",
+"d_star3d_backbone_consensus",
+"d_rfam_c1_local",
+"d_star3d_c1_local",
+"d_rfam_base_local",
+"d_star3d_base_local",
+"d_rfam_backbone_local",
+"d_star3d_backbone_local",
+"unbiased_frame",
+"d_rfam_c1_unbiased",
+"d_star3d_c1_unbiased",
+"d_rfam_base_unbiased",
+"d_star3d_base_unbiased",
+"d_rfam_backbone_unbiased",
+"d_star3d_backbone_unbiased",
+"bp_n_fr3d",
+"bp_rfam_fr3d",
+"bp_star3d_fr3d",
+"bp_canonical_fr3d",
+"bp_n_mca",
+"bp_rfam_mca",
+"bp_star3d_mca",
+"bp_canonical_mca"
 ]
 },
 "repo:outputs_realign/r4/family_metrics.tsv": {
@@ -558,12 +611,16 @@
 "repo:outputs_realign/r6/figures": {
 "bytes": 0,
 "dir": true,
-"entries": 20
+"entries": 22
 },
 "repo:outputs_realign/r6/figures/": {
 "bytes": 0,
 "dir": true,
-"entries": 20
+"entries": 22
+},
+"repo:outputs_realign/r6/figures/fig10_evaluation.png": {
+"bytes": 402145,
+"dir": false
 },
 "repo:outputs_realign/r6/figures/fig_methods_a4.png": {
 "bytes": 1129937,
@@ -625,12 +682,20 @@
 "bytes": 7565,
 "dir": false
 },
+"repo:scripts/realign/r4c_evaluation.py": {
+"bytes": 17739,
+"dir": false
+},
 "repo:scripts/realign/r5_fr3d.py": {
 "bytes": 3308,
 "dir": false
 },
 "repo:scripts/realign/r6_figures.py": {
 "bytes": 23029,
+"dir": false
+},
+"repo:scripts/realign/r6e_evaluation_figure.py": {
+"bytes": 10044,
 "dir": false
 },
 "repo:scripts/step1_inventory.py": {

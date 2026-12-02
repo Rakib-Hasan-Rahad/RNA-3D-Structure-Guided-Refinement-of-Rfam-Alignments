@@ -1,0 +1,779 @@
+{
+ "residues": 17579,
+ "by_outcome": {
+  "rfam_only": 6809,
+  "star3d_only": 1353,
+  "different": 9417
+ },
+ "primary": {
+  "definition": "geometry: C1', STAR3D superposition, closer partner (one-method residues: partner within 4.0 A); base pairs: FR3D, same Leontis-Westhof class",
+  "geometry": {
+   "STAR3D": 14240,
+   "Rfam": 3336,
+   "tie": 1,
+   "no_coordinates": 2
+  },
+  "base_pairs": {
+   "kept_by_neither": 3062,
+   "STAR3D": 1526,
+   "no_base_pair": 8593,
+   "tie": 1549,
+   "Rfam": 2849
+  },
+  "verdict": {
+   "geometry_only_STAR3D": 10476,
+   "both_STAR3D": 1294,
+   "geometry_only_Rfam": 2725,
+   "both_Rfam": 379,
+   "conflict": 2702,
+   "undecided": 3
+  },
+  "verdict_by_outcome": {
+   "different": {
+    "geometry_only_STAR3D": 5228,
+    "both_STAR3D": 981,
+    "geometry_only_Rfam": 1860,
+    "both_Rfam": 309,
+    "conflict": 1038,
+    "undecided": 1
+   },
+   "rfam_only": {
+    "geometry_only_STAR3D": 4770,
+    "geometry_only_Rfam": 351,
+    "conflict": 1616,
+    "both_Rfam": 70,
+    "undecided": 2
+   },
+   "star3d_only": {
+    "both_STAR3D": 313,
+    "geometry_only_STAR3D": 478,
+    "geometry_only_Rfam": 514,
+    "conflict": 48
+   }
+  },
+  "verdict_by_family": {
+   "RF00001": {
+    "geometry_only_STAR3D": 2350,
+    "both_STAR3D": 854,
+    "geometry_only_Rfam": 640,
+    "both_Rfam": 102,
+    "conflict": 390
+   },
+   "RF00002": {
+    "geometry_only_STAR3D": 402,
+    "geometry_only_Rfam": 119,
+    "both_Rfam": 17,
+    "conflict": 9,
+    "both_STAR3D": 20
+   },
+   "RF00005": {
+    "geometry_only_STAR3D": 5609,
+    "both_STAR3D": 290,
+    "geometry_only_Rfam": 1883,
+    "conflict": 735,
+    "both_Rfam": 252,
+    "undecided": 1
+   },
+   "RF00023": {
+    "conflict": 60,
+    "geometry_only_STAR3D": 547,
+    "geometry_only_Rfam": 7,
+    "both_STAR3D": 12
+   },
+   "RF00029": {
+    "conflict": 9,
+    "geometry_only_STAR3D": 40,
+    "both_STAR3D": 4,
+    "geometry_only_Rfam": 4,
+    "both_Rfam": 1,
+    "undecided": 2
+   },
+   "RF00162": {
+    "both_STAR3D": 80,
+    "geometry_only_STAR3D": 1290,
+    "conflict": 1484,
+    "geometry_only_Rfam": 13
+   },
+   "RF00169": {
+    "geometry_only_STAR3D": 14,
+    "geometry_only_Rfam": 14,
+    "conflict": 2,
+    "both_STAR3D": 2
+   },
+   "RF00522": {
+    "geometry_only_STAR3D": 14,
+    "geometry_only_Rfam": 11,
+    "both_STAR3D": 10
+   },
+   "RF01852": {
+    "geometry_only_Rfam": 34,
+    "both_Rfam": 7,
+    "geometry_only_STAR3D": 210,
+    "both_STAR3D": 22,
+    "conflict": 13
+   }
+  }
+ },
+ "geometry_sensitivity": {
+  "c1|star3d|0.0": {
+   "n": 9417,
+   "STAR3D": 7063,
+   "Rfam": 2353,
+   "indistinguishable": 1,
+   "no_coordinates": 0,
+   "star3d_share_of_decided": 75.0,
+   "agrees_with_primary": 100.0
+  },
+  "c1|star3d|0.5": {
+   "n": 9417,
+   "STAR3D": 6758,
+   "Rfam": 2058,
+   "indistinguishable": 601,
+   "no_coordinates": 0,
+   "star3d_share_of_decided": 76.7,
+   "agrees_with_primary": 100.0
+  },
+  "c1|star3d|1.0": {
+   "n": 9417,
+   "STAR3D": 6413,
+   "Rfam": 1824,
+   "indistinguishable": 1180,
+   "no_coordinates": 0,
+   "star3d_share_of_decided": 77.9,
+   "agrees_with_primary": 100.0
+  },
+  "c1|star3d|2.0": {
+   "n": 9417,
+   "STAR3D": 5587,
+   "Rfam": 1378,
+   "indistinguishable": 2452,
+   "no_coordinates": 0,
+   "star3d_share_of_decided": 80.2,
+   "agrees_with_primary": 100.0
+  },
+  "c1|consensus|0.0": {
+   "n": 9417,
+   "STAR3D": 5669,
+   "Rfam": 2825,
+   "indistinguishable": 0,
+   "no_coordinates": 923,
+   "star3d_share_of_decided": 66.7,
+   "agrees_with_primary": 91.5
+  },
+  "c1|consensus|0.5": {
+   "n": 9417,
+   "STAR3D": 5364,
+   "Rfam": 2565,
+   "indistinguishable": 565,
+   "no_coordinates": 923,
+   "star3d_share_of_decided": 67.7,
+   "agrees_with_primary": 93.6
+  },
+  "c1|consensus|1.0": {
+   "n": 9417,
+   "STAR3D": 5031,
+   "Rfam": 2309,
+   "indistinguishable": 1154,
+   "no_coordinates": 923,
+   "star3d_share_of_decided": 68.5,
+   "agrees_with_primary": 94.9
+  },
+  "c1|consensus|2.0": {
+   "n": 9417,
+   "STAR3D": 4187,
+   "Rfam": 1841,
+   "indistinguishable": 2466,
+   "no_coordinates": 923,
+   "star3d_share_of_decided": 69.5,
+   "agrees_with_primary": 96.6
+  },
+  "c1|local|0.0": {
+   "n": 9417,
+   "STAR3D": 3664,
+   "Rfam": 2651,
+   "indistinguishable": 1,
+   "no_coordinates": 3101,
+   "star3d_share_of_decided": 58.0,
+   "agrees_with_primary": 82.3
+  },
+  "c1|local|0.5": {
+   "n": 9417,
+   "STAR3D": 3393,
+   "Rfam": 2391,
+   "indistinguishable": 532,
+   "no_coordinates": 3101,
+   "star3d_share_of_decided": 58.7,
+   "agrees_with_primary": 84.9
+  },
+  "c1|local|1.0": {
+   "n": 9417,
+   "STAR3D": 3115,
+   "Rfam": 2137,
+   "indistinguishable": 1064,
+   "no_coordinates": 3101,
+   "star3d_share_of_decided": 59.3,
+   "agrees_with_primary": 87.2
+  },
+  "c1|local|2.0": {
+   "n": 9417,
+   "STAR3D": 2611,
+   "Rfam": 1685,
+   "indistinguishable": 2020,
+   "no_coordinates": 3101,
+   "star3d_share_of_decided": 60.8,
+   "agrees_with_primary": 90.5
+  },
+  "c1|unbiased|0.0": {
+   "n": 9417,
+   "STAR3D": 5119,
+   "Rfam": 3374,
+   "indistinguishable": 1,
+   "no_coordinates": 923,
+   "star3d_share_of_decided": 60.3,
+   "agrees_with_primary": 83.0
+  },
+  "c1|unbiased|0.5": {
+   "n": 9417,
+   "STAR3D": 4763,
+   "Rfam": 3041,
+   "indistinguishable": 690,
+   "no_coordinates": 923,
+   "star3d_share_of_decided": 61.0,
+   "agrees_with_primary": 85.6
+  },
+  "c1|unbiased|1.0": {
+   "n": 9417,
+   "STAR3D": 4410,
+   "Rfam": 2729,
+   "indistinguishable": 1355,
+   "no_coordinates": 923,
+   "star3d_share_of_decided": 61.8,
+   "agrees_with_primary": 87.7
+  },
+  "c1|unbiased|2.0": {
+   "n": 9417,
+   "STAR3D": 3656,
+   "Rfam": 2159,
+   "indistinguishable": 2679,
+   "no_coordinates": 923,
+   "star3d_share_of_decided": 62.9,
+   "agrees_with_primary": 90.7
+  },
+  "base|star3d|0.0": {
+   "n": 9417,
+   "STAR3D": 6548,
+   "Rfam": 2851,
+   "indistinguishable": 1,
+   "no_coordinates": 17,
+   "star3d_share_of_decided": 69.7,
+   "agrees_with_primary": 89.4
+  },
+  "base|star3d|0.5": {
+   "n": 9417,
+   "STAR3D": 6126,
+   "Rfam": 2447,
+   "indistinguishable": 827,
+   "no_coordinates": 17,
+   "star3d_share_of_decided": 71.5,
+   "agrees_with_primary": 92.4
+  },
+  "base|star3d|1.0": {
+   "n": 9417,
+   "STAR3D": 5666,
+   "Rfam": 2072,
+   "indistinguishable": 1662,
+   "no_coordinates": 17,
+   "star3d_share_of_decided": 73.2,
+   "agrees_with_primary": 94.7
+  },
+  "base|star3d|2.0": {
+   "n": 9417,
+   "STAR3D": 4693,
+   "Rfam": 1444,
+   "indistinguishable": 3263,
+   "no_coordinates": 17,
+   "star3d_share_of_decided": 76.5,
+   "agrees_with_primary": 97.2
+  },
+  "base|consensus|0.0": {
+   "n": 9417,
+   "STAR3D": 5170,
+   "Rfam": 3307,
+   "indistinguishable": 0,
+   "no_coordinates": 940,
+   "star3d_share_of_decided": 61.0,
+   "agrees_with_primary": 83.7
+  },
+  "base|consensus|0.5": {
+   "n": 9417,
+   "STAR3D": 4750,
+   "Rfam": 2949,
+   "indistinguishable": 778,
+   "no_coordinates": 940,
+   "star3d_share_of_decided": 61.7,
+   "agrees_with_primary": 86.6
+  },
+  "base|consensus|1.0": {
+   "n": 9417,
+   "STAR3D": 4327,
+   "Rfam": 2605,
+   "indistinguishable": 1545,
+   "no_coordinates": 940,
+   "star3d_share_of_decided": 62.4,
+   "agrees_with_primary": 89.3
+  },
+  "base|consensus|2.0": {
+   "n": 9417,
+   "STAR3D": 3385,
+   "Rfam": 1922,
+   "indistinguishable": 3170,
+   "no_coordinates": 940,
+   "star3d_share_of_decided": 63.8,
+   "agrees_with_primary": 92.8
+  },
+  "base|local|0.0": {
+   "n": 9417,
+   "STAR3D": 3442,
+   "Rfam": 2860,
+   "indistinguishable": 0,
+   "no_coordinates": 3115,
+   "star3d_share_of_decided": 54.6,
+   "agrees_with_primary": 77.4
+  },
+  "base|local|0.5": {
+   "n": 9417,
+   "STAR3D": 3138,
+   "Rfam": 2549,
+   "indistinguishable": 615,
+   "no_coordinates": 3115,
+   "star3d_share_of_decided": 55.2,
+   "agrees_with_primary": 80.0
+  },
+  "base|local|1.0": {
+   "n": 9417,
+   "STAR3D": 2848,
+   "Rfam": 2274,
+   "indistinguishable": 1180,
+   "no_coordinates": 3115,
+   "star3d_share_of_decided": 55.6,
+   "agrees_with_primary": 82.5
+  },
+  "base|local|2.0": {
+   "n": 9417,
+   "STAR3D": 2296,
+   "Rfam": 1727,
+   "indistinguishable": 2279,
+   "no_coordinates": 3115,
+   "star3d_share_of_decided": 57.1,
+   "agrees_with_primary": 86.3
+  },
+  "base|unbiased|0.0": {
+   "n": 9417,
+   "STAR3D": 4793,
+   "Rfam": 3684,
+   "indistinguishable": 0,
+   "no_coordinates": 940,
+   "star3d_share_of_decided": 56.5,
+   "agrees_with_primary": 77.9
+  },
+  "base|unbiased|0.5": {
+   "n": 9417,
+   "STAR3D": 4368,
+   "Rfam": 3269,
+   "indistinguishable": 840,
+   "no_coordinates": 940,
+   "star3d_share_of_decided": 57.2,
+   "agrees_with_primary": 80.6
+  },
+  "base|unbiased|1.0": {
+   "n": 9417,
+   "STAR3D": 3952,
+   "Rfam": 2903,
+   "indistinguishable": 1622,
+   "no_coordinates": 940,
+   "star3d_share_of_decided": 57.7,
+   "agrees_with_primary": 83.0
+  },
+  "base|unbiased|2.0": {
+   "n": 9417,
+   "STAR3D": 3109,
+   "Rfam": 2156,
+   "indistinguishable": 3212,
+   "no_coordinates": 940,
+   "star3d_share_of_decided": 59.1,
+   "agrees_with_primary": 86.7
+  },
+  "backbone|star3d|0.0": {
+   "n": 9417,
+   "STAR3D": 7267,
+   "Rfam": 2150,
+   "indistinguishable": 0,
+   "no_coordinates": 0,
+   "star3d_share_of_decided": 77.2,
+   "agrees_with_primary": 90.7
+  },
+  "backbone|star3d|0.5": {
+   "n": 9417,
+   "STAR3D": 6987,
+   "Rfam": 1881,
+   "indistinguishable": 549,
+   "no_coordinates": 0,
+   "star3d_share_of_decided": 78.8,
+   "agrees_with_primary": 92.8
+  },
+  "backbone|star3d|1.0": {
+   "n": 9417,
+   "STAR3D": 6636,
+   "Rfam": 1641,
+   "indistinguishable": 1140,
+   "no_coordinates": 0,
+   "star3d_share_of_decided": 80.2,
+   "agrees_with_primary": 94.4
+  },
+  "backbone|star3d|2.0": {
+   "n": 9417,
+   "STAR3D": 5773,
+   "Rfam": 1180,
+   "indistinguishable": 2464,
+   "no_coordinates": 0,
+   "star3d_share_of_decided": 83.0,
+   "agrees_with_primary": 96.9
+  },
+  "backbone|consensus|0.0": {
+   "n": 9417,
+   "STAR3D": 5879,
+   "Rfam": 2614,
+   "indistinguishable": 1,
+   "no_coordinates": 923,
+   "star3d_share_of_decided": 69.2,
+   "agrees_with_primary": 86.2
+  },
+  "backbone|consensus|0.5": {
+   "n": 9417,
+   "STAR3D": 5583,
+   "Rfam": 2366,
+   "indistinguishable": 545,
+   "no_coordinates": 923,
+   "star3d_share_of_decided": 70.2,
+   "agrees_with_primary": 88.0
+  },
+  "backbone|consensus|1.0": {
+   "n": 9417,
+   "STAR3D": 5207,
+   "Rfam": 2116,
+   "indistinguishable": 1171,
+   "no_coordinates": 923,
+   "star3d_share_of_decided": 71.1,
+   "agrees_with_primary": 89.6
+  },
+  "backbone|consensus|2.0": {
+   "n": 9417,
+   "STAR3D": 4280,
+   "Rfam": 1662,
+   "indistinguishable": 2552,
+   "no_coordinates": 923,
+   "star3d_share_of_decided": 72.0,
+   "agrees_with_primary": 92.6
+  },
+  "backbone|local|0.0": {
+   "n": 9417,
+   "STAR3D": 3747,
+   "Rfam": 2569,
+   "indistinguishable": 0,
+   "no_coordinates": 3101,
+   "star3d_share_of_decided": 59.3,
+   "agrees_with_primary": 79.0
+  },
+  "backbone|local|0.5": {
+   "n": 9417,
+   "STAR3D": 3483,
+   "Rfam": 2261,
+   "indistinguishable": 572,
+   "no_coordinates": 3101,
+   "star3d_share_of_decided": 60.6,
+   "agrees_with_primary": 81.2
+  },
+  "backbone|local|1.0": {
+   "n": 9417,
+   "STAR3D": 3225,
+   "Rfam": 1987,
+   "indistinguishable": 1104,
+   "no_coordinates": 3101,
+   "star3d_share_of_decided": 61.9,
+   "agrees_with_primary": 83.4
+  },
+  "backbone|local|2.0": {
+   "n": 9417,
+   "STAR3D": 2668,
+   "Rfam": 1533,
+   "indistinguishable": 2115,
+   "no_coordinates": 3101,
+   "star3d_share_of_decided": 63.5,
+   "agrees_with_primary": 87.4
+  },
+  "backbone|unbiased|0.0": {
+   "n": 9417,
+   "STAR3D": 5206,
+   "Rfam": 3287,
+   "indistinguishable": 1,
+   "no_coordinates": 923,
+   "star3d_share_of_decided": 61.3,
+   "agrees_with_primary": 79.9
+  },
+  "backbone|unbiased|0.5": {
+   "n": 9417,
+   "STAR3D": 4863,
+   "Rfam": 2908,
+   "indistinguishable": 723,
+   "no_coordinates": 923,
+   "star3d_share_of_decided": 62.6,
+   "agrees_with_primary": 81.9
+  },
+  "backbone|unbiased|1.0": {
+   "n": 9417,
+   "STAR3D": 4503,
+   "Rfam": 2554,
+   "indistinguishable": 1437,
+   "no_coordinates": 923,
+   "star3d_share_of_decided": 63.8,
+   "agrees_with_primary": 84.0
+  },
+  "backbone|unbiased|2.0": {
+   "n": 9417,
+   "STAR3D": 3690,
+   "Rfam": 1985,
+   "indistinguishable": 2819,
+   "no_coordinates": 923,
+   "star3d_share_of_decided": 65.0,
+   "agrees_with_primary": 87.4
+  }
+ },
+ "base_pair_annotators": {
+  "fr3d": {
+   "kept_by_neither": 3062,
+   "STAR3D": 1526,
+   "no_base_pair": 8593,
+   "tie": 1549,
+   "Rfam": 2849
+  },
+  "mca": {
+   "kept_by_neither": 3538,
+   "STAR3D": 1582,
+   "Rfam": 3169,
+   "no_base_pair": 7319,
+   "tie": 1971
+  },
+  "both_decided": 3789,
+  "agree": 3789
+ },
+ "concordance": {
+  "both_decided": 4375,
+  "agree": 1673
+ },
+ "frame_check": {
+  "STAR3D->STAR3D": 5548,
+  "Rfam->Rfam": 2226,
+  "STAR3D->Rfam": 598,
+  "Rfam->STAR3D": 121,
+  "STAR3D->no_coordinates": 917,
+  "Rfam->no_coordinates": 6,
+  "tie->Rfam": 1
+ },
+ "frame_check_local": {
+  "STAR3D->Rfam": 956,
+  "STAR3D->STAR3D": 3503,
+  "Rfam->Rfam": 1694,
+  "Rfam->STAR3D": 161,
+  "STAR3D->no_coordinates": 2603,
+  "Rfam->no_coordinates": 498,
+  "tie->Rfam": 1,
+  "STAR3D->tie": 1
+ },
+ "one_method_only": {
+  "rfam_only": {
+   "star3d": {
+    "STAR3D": 6386,
+    "Rfam": 421,
+    "no_coordinates": 2
+   },
+   "consensus": {
+    "STAR3D": 3348,
+    "Rfam": 554,
+    "no_coordinates": 2907
+   },
+   "local": {
+    "STAR3D": 1830,
+    "no_coordinates": 4361,
+    "Rfam": 618
+   },
+   "unbiased": {
+    "STAR3D": 3121,
+    "Rfam": 781,
+    "no_coordinates": 2907
+   }
+  },
+  "star3d_only": {
+   "star3d": {
+    "STAR3D": 791,
+    "Rfam": 562
+   },
+   "consensus": {
+    "STAR3D": 701,
+    "Rfam": 565,
+    "no_coordinates": 87
+   },
+   "local": {
+    "Rfam": 512,
+    "STAR3D": 555,
+    "no_coordinates": 286
+   },
+   "unbiased": {
+    "Rfam": 587,
+    "STAR3D": 679,
+    "no_coordinates": 87
+   }
+  }
+ },
+ "unbiased_frame_used": {
+  "local": 9832,
+  "consensus": 3832,
+  "none": 3915
+ },
+ "recommended": {
+  "definition": "geometry: C1' in a superposition fitted only on correspondences both methods share (local, within +-10 residues, where >= 5 exist; otherwise global), closer partner by more than 1.0 A (one-method residues: partner within 4.0 A); base pairs: FR3D, same Leontis-Westhof class",
+  "geometry": {
+   "STAR3D": 8210,
+   "Rfam": 4097,
+   "indistinguishable": 1355,
+   "no_coordinates": 3917
+  },
+  "base_pairs": {
+   "kept_by_neither": 3062,
+   "STAR3D": 1526,
+   "no_base_pair": 8593,
+   "tie": 1549,
+   "Rfam": 2849
+  },
+  "verdict": {
+   "geometry_only_STAR3D": 6517,
+   "conflict": 942,
+   "geometry_only_Rfam": 3384,
+   "both_STAR3D": 1030,
+   "undecided": 3303,
+   "both_Rfam": 434,
+   "base_pairs_only_STAR3D": 217,
+   "base_pairs_only_Rfam": 1752
+  },
+  "verdict_by_outcome": {
+   "different": {
+    "geometry_only_Rfam": 2165,
+    "both_STAR3D": 769,
+    "geometry_only_STAR3D": 3292,
+    "undecided": 1632,
+    "both_Rfam": 340,
+    "conflict": 573,
+    "base_pairs_only_STAR3D": 172,
+    "base_pairs_only_Rfam": 474
+   },
+   "rfam_only": {
+    "geometry_only_STAR3D": 2807,
+    "geometry_only_Rfam": 687,
+    "conflict": 314,
+    "both_Rfam": 94,
+    "base_pairs_only_Rfam": 1278,
+    "undecided": 1629
+   },
+   "star3d_only": {
+    "conflict": 55,
+    "both_STAR3D": 261,
+    "geometry_only_STAR3D": 418,
+    "geometry_only_Rfam": 532,
+    "undecided": 42,
+    "base_pairs_only_STAR3D": 45
+   }
+  },
+  "verdict_by_family": {
+   "RF00001": {
+    "geometry_only_STAR3D": 1964,
+    "conflict": 312,
+    "geometry_only_Rfam": 639,
+    "both_STAR3D": 769,
+    "undecided": 387,
+    "both_Rfam": 107,
+    "base_pairs_only_STAR3D": 53,
+    "base_pairs_only_Rfam": 105
+   },
+   "RF00002": {
+    "geometry_only_STAR3D": 313,
+    "geometry_only_Rfam": 185,
+    "undecided": 23,
+    "both_Rfam": 17,
+    "conflict": 8,
+    "both_STAR3D": 19,
+    "base_pairs_only_Rfam": 1,
+    "base_pairs_only_STAR3D": 1
+   },
+   "RF00005": {
+    "geometry_only_STAR3D": 4024,
+    "both_STAR3D": 215,
+    "undecided": 994,
+    "geometry_only_Rfam": 2475,
+    "conflict": 593,
+    "base_pairs_only_STAR3D": 50,
+    "both_Rfam": 302,
+    "base_pairs_only_Rfam": 117
+   },
+   "RF00023": {
+    "base_pairs_only_Rfam": 60,
+    "undecided": 554,
+    "base_pairs_only_STAR3D": 12
+   },
+   "RF00029": {
+    "conflict": 10,
+    "geometry_only_STAR3D": 29,
+    "both_STAR3D": 2,
+    "geometry_only_Rfam": 14,
+    "undecided": 3,
+    "both_Rfam": 2
+   },
+   "RF00162": {
+    "base_pairs_only_STAR3D": 96,
+    "undecided": 1303,
+    "base_pairs_only_Rfam": 1468
+   },
+   "RF00169": {
+    "geometry_only_STAR3D": 3,
+    "geometry_only_Rfam": 22,
+    "undecided": 3,
+    "conflict": 4
+   },
+   "RF00522": {
+    "geometry_only_STAR3D": 13,
+    "geometry_only_Rfam": 8,
+    "undecided": 4,
+    "both_STAR3D": 9,
+    "base_pairs_only_STAR3D": 1
+   },
+   "RF01852": {
+    "geometry_only_STAR3D": 171,
+    "geometry_only_Rfam": 41,
+    "both_Rfam": 6,
+    "undecided": 32,
+    "base_pairs_only_STAR3D": 4,
+    "base_pairs_only_Rfam": 1,
+    "conflict": 15,
+    "both_STAR3D": 16
+   }
+  },
+  "concordance": {
+   "both_decided": 2406,
+   "agree": 1464
+  }
+ },
+ "checks": {
+  "c1_star3d_checked": 9417,
+  "c1_star3d_reproduced": 9417,
+  "c1_consensus_checked": 8494,
+  "c1_consensus_reproduced": 8494
+ }
+}
