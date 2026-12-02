@@ -125,6 +125,11 @@ const F = {
   summary: { p: "repo:outputs_realign/r4/summary.json",
     d: "Totals over all pairs from r4_analysis.py: pairs and aligned pairs, correspondences by method, consistent correspondences, disagreements by kind, the disagreement rate and the outcome of the geometric assessment in both superpositions.",
     peek: { k: "lines", n: 30 }, read: "JSON object; all percentages are derived from these totals." },
+  evalres: { p: "repo:outputs_realign/r4/evaluation_residues.tsv.gz",
+    d: "Systematic evaluation, one row per residue whose two alignments differ (both RNAs): its Rfam and STAR3D partners, C1′, base-centroid and backbone-centroid distances to each partner in STAR3D's superposition, in a global and a local superposition fitted on the shared correspondences, the frame used for the verdict, and the base pairs it forms with how many each alignment keeps (FR3D, MC-Annotate).",
+    read: "outcome: different, rfam_only, star3d_only; d_<method>_<representative>_<frame>: distance in Å; unbiased_frame: local, consensus or none; bp_n/bp_rfam/bp_star3d: base pairs formed / kept by Rfam / kept by STAR3D." },
+  evaljson: { p: "repo:outputs_realign/r4/evaluation.json",
+    d: "Summary of the systematic evaluation: verdicts by criterion and combined, by kind of discrepancy and by family, sensitivity of the proximity verdict to the superposition, residue representative and margin, annotator agreement, and the checks against the distances of r4_analysis.py." },
   metrics: { p: "repo:outputs_realign/r4/metrics.json",
     d: "Final comparison metrics from r4b_metrics.py: consistent and differing correspondences and the disagreement for all aligned pairs and by STAR3D coverage (≥ 90%, < 90%), the kinds of differing correspondences, base-pair statistics per annotator and type (consistent, at a disagreement, rates A and B) and the geometric refinement candidates.",
     peek: { k: "lines", n: 24 }, read: "JSON object; disagreement_pct = 100 × differing / (consistent + differing)." },
@@ -157,6 +162,6 @@ window.IO = {
   s7: { inputs: [T(F.pairs, { why: "Selected pairs (RNA A = query, RNA B = target)." }), T(F.staged, { why: "STAR3D identifiers and chain labels." }), T(F.inputs, { why: "Region-restricted structures." }), T(F.star3d, { why: "STAR3D v1.2 with bundled MC-Annotate." })],
         outputs: [T(F.jobs, { next: "Step 8." }), T(F.aln, { next: "Step 8." }), T(F.mca, { next: "Step 8 (MC-Annotate base pairs)." }), T(F.runrec), T(F.s2, { next: "Supplementary; not used for the main results." })] },
   s8: { inputs: [T(F.jobs, { why: "Selected pairs and their STAR3D jobs." }), T(F.aln, { why: "STAR3D matchings and superposed coordinates." }), T(F.seedrows, { why: "Alignment columns that define the Rfam matchings." }), T(F.staged, { why: "Residue mapping of each structure file to the mmCIF." }), T(F.mca, { why: "MC-Annotate base pairs of each structure." })],
-        outputs: [T(F.fr3d), T(F.pairres), T(F.incons), T(F.bp), T(F.geo), T(F.summary), T(F.metrics), T(F.fammetrics), T(F.figs)] }
+        outputs: [T(F.fr3d), T(F.pairres), T(F.incons), T(F.bp), T(F.geo), T(F.evalres, { next: "Results browser: verdict of every discrepancy." }), T(F.evaljson, { next: "Figure 10, results browser." }), T(F.summary), T(F.metrics), T(F.fammetrics), T(F.figs)] }
 };
 })();

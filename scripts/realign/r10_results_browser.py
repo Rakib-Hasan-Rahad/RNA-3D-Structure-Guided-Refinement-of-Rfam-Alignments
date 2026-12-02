@@ -37,6 +37,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, HERE)
 import r7_results_site as R7  # noqa: E402  (figure captions, family names)
+import r4c_evaluation as EV  # noqa: E402  (verdict rules of the systematic evaluation)
 
 P = lambda *a: os.path.join(ROOT, *a)  # noqa: E731
 R = lambda *a: P("outputs_realign", *a)  # noqa: E731
@@ -83,9 +84,10 @@ STEPS = [
      "residues it aligns; a pair it cannot align (no similar stacks) is reported, not counted as disagreement."),
     ("s8", "8", "Comparison of Rfam and STAR3D alignments",
      "Correspondences: Rfam, residues in the same seed column; STAR3D, its residue mapping. Consistent = made by both; "
-     "differing = made by one only (four kinds). <b>Disagreement = differing / (consistent + differing)</b>. Every difference "
-     "is assessed with base pairs (FR3D, MC-Annotate; kept or not by each alignment) and with C1′–C1′ distances after "
-     "superposition."),
+     "differing = made by one only (Rfam only or STAR3D only). <b>Disagreement = differing / (consistent + differing)</b>. Every discrepancy "
+     "is then evaluated by two complementary criteria: spatial proximity of the aligned nucleotides (C1′ distance to each "
+     "proposed partner in a superposition fitted on the correspondences both methods share; closer by more than 1.0 Å) and "
+     "conservation of their base pairs (FR3D; same Leontis–Westhof class), combined into one verdict per residue."),
 ]
 LIMITATIONS = [
     "Neither alignment is ground truth: a difference is a candidate for investigation, not an error of either method.",
@@ -99,8 +101,10 @@ LIMITATIONS = [
     "with other tRNAs show real structural divergence.",
     "There is no resolution cutoff: one tmRNA structure is a 13 Å cryo-EM model.",
     "The structures used for a sequence are chosen by resolution, which does not guarantee a typical or complete fold.",
-    "Distances are measured in STAR3D's superposition, which is fitted on STAR3D's own correspondences and therefore favours "
-    "them; the analysis also reports a superposition fitted only on the correspondences both methods share.",
+    "STAR3D's own superposition is fitted on STAR3D's correspondences and favours them (STAR3D partner closer for 77.9% of "
+    "decided residues, against 61.8% in a superposition fitted on the shared correspondences); verdicts therefore use the "
+    "shared superposition, which does not exist for pairs with fewer than 3 shared correspondences (e.g. SAM-I).",
+    "The two criteria often disagree (they agree for 61% of residues where both decide); a correction should rest on both.",
 ]
 
 
@@ -227,6 +231,17 @@ def main():
         bp = pd.read_csv(os.path.join(S["r4"], "base_pairs.tsv.gz"), sep="\t", dtype=str).fillna("")
         geo = pd.read_csv(os.path.join(S["r4"], "geometry.tsv.gz"), sep="\t", dtype=str).fillna("")
         bpg, geg = dict(tuple(bp.groupby("pair_id"))), dict(tuple(geo.groupby("pair_id")))
+        # systematic evaluation (r4c_evaluation.py): per residue, frame, C1' distances and the two verdicts
+        evr = collections.defaultdict(dict)
+        for r in rd(os.path.join(S["r4"], "evaluation_residues.tsv.gz")):
+            for k, v in list(r.items()):
+                if k.startswith("d_"):
+                    r[k] = float(v) if v not in ("", "None") else None
+                elif k.startswith("bp_") or k == "local_fit_n":
+                    r[k] = int(v)
+            g, b = EV.geo_verdict(r, "c1", "unbiased", 1.0), EV.bp_verdict(r)
+            evr[(r["pair_id"], r["side"])][r["residue"]] = [r["unbiased_frame"], r["d_rfam_c1_unbiased"], r["d_star3d_c1_unbiased"], g, b,
+                                                           EV.combine(g, b), r["bp_n_fr3d"], r["bp_rfam_fr3d"], r["bp_star3d_fr3d"]]
         ver = collections.Counter()
         problems, index = [], []
         for j in jobs:
@@ -319,6 +334,7 @@ def main():
                            c1=dict(A=c1[0], B=c1[1]), structure=f"data/{key}/structures/{pid}.pdb", aln=f"data/{key}/alignments/{pid}.aln")
                 shutil.copy2(alnf + ".pdb", os.path.join(D, "structures", pid + ".pdb"))
                 shutil.copy2(alnf, os.path.join(D, "alignments", pid + ".aln"))
+            det["evaluation"] = dict(A=evr.get((pid, "A"), {}), B=evr.get((pid, "B"), {}))
             b = bpg.get(pid)
             det["base_pairs"] = b[["annotator", "side", "i", "j", "cls", "letters", "type", "status", "rfam_same_class", "star3d_same_class",
                                    "joint", "residues_differing"]].values.tolist() if b is not None else []
@@ -366,7 +382,11 @@ def main():
         notes = dict(sam_i=dict(pairs=len(sam), pct=rate(sam), cov=round(statistics.median(p["cov"] for p in sam), 2) if sam else None),
                      mito=dict(pairs=len(mt_), pct=rate(mt_), other_trna=rate([p for p in okp if p["fam"] == "RF00005" and not p["mito"]])))
         figs = []
-        for f, t, c in R7.CAPTIONS:
+        caps = list(R7.CAPTIONS) + [("fig10_evaluation", "Systematic evaluation of the discrepancies",
+            "(a) Spatial proximity: residue A84 of 9J1M B lies 0.4 Å from its STAR3D partner and 8.8 Å from its Rfam partner (C1′, superposition fitted on the correspondences both methods share). "
+            "(b) Base-pair conservation: the C83–G88 base pair of 9J1M B is kept by the STAR3D alignment and not by the Rfam alignment. (c) Share of decided proximity verdicts won by STAR3D, by superposition and residue representative: "
+            "STAR3D's own superposition favours its own partners. (d) Verdict of every residue whose alignments differ (both RNAs): matched to different partners, aligned by Rfam only, or by STAR3D only. (e) Agreement of the two criteria where both decide. STAR3D default parameters.")]
+        for f, t, c in caps:
             src = os.path.join(S["fig"], f + ".png")
             if not os.path.exists(src):
                 continue
@@ -385,7 +405,12 @@ def main():
                             sources=dict(alignments=os.path.relpath(S["aln"], ROOT), comparison=os.path.relpath(S["r4"], ROOT),
                                          run_record=os.path.relpath(S["run"], ROOT), run_record_sha256=sha(S["run"])))
         json.dump(verification, open(os.path.join(D, "verification.json"), "w"), indent=1)
-        json.dump(dict(summary=summ, metrics=mt, funnel=funnel, basepairs=bps, families=famrows, sensitivity=sens, notes=notes,
+        ev = json.load(open(os.path.join(S["r4"], "evaluation.json")))
+        evaluation = dict(residues=ev["residues"], by_outcome=ev["by_outcome"], frames=ev["unbiased_frame_used"], verdict=ev["recommended"]["verdict"],
+                          verdict_by_outcome=ev["recommended"]["verdict_by_outcome"], concordance=ev["recommended"]["concordance"],
+                          concordance_star3d_frame=ev["concordance"], annotators=ev["base_pair_annotators"],
+                          share={f: {t: ev["geometry_sensitivity"][f"{t}|{f}|1.0"]["star3d_share_of_decided"] for t in ("c1", "base", "backbone")} for f in ("star3d", "consensus", "local", "unbiased")})
+        json.dump(dict(summary=summ, metrics=mt, funnel=funnel, basepairs=bps, families=famrows, sensitivity=sens, notes=notes, evaluation=evaluation,
                        figures=figs, verification=verification), open(os.path.join(D, "site.json"), "w"), indent=1)
         print(key, dict(ver))
 

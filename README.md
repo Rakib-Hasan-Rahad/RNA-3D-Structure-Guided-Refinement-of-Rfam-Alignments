@@ -42,6 +42,7 @@ top shows the results for STAR3D default parameters or minimum stack size 2.
 | Canonical base pairs kept at a disagreement, Rfam / STAR3D (FR3D) | 54.4% / 38.7% | 42.0% / 53.9% |
 | Noncanonical base pairs kept at a disagreement, Rfam / STAR3D (FR3D) | 19.1% / 21.9% | 12.7% / 26.7% |
 | Residues whose STAR3D partner is closer in both superpositions | 5,548 (326 pairs) | 6,218 (349 pairs) |
+| Discrepancies (residues of both RNAs) supported by both proximity and base pairs: STAR3D / Rfam | 1,030 / 434 | 1,243 / 394 |
 
 *Consistent*: a correspondence made by both methods; *differing*: made by one method only (its residues are matched
 elsewhere, or left unaligned, by the other). Pairs without a STAR3D alignment are not counted as disagreement.
@@ -53,6 +54,12 @@ mitochondrial tRNAs. Without SAM-I and the mitochondrial tRNA pairs the default 
 *M. smegmatis* (9N5T B). A realignment of seed row X55251.1/3-116 derived from STAR3D agrees with STAR3D at 9 of 9
 residues (Rfam 0), keeps the 4 helix V base pairs of 9J1M (Rfam 0), leaves the fit to Rfam's consensus structure
 unchanged, and gives the row the residue/gap pattern of 6 other seed rows (the current pattern is unique to this row).
+
+**Systematic evaluation of the discrepancies.** Every residue whose two alignments differ is judged by two
+complementary criteria: spatial proximity of the aligned nucleotides (C1′ distance to each proposed partner, in a
+superposition fitted only on the correspondences both methods share, because STAR3D's own superposition favours its own
+partners) and conservation of their base pairs (FR3D). Results: `outputs_realign/r4/evaluation.json`, figure 10;
+rules and checks: methodology site, Step 8.
 
 ## Verification
 - The whole pipeline was rerun from scratch on 2 Dec 2026 without reusing earlier files (staging, STAR3D preprocessing

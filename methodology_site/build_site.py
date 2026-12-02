@@ -82,6 +82,30 @@ def facts():
                        geoc_star3d=s4["geometry_consensus_frame"]["STAR3D"], geoc_rfam=s4["geometry_consensus_frame"]["Rfam"])
     # base-pair statistics: base pairs whose two residues are matched by both methods (computed in r4b_metrics.py)
     fx["metrics"] = json.load(open(P("outputs_realign", "r4", "metrics.json")))
+    # systematic evaluation of the discrepancies (r4c_evaluation.py), default and minimum stack size 2
+    def evfacts(r4):
+        ev = json.load(open(P(*r4, "evaluation.json")))
+        G, rec = ev["geometry_sensitivity"], ev["recommended"]
+        sh = lambda k: G[k]["star3d_share_of_decided"]  # noqa: E731
+        V = rec["verdict"]
+        cnt = lambda *ks: sum(V.get(k, 0) for k in ks)  # noqa: E731
+        return dict(residues=ev["residues"], different=ev["by_outcome"]["different"], rfam_only=ev["by_outcome"]["rfam_only"],
+                    star3d_only=ev["by_outcome"]["star3d_only"], frames=ev["unbiased_frame_used"],
+                    star3d_frame=sh("c1|star3d|0.0"), global_frame=sh("c1|consensus|0.0"), local_frame=sh("c1|local|0.0"),
+                    unbiased=sh("c1|unbiased|1.0"), unbiased_star3d=G["c1|unbiased|1.0"]["STAR3D"], unbiased_rfam=G["c1|unbiased|1.0"]["Rfam"],
+                    unbiased_indist=G["c1|unbiased|1.0"]["indistinguishable"], unbiased_none=G["c1|unbiased|1.0"]["no_coordinates"],
+                    base_agree=G["base|unbiased|1.0"]["agrees_with_primary"], base_share=sh("base|unbiased|1.0"),
+                    backbone_share=sh("backbone|star3d|0.0"),
+                    both_star3d=V.get("both_STAR3D", 0), both_rfam=V.get("both_Rfam", 0), conflict=V.get("conflict", 0), undecided=V.get("undecided", 0),
+                    geo_star3d=V.get("geometry_only_STAR3D", 0), geo_rfam=V.get("geometry_only_Rfam", 0), bp_star3d=V.get("base_pairs_only_STAR3D", 0), bp_rfam=V.get("base_pairs_only_Rfam", 0),
+                    any_star3d=cnt("both_STAR3D", "geometry_only_STAR3D", "base_pairs_only_STAR3D"), any_rfam=cnt("both_Rfam", "geometry_only_Rfam", "base_pairs_only_Rfam"),
+                    concord_n=rec["concordance"]["both_decided"], concord_agree=rec["concordance"]["agree"],
+                    concord_pct=round(100 * rec["concordance"]["agree"] / max(1, rec["concordance"]["both_decided"]), 1),
+                    concord_star3dframe_pct=round(100 * ev["concordance"]["agree"] / max(1, ev["concordance"]["both_decided"]), 1),
+                    ann_n=ev["base_pair_annotators"]["both_decided"], ann_agree=ev["base_pair_annotators"]["agree"],
+                    share={f: {t: sh(f"{t}|{f}|1.0") for t in ("c1", "base", "backbone")} for f in ("star3d", "consensus", "local", "unbiased")})
+    fx["eval"] = evfacts(("outputs_realign", "r4"))
+    fx["eval_s2"] = evfacts(("outputs_realign", "min_stack_2", "r4"))
     # supplementary analysis for the professor: STAR3D minimum stack size 2 (main results use STAR3D defaults)
     s2 = json.load(open(P("outputs_realign", "min_stack_2", "r4", "metrics.json")))
     fam2 = {r["family"]: r for r in rd(P("outputs_realign", "min_stack_2", "r4", "family_metrics.tsv"))}
