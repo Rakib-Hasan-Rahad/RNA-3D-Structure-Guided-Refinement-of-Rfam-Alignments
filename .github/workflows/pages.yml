@@ -13,9 +13,9 @@ concurrency:
   group: pages
   cancel-in-progress: false
 env:
-  TAG: v2.0.0
+  TAG: v2.0.1
   ASSET: results_browser.tar.gz
-  SHA256: c4858199ea350cd5ae581fb0a3b6a10d86ae9284e112f66b055063dd42ce3fc0
+  SHA256: 70df2828ae714a74ff04c8fe1de88cb922d50b7912da81b329295f23f1d646d8
 jobs:
   deploy:
     runs-on: ubuntu-latest

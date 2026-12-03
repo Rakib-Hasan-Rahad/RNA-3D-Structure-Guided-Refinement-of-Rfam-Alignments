@@ -245,6 +245,12 @@ matching; "these two cases are the ones you want to analyze"; one denominator th
 - Verdicts (default): both criteria STAR3D 1,030, both Rfam 434, conflict 942, proximity only STAR3D 6,517 / Rfam 3,384,
   base pairs only STAR3D 217 / Rfam 1,752, undecided 3,303. Criteria agree for 60.8% where both decide (38.2% in
   STAR3D's own superposition). No unbiased superposition for 3,915 residues (pairs with < 3 shared correspondences, SAM-I).
+- Revised 3 Dec 2026 (DECISIONS_v2.md): verdicts only for the 9,417 residues with two different partners; closer partner,
+  no margin; same superposition (local +-10 / >= 5, else global). Proximity: STAR3D 5,119, Rfam 3,374, 923 not testable,
+  1 tie (60.3% STAR3D; 61.0 / 61.8 / 62.9% with 0.5 / 1.0 / 2.0 A margins). Base pairs (FR3D): STAR3D 1,165, Rfam 1,163.
+  Verdicts: both STAR3D 827, both Rfam 419, conflict 708, proximity only 3,840 / 2,699, base pairs only 82 / 292,
+  undecided 550; agreement 63.8% (1,246 of 1,954). One-method residues (6,809 Rfam only, 1,353 STAR3D only) are
+  described: median single-partner distance 8.0 A and 3.6 A. The verdict lines above are the earlier definition.
 - Methodology site: task 8.5 with rules, worked example (9J1M B A83-A86), tables and figure 10; results browser:
   structural-evidence section and per-residue verdicts; glossary and term definitions; the shared-residue breakdown of
   differing correspondences is shown only in the methodology site.

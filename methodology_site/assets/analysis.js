@@ -257,12 +257,78 @@ function renderPair(d, idx) {
   if (first != null) $("#anl-strip").scrollLeft = Math.max(0, 34 + first * 14 - 200);
 }
 
+/* ---------------- page 3: plain-language explanation of the evaluation ---------------- */
+const EVAL = "repo:outputs_realign/r4/evaluation.json";
+const n0 = v => (v || 0).toLocaleString("en-US");
+function proxSvg() {
+  // A9 with its two proposed partners in RNA B (illustrative distances, as in Fig. 1C of the paper)
+  const c = (x, y, t, stroke, fill) => `<circle cx="${x}" cy="${y}" r="17" fill="${fill}" stroke="${stroke}" stroke-width="2.5"/><text x="${x}" y="${y + 5}" text-anchor="middle" font-size="14" font-weight="700" fill="#111">${t}</text>`;
+  return `<svg viewBox="0 0 400 170" width="400" style="max-width:100%;height:auto" role="img" aria-label="Residue A9 and its two proposed partners">
+    <line x1="230" y1="40" x2="180" y2="130" stroke="${RF}" stroke-width="3"/><line x1="230" y1="40" x2="310" y2="130" stroke="${ST}" stroke-width="3"/>
+    <text x="196" y="90" text-anchor="end" font-size="13" fill="currentColor">Rfam: 6.5 Å</text>
+    <text x="280" y="90" font-size="13" fill="currentColor">STAR3D: 0.7 Å</text>
+    ${c(230, 40, "A9", "#00756e", "#d4ece9")}${c(180, 130, "B9", RF, "#f7e8c6")}${c(310, 130, "B10", ST, "#f7e8c6")}
+    <text x="8" y="44" font-size="12" fill="currentColor">RNA A</text><text x="8" y="134" font-size="12" fill="currentColor">RNA B</text></svg>`;
+}
+function verdictTable(v) {
+  const row = (label, s, r, note) => `<tr><td>${label}</td><td style="color:${ST};font-weight:600">${s}</td><td style="color:${RF};font-weight:600">${r}</td><td class="note">${note}</td></tr>`;
+  return `<table><tr><th>Outcome for a residue</th><th>Supports STAR3D</th><th>Supports Rfam</th><th>Meaning</th></tr>
+    ${row("Both criteria agree", n0(v.both_STAR3D), n0(v.both_Rfam), "strongest evidence")}
+    ${row("Only spatial proximity decides", n0(v.geometry_only_STAR3D), n0(v.geometry_only_Rfam), "the residue has no deciding base pair")}
+    ${row("Only base pairs decide", n0(v.base_pairs_only_STAR3D), n0(v.base_pairs_only_Rfam), "the distances could not be measured")}
+    <tr><td>The two criteria disagree</td><td colspan="2" style="font-weight:600">${n0(v.conflict)}</td><td class="note">no verdict</td></tr>
+    <tr><td>Neither criterion decides</td><td colspan="2" style="font-weight:600">${n0(v.undecided)}</td><td class="note">no verdict</td></tr></table>`;
+}
+async function pageEval(el) {
+  el.innerHTML = `<div class="crumb"><a href="#/">Overview</a> / Analysis</div><h1>How the evaluation works</h1>
+  <div class="purpose"><h5>Purpose</h5><p>Where the Rfam and STAR3D alignments differ, which one do the 3D structures support? This page explains, in plain terms, the two checks we apply where the alignments give a residue two different partners, and how their answers are combined. Every count on this page is read from the analysis output.</p></div>
+  <div id="ev-out"><p class="muted">Loading…</p></div>`;
+  let E;
+  try { E = await fetch(RA.rawUrl(EVAL)).then(r => r.json()); }
+  catch (e) { $("#ev-out").innerHTML = `<div class="err">evaluation.json not found. Run scripts/realign/r4c_evaluation.py.</div>`; return; }
+  const o = E.by_outcome, R = E.recommended, g = R.geometry, b = R.base_pairs, v = R.verdict, om = E.one_method_described;
+  const mg = m => E.geometry_sensitivity["c1|unbiased|" + m].star3d_share_of_decided;
+  const both = v.both_STAR3D + v.both_Rfam, dec = both + v.conflict;
+  $("#ev-out").innerHTML = `
+  <div class="card"><h4>1 · Which residues are evaluated</h4>
+    <p>The two alignments treat <b>${n0(E.residues)}</b> residues (in RNA A or RNA B, across all aligned pairs) differently. There are three situations:</p>
+    <ul><li><b>Different partners</b> (${n0(o.different)}): both alignments pair the residue with a residue of the other RNA, but not the same one. <b>These residues are judged</b>: there are two real partners to compare.</li>
+    <li><b>Aligned by Rfam only</b> (${n0(o.rfam_only)}): Rfam gives the residue a partner; STAR3D leaves it unaligned.</li>
+    <li><b>Aligned by STAR3D only</b> (${n0(o.star3d_only)}): STAR3D gives the residue a partner; Rfam leaves it unaligned.</li></ul>
+    <p>A residue aligned by one method only has no second partner to compare with, so it is <b>described, not judged</b>: its single partner lies at a median distance of ${om.rfam_only.partner_distance_quartiles_A[1]} Å (Rfam only) and ${om.star3d_only.partner_distance_quartiles_A[1]} Å (STAR3D only). Residues on which both alignments agree are not evaluated: there is nothing to decide.</p></div>
+  <div class="card"><h4>2 · Check one: spatial proximity</h4>
+    <div class="grid2"><div>
+    <p><b>Idea.</b> If two residues truly correspond, they sit in the same place once the two 3D structures are laid on top of each other.</p>
+    <p><b>How.</b> We place RNA B onto RNA A using only the correspondences that <i>both</i> alignments agree on, so the overlay favours neither method (STAR3D's own overlay is not used, because it is built from STAR3D's answer). The overlay is fitted on the agreed correspondences near the residue (within 10 residues on either side, if at least five exist), otherwise on all agreed correspondences of the pair. We then measure the distance between C1′ atoms (one atom per nucleotide, where the base joins the sugar) from the residue to each proposed partner.</p>
+    <p><b>Answer.</b> The closer partner wins. No margin is used, so no threshold has to be chosen.</p></div>
+    <div>${proxSvg()}<p class="note">Example (illustrative): A9's STAR3D partner lies 0.7 Å away and its Rfam partner 6.5 Å away, so this check supports STAR3D.</p></div></div>
+    <p><b>Does the missing margin matter?</b> Very little. Requiring the winner to be closer by 0.5, 1.0 or 2.0 Å changes STAR3D's share of the decided residues from ${mg("0.0")}% to ${mg("0.5")}%, ${mg("1.0")}% and ${mg("2.0")}%.</p>
+    <p><b>Result</b> (${n0(R.residues)} residues with different partners). Supports STAR3D for <b>${n0(g.STAR3D)}</b> residues and Rfam for <b>${n0(g.Rfam)}</b>${g.tie ? `; ${n0(g.tie)} exact tie` : ""}; not testable for ${n0(g.no_coordinates)} (pairs with fewer than three agreed correspondences, too few to lay the structures on top of each other, and a few residues without a C1′ atom).</p></div>
+  <div class="card"><h4>3 · Check two: base-pair conservation</h4>
+    <p><b>Idea.</b> Homologous RNAs keep the same base pairs. A good alignment should map a base pair of one RNA onto a base pair of the same kind in the other.</p>
+    <p><b>How.</b> For each base pair of the residue (annotated with FR3D, and checked with MC-Annotate), we follow both alignments to the other RNA and ask whether the two matched residues there form a base pair of the same Leontis–Westhof type (same edges and orientation, for example cWW or tHS). If they do, that alignment <i>keeps</i> the base pair.</p>
+    <table><tr><th>Base pair in RNA A</th><th>Rfam maps it to</th><th>STAR3D maps it to</th><th>Kept by</th></tr>
+      <tr><td>A3–A8, cWW (canonical)</td><td>B3–B8: a cWW pair ✓</td><td>B3–B9: no pair ✗</td><td style="color:${RF};font-weight:600">Rfam</td></tr>
+      <tr><td>A2–A9, tHS (noncanonical)</td><td>B2–B9: no pair ✗</td><td>B2–B10: a tHS pair ✓</td><td style="color:${ST};font-weight:600">STAR3D</td></tr></table>
+    <p class="note">Example from Fig. 1D of the paper. Canonical = cWW A–U, G–C and G–U; every other base pair is noncanonical.</p>
+    <p><b>Answer.</b> The alignment that keeps more of the residue's base pairs wins (FR3D). A tie, or a residue with no base pair, is undecided.</p>
+    <p><b>Result</b> (residues with different partners). Supports Rfam for <b>${n0(b.Rfam)}</b> residues and STAR3D for <b>${n0(b.STAR3D)}</b>; ${n0(b.tie)} ties, ${n0(b.kept_by_neither)} residues whose base pairs neither alignment keeps, and ${n0(b.no_base_pair)} residues without a base pair.</p></div>
+  <div class="card"><h4>4 · Combining the two checks</h4>
+    <p>Each residue with two different partners gets the answers of both checks, which are then put side by side:</p>${verdictTable(v)}
+    <p>Where both checks decide, they agree for <b>${pct(both, dec)}</b> of the residues (${n0(both)} of ${n0(dec)}).</p>
+    <p class="note">These verdicts say which alignment the 3D structures support at a residue. They point to places worth a closer look; they are not proof that an alignment is wrong.</p></div>
+  <div class="card"><h4>Where to look further</h4>
+    <p>The precise procedure and all intermediate values are in step 8 (tasks on the evaluation) and in these files: <button class="linkbtn" data-open="${EVAL}">evaluation.json</button> (summary), <button class="linkbtn" data-open="repo:outputs_realign/r4/evaluation_residues.tsv.gz">evaluation_residues.tsv.gz</button> (one row per residue), script <code>scripts/realign/r4c_evaluation.py</code>. The <a href="#/analysis/pair">pair calculator</a> shows the distances for any aligned pair.</p></div>`;
+}
+
 window.ANALYSIS = {
-  pages: [{ id: "example", num: "8.A", title: "Worked example: counting disagreements" }, { id: "pair", num: "8.B", title: "Pair calculator" }],
+  pages: [{ id: "example", num: "8.A", title: "Worked example: counting disagreements" }, { id: "pair", num: "8.B", title: "Pair calculator" },
+          { id: "evaluation", num: "8.C", title: "How the evaluation works" }],
   render(name, rest, helpers) {
     RA = helpers;
     const el = document.querySelector("#main");
-    if (name === "pair") pagePair(el, rest[0] ? decodeURIComponent(rest[0]) : null);
+    if (name === "evaluation") pageEval(el);
+    else if (name === "pair") pagePair(el, rest[0] ? decodeURIComponent(rest[0]) : null);
     else { const k = +rest[0], names = Object.keys(TOY.presets); if (k >= 1 && k <= names.length) toyLoad(names[k - 1]); pageExample(el); }
   }
 };

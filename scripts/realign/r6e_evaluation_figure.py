@@ -3,7 +3,8 @@
       and conservation of the C83-G88 base pair;
   (c) proximity verdict for residues with different partners: share won by STAR3D by superposition and residue
       representative (bias of STAR3D's own superposition);
-  (d) verdicts of every discrepancy (recommended definition), by kind of discrepancy;
+  (d) verdicts of the residues with two different partners (recommended definition: closer partner, no margin);
+      residues aligned by one method only are described, not judged;
   (e) agreement of the two criteria where both decide.
 Output: outputs_realign/r6/figures/fig10_evaluation.(png|pdf) (default) and outputs_realign/min_stack_2/figures/ (stack 2)
 """
@@ -51,7 +52,7 @@ def panel_a1(ax, rows):
     ax.text(a[0], a[1] + 0.55, "A84", ha="center", fontsize=7.5, color="#0b7a74", fontweight="bold")
     ax.text(c[0] + 0.35, c[1] + 0.35, f"B{r['star3d_partner']}: STAR3D partner, {dS:.1f} Å", fontsize=7.2, color=ST)
     ax.text(b[0] + 0.3, b[1] - 0.15, f"B{r['rfam_partner']}: Rfam partner, {dR:.1f} Å", fontsize=7.2, color=RF, va="top")
-    ax.text(0.1, -1.0, "C1′–C1′ distance after superposition on the correspondences both\nmethods share; the partner closer by > 1 Å is supported (here STAR3D).",
+    ax.text(0.1, -1.0, "C1′–C1′ distance after superposition on the correspondences both\nmethods share; the closer partner is supported (here STAR3D).",
             fontsize=6.8, color=MUTED)
 
 
@@ -83,7 +84,7 @@ def panel_b(ax, ev):
     reps = [("c1", "C1′", "#4d4d4d"), ("base", "base centroid", "#8c8c8c"), ("backbone", "backbone centroid (STAR3D's fit atoms)", "#c7c7c7")]
     w = 0.26
     for k, (t, lab, col) in enumerate(reps):
-        vals = [ev["geometry_sensitivity"][f"{t}|{f}|1.0"]["star3d_share_of_decided"] for f, _ in frames]
+        vals = [ev["geometry_sensitivity"][f"{t}|{f}|0.0"]["star3d_share_of_decided"] for f, _ in frames]
         xs = [i + (k - 1) * w for i in range(len(frames))]
         ax.bar(xs, vals, w * 0.92, color=col, label=lab)
         for x, v in zip(xs, vals):
@@ -104,13 +105,12 @@ CATS = [("both_Rfam", "both criteria: Rfam", RF3[0]), ("geometry_only_Rfam", "pr
 
 
 def panel_c(ax, ev):
-    ax.set_title("d  Verdict for every discrepancy", loc="left")
+    ax.set_title("d  Verdict (residues with two different partners)", loc="left")
     rec = ev["recommended"]["verdict_by_outcome"]
-    groups = [("different", "different partners"), ("rfam_only", "Rfam only"), ("star3d_only", "STAR3D only")]
-    allc = collections.Counter()
-    for g, _ in groups:
-        allc.update(rec[g])
-    rowsd = [(lab, rec[g]) for g, lab in groups] + [("all", allc)]
+    rowsd = [("different\npartners", rec["different"])]
+    om = ev["one_method_described"]
+    ax.text(0.0, 0.2, f"Not judged (no alternative partner):\n{om['rfam_only']['residues']:,} residues aligned by Rfam only,\n"
+            f"{om['star3d_only']['residues']:,} by STAR3D only", fontsize=6.6, color=MUTED, va="center", transform=ax.transAxes)
     for i, (lab, c) in enumerate(rowsd):
         tot = sum(c.values())
         left = 0
@@ -120,10 +120,10 @@ def panel_c(ax, ev):
             if v >= 7:
                 ax.text(left + v / 2, i, f"{v:.0f}", ha="center", va="center", fontsize=6.3, color="white" if col in (RF3[0], RF3[1], ST3[0], ST3[1], "#7f7f7f") else INK)
             left += v
-        ax.text(101, i, f"n = {tot:,}", va="center", fontsize=6.6, color=MUTED)
+        ax.text(100, i + 0.42, f"n = {tot:,}", ha="right", va="top", fontsize=6.6, color=MUTED)
     ax.set_yticks(range(len(rowsd)))
     ax.set_yticklabels([l for l, _ in rowsd], fontsize=7.2)
-    ax.invert_yaxis()
+    ax.set_ylim(1.9, -0.6)                       # one bar at the top; the note below it
     ax.set_xlim(0, 100)
     ax.set_xlabel("% of residues")
     hs = [plt.Rectangle((0, 0), 1, 1, color=col) for _, _, col in CATS]
@@ -134,7 +134,9 @@ def panel_d(ax, rows):
     ax.set_title("e  Agreement of the two criteria", loc="left")
     M = collections.Counter()
     for r in rows:
-        g, b = EV.geo_verdict(r, "c1", "unbiased", 1.0), EV.bp_verdict(r)
+        if r["outcome"] != "different":
+            continue
+        g, b = EV.rec_geo(r), EV.bp_verdict(r)
         if g in ("Rfam", "STAR3D") and b in ("Rfam", "STAR3D"):
             M[(g, b)] += 1
     labs = ["STAR3D", "Rfam"]
