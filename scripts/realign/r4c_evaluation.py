@@ -268,15 +268,36 @@ def summarise(rows):
     s["one_method_only"] = {o: {fr: dict(C(geo_verdict(r, "c1", fr) for r in rows if r["outcome"] == o)) for fr in ("star3d", "consensus", "local", "unbiased")}
                             for o in ("rfam_only", "star3d_only")}
     s["unbiased_frame_used"] = dict(C(r["unbiased_frame"] for r in rows))
-    rec = [dict(r, g=geo_verdict(r, "c1", "unbiased", 1.0), b=bp_verdict(r)) for r in rows]
-    s["recommended"] = dict(definition="geometry: C1' in a superposition fitted only on correspondences both methods share (local, within +-10 residues, where >= 5 exist; otherwise global), closer partner by more than 1.0 A (one-method residues: partner within 4.0 A); base pairs: FR3D, same Leontis-Westhof class",
+    # recommended definition (decision of 3 Dec 2026): verdicts only for residues with two different partners, where
+    # both criteria compare two real partners; closer partner without a margin (no chosen threshold); residues aligned
+    # by one method only have no alternative partner and are described separately (one_method_described), not judged
+    rec = [dict(r, g=rec_geo(r), b=bp_verdict(r)) for r in dif]
+    s["recommended"] = dict(definition="residues with two different partners only; geometry: C1' in a superposition fitted only on correspondences both methods share (local, within +-10 residues, where >= 5 exist; otherwise global), closer partner, no margin; base pairs: FR3D, same Leontis-Westhof class, alignment keeping more of the residue's base pairs; residues aligned by one method only are described, not judged",
+                            residues=len(rec),
                             geometry=dict(C(r["g"] for r in rec)), base_pairs=dict(C(r["b"] for r in rec)),
                             verdict=dict(C(combine(r["g"], r["b"]) for r in rec)),
-                            verdict_by_outcome={o: dict(C(combine(r["g"], r["b"]) for r in rec if r["outcome"] == o)) for o in ("different", "rfam_only", "star3d_only")},
+                            verdict_by_outcome={"different": dict(C(combine(r["g"], r["b"]) for r in rec))},
                             verdict_by_family={f: dict(C(combine(r["g"], r["b"]) for r in rec if r["family"] == f)) for f in sorted({r["family"] for r in rec})})
     both = [(r["g"], r["b"]) for r in rec if r["g"] in ("Rfam", "STAR3D") and r["b"] in ("Rfam", "STAR3D")]
     s["recommended"]["concordance"] = dict(both_decided=len(both), agree=sum(a == b for a, b in both))
+    s["one_method_described"] = {o: describe_one_method([r for r in rows if r["outcome"] == o], o) for o in ("rfam_only", "star3d_only")}
     return s
+
+
+def rec_geo(r):
+    """Recommended proximity verdict of a residue with two different partners (shared-correspondence frame, no margin)."""
+    return closer(r["d_rfam_c1_unbiased"], r["d_star3d_c1_unbiased"], 0.0)
+
+
+def describe_one_method(rs, outcome):
+    """Residues aligned by one method only: distance of the single partner (shared-correspondence frame) and the
+    residue's base pairs kept by the aligning method (FR3D). Descriptive only; no verdict."""
+    meth = "rfam" if outcome == "rfam_only" else "star3d"
+    d = sorted(r[f"d_{meth}_c1_unbiased"] for r in rs if r[f"d_{meth}_c1_unbiased"] is not None)
+    q = lambda p: round(d[min(len(d) - 1, int(p * len(d)))], 2) if d else None  # noqa: E731
+    return dict(residues=len(rs), partner_distance_measured=len(d), partner_distance_quartiles_A=[q(0.25), q(0.5), q(0.75)],
+                with_base_pairs=sum(1 for r in rs if r["bp_n_fr3d"] > 0),
+                keeping_at_least_one_base_pair=sum(1 for r in rs if r[f"bp_{meth}_fr3d"] > 0))
 
 
 if __name__ == "__main__":

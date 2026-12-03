@@ -85,6 +85,8 @@ rules and checks: methodology site, Step 8.
 .venv/bin/python scripts/realign/r4_analysis.py && .venv/bin/python scripts/realign/r4b_metrics.py   # Step 8
 .venv/bin/python outputs_realign/min_stack_2/recompute.py   # supplement: minimum stack size 2
 .venv/bin/python scripts/realign/r6_figures.py && .venv/bin/python scripts/realign/r6d_methods_figure_a4.py
+.venv/bin/python scripts/realign/r4c_evaluation.py && .venv/bin/python scripts/realign/r4d_evaluation_check.py   # evaluation and its independent check
+.venv/bin/python scripts/realign/r6e_evaluation_figure.py && .venv/bin/python scripts/realign/r6f_method_schematics.py   # figures 10-13
 .venv/bin/python scripts/realign/r9_disagreement_change.py  # comparison with version 1
 .venv/bin/python scripts/realign/r7_results_site.py && .venv/bin/python methodology_site/build_site.py
 .venv/bin/python scripts/realign/r10_results_browser.py     # results browser (outputs_realign/results_browser)

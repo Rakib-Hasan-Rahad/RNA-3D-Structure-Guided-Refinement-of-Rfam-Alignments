@@ -86,8 +86,9 @@ STEPS = [
      "Correspondences: Rfam, residues in the same seed column; STAR3D, its residue mapping. Consistent = made by both; "
      "differing = made by one only (Rfam only or STAR3D only). <b>Disagreement = differing / (consistent + differing)</b>. Every discrepancy "
      "is then evaluated by two complementary criteria: spatial proximity of the aligned nucleotides (C1′ distance to each "
-     "proposed partner in a superposition fitted on the correspondences both methods share; closer by more than 1.0 Å) and "
-     "conservation of their base pairs (FR3D; same Leontis–Westhof class), combined into one verdict per residue."),
+     "proposed partner in a superposition fitted on the correspondences both methods share; the closer partner is supported) and "
+     "conservation of their base pairs (FR3D; same Leontis–Westhof class), combined into one verdict per residue with two different "
+     "partners; residues aligned by one method only have no alternative partner and are described, not judged."),
 ]
 LIMITATIONS = [
     "Neither alignment is ground truth: a difference is a candidate for investigation, not an error of either method.",
@@ -239,9 +240,13 @@ def main():
                     r[k] = float(v) if v not in ("", "None") else None
                 elif k.startswith("bp_") or k == "local_fit_n":
                     r[k] = int(v)
-            g, b = EV.geo_verdict(r, "c1", "unbiased", 1.0), EV.bp_verdict(r)
+            if r["outcome"] == "different":           # verdicts only for residues with two different partners (r4c recommended)
+                g, b = EV.rec_geo(r), EV.bp_verdict(r)
+                c = EV.combine(g, b)
+            else:                                     # aligned by one method only: described, not judged
+                g, b, c = "one_method", "one_method", "not_judged"
             evr[(r["pair_id"], r["side"])][r["residue"]] = [r["unbiased_frame"], r["d_rfam_c1_unbiased"], r["d_star3d_c1_unbiased"], g, b,
-                                                           EV.combine(g, b), r["bp_n_fr3d"], r["bp_rfam_fr3d"], r["bp_star3d_fr3d"]]
+                                                           c, r["bp_n_fr3d"], r["bp_rfam_fr3d"], r["bp_star3d_fr3d"]]
         ver = collections.Counter()
         problems, index = [], []
         for j in jobs:
@@ -406,10 +411,11 @@ def main():
                                          run_record=os.path.relpath(S["run"], ROOT), run_record_sha256=sha(S["run"])))
         json.dump(verification, open(os.path.join(D, "verification.json"), "w"), indent=1)
         ev = json.load(open(os.path.join(S["r4"], "evaluation.json")))
-        evaluation = dict(residues=ev["residues"], by_outcome=ev["by_outcome"], frames=ev["unbiased_frame_used"], verdict=ev["recommended"]["verdict"],
+        evaluation = dict(residues=ev["residues"], judged=ev["recommended"]["residues"], judged_untestable=ev["recommended"]["geometry"].get("no_coordinates", 0),
+                          one_method=ev["one_method_described"], by_outcome=ev["by_outcome"], frames=ev["unbiased_frame_used"], verdict=ev["recommended"]["verdict"],
                           verdict_by_outcome=ev["recommended"]["verdict_by_outcome"], concordance=ev["recommended"]["concordance"],
                           concordance_star3d_frame=ev["concordance"], annotators=ev["base_pair_annotators"],
-                          share={f: {t: ev["geometry_sensitivity"][f"{t}|{f}|1.0"]["star3d_share_of_decided"] for t in ("c1", "base", "backbone")} for f in ("star3d", "consensus", "local", "unbiased")})
+                          share={f: {t: ev["geometry_sensitivity"][f"{t}|{f}|0.0"]["star3d_share_of_decided"] for t in ("c1", "base", "backbone")} for f in ("star3d", "consensus", "local", "unbiased")})
         json.dump(dict(summary=summ, metrics=mt, funnel=funnel, basepairs=bps, families=famrows, sensitivity=sens, notes=notes, evaluation=evaluation,
                        figures=figs, verification=verification), open(os.path.join(D, "site.json"), "w"), indent=1)
         print(key, dict(ver))

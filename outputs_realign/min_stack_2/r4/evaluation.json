@@ -638,143 +638,139 @@
   "none": 833
  },
  "recommended": {
-  "definition": "geometry: C1' in a superposition fitted only on correspondences both methods share (local, within +-10 residues, where >= 5 exist; otherwise global), closer partner by more than 1.0 A (one-method residues: partner within 4.0 A); base pairs: FR3D, same Leontis-Westhof class",
+  "definition": "residues with two different partners only; geometry: C1' in a superposition fitted only on correspondences both methods share (local, within +-10 residues, where >= 5 exist; otherwise global), closer partner, no margin; base pairs: FR3D, same Leontis-Westhof class, alignment keeping more of the residue's base pairs; residues aligned by one method only are described, not judged",
+  "residues": 9529,
   "geometry": {
-   "STAR3D": 9648,
-   "Rfam": 4155,
-   "indistinguishable": 1445,
-   "no_coordinates": 835
+   "STAR3D": 5921,
+   "Rfam": 3433,
+   "no_coordinates": 175
   },
   "base_pairs": {
-   "kept_by_neither": 2842,
-   "STAR3D": 1723,
-   "no_base_pair": 8728,
+   "kept_by_neither": 1579,
+   "STAR3D": 1366,
+   "no_base_pair": 4278,
    "tie": 1661,
-   "Rfam": 1129
+   "Rfam": 645
   },
   "verdict": {
-   "geometry_only_STAR3D": 7861,
-   "conflict": 862,
-   "base_pairs_only_STAR3D": 162,
-   "geometry_only_Rfam": 3443,
-   "both_STAR3D": 1243,
-   "undecided": 1927,
-   "both_Rfam": 394,
-   "base_pairs_only_Rfam": 191
+   "geometry_only_STAR3D": 4539,
+   "both_STAR3D": 1049,
+   "geometry_only_Rfam": 2835,
+   "both_Rfam": 295,
+   "conflict": 636,
+   "undecided": 144,
+   "base_pairs_only_STAR3D": 14,
+   "base_pairs_only_Rfam": 17
   },
   "verdict_by_outcome": {
    "different": {
-    "geometry_only_STAR3D": 3942,
-    "base_pairs_only_STAR3D": 162,
-    "geometry_only_Rfam": 2244,
-    "both_STAR3D": 950,
-    "undecided": 1332,
-    "both_Rfam": 250,
-    "conflict": 523,
-    "base_pairs_only_Rfam": 126
-   },
-   "rfam_only": {
-    "geometry_only_STAR3D": 3455,
-    "geometry_only_Rfam": 662,
-    "conflict": 275,
-    "both_Rfam": 144,
-    "undecided": 588,
-    "base_pairs_only_Rfam": 65
-   },
-   "star3d_only": {
-    "conflict": 64,
-    "both_STAR3D": 293,
-    "geometry_only_STAR3D": 464,
-    "geometry_only_Rfam": 537,
-    "undecided": 7
+    "geometry_only_STAR3D": 4539,
+    "both_STAR3D": 1049,
+    "geometry_only_Rfam": 2835,
+    "both_Rfam": 295,
+    "conflict": 636,
+    "undecided": 144,
+    "base_pairs_only_STAR3D": 14,
+    "base_pairs_only_Rfam": 17
    }
   },
   "verdict_by_family": {
    "RF00001": {
-    "geometry_only_STAR3D": 1942,
-    "conflict": 208,
-    "base_pairs_only_STAR3D": 94,
-    "geometry_only_Rfam": 688,
-    "both_STAR3D": 851,
-    "undecided": 421,
-    "both_Rfam": 77,
-    "base_pairs_only_Rfam": 15
+    "geometry_only_STAR3D": 1438,
+    "both_STAR3D": 690,
+    "geometry_only_Rfam": 663,
+    "both_Rfam": 31,
+    "conflict": 170
    },
    "RF00002": {
-    "geometry_only_STAR3D": 315,
-    "geometry_only_Rfam": 116,
-    "undecided": 22,
-    "both_Rfam": 6,
+    "geometry_only_Rfam": 68,
+    "geometry_only_STAR3D": 163,
+    "both_Rfam": 5,
     "conflict": 7,
-    "base_pairs_only_Rfam": 1,
-    "both_STAR3D": 19,
-    "base_pairs_only_STAR3D": 1
+    "both_STAR3D": 18
    },
    "RF00005": {
-    "geometry_only_STAR3D": 4105,
-    "both_STAR3D": 281,
-    "undecided": 816,
-    "geometry_only_Rfam": 2393,
-    "conflict": 591,
-    "base_pairs_only_STAR3D": 51,
-    "both_Rfam": 251,
-    "base_pairs_only_Rfam": 71
+    "geometry_only_STAR3D": 2656,
+    "both_STAR3D": 275,
+    "geometry_only_Rfam": 1915,
+    "conflict": 409,
+    "both_Rfam": 214,
+    "undecided": 64,
+    "base_pairs_only_STAR3D": 4,
+    "base_pairs_only_Rfam": 4
    },
    "RF00023": {
-    "geometry_only_STAR3D": 1039,
-    "geometry_only_Rfam": 110,
-    "conflict": 11,
-    "undecided": 568,
+    "geometry_only_STAR3D": 68,
+    "geometry_only_Rfam": 91,
     "both_STAR3D": 5,
+    "conflict": 3,
     "both_Rfam": 4,
-    "base_pairs_only_Rfam": 64,
-    "base_pairs_only_STAR3D": 8
+    "undecided": 33,
+    "base_pairs_only_STAR3D": 8,
+    "base_pairs_only_Rfam": 3
    },
    "RF00029": {
     "conflict": 10,
-    "geometry_only_STAR3D": 29,
+    "geometry_only_STAR3D": 9,
     "both_STAR3D": 2,
-    "geometry_only_Rfam": 14,
-    "undecided": 3,
+    "geometry_only_Rfam": 5,
     "both_Rfam": 2
    },
    "RF00162": {
-    "both_STAR3D": 48,
-    "base_pairs_only_Rfam": 30,
-    "both_Rfam": 48,
-    "geometry_only_STAR3D": 227,
-    "geometry_only_Rfam": 61,
-    "undecided": 9,
-    "conflict": 10
+    "both_STAR3D": 24,
+    "conflict": 20,
+    "both_Rfam": 38,
+    "geometry_only_STAR3D": 60,
+    "geometry_only_Rfam": 33
    },
    "RF00169": {
-    "undecided": 56,
+    "undecided": 47,
     "base_pairs_only_STAR3D": 2,
     "base_pairs_only_Rfam": 10,
-    "geometry_only_Rfam": 22,
-    "conflict": 4,
-    "geometry_only_STAR3D": 1
+    "geometry_only_Rfam": 21,
+    "geometry_only_STAR3D": 1,
+    "conflict": 4
    },
    "RF00522": {
     "geometry_only_STAR3D": 13,
-    "geometry_only_Rfam": 8,
-    "undecided": 4,
-    "both_STAR3D": 9,
-    "base_pairs_only_STAR3D": 1
+    "geometry_only_Rfam": 6,
+    "both_STAR3D": 10
    },
    "RF01852": {
-    "geometry_only_STAR3D": 190,
-    "conflict": 21,
-    "undecided": 28,
-    "both_STAR3D": 28,
-    "geometry_only_Rfam": 31,
-    "base_pairs_only_STAR3D": 5,
-    "both_Rfam": 6
+    "geometry_only_STAR3D": 131,
+    "geometry_only_Rfam": 33,
+    "conflict": 13,
+    "both_STAR3D": 25,
+    "both_Rfam": 1
    }
   },
   "concordance": {
-   "both_decided": 2499,
-   "agree": 1637
+   "both_decided": 1980,
+   "agree": 1344
+  }
+ },
+ "one_method_described": {
+  "rfam_only": {
+   "residues": 5189,
+   "partner_distance_measured": 4536,
+   "partner_distance_quartiles_A": [
+    5.1,
+    9.39,
+    19.36
+   ],
+   "with_base_pairs": 1477,
+   "keeping_at_least_one_base_pair": 484
+  },
+  "star3d_only": {
+   "residues": 1365,
+   "partner_distance_measured": 1358,
+   "partner_distance_quartiles_A": [
+    1.7,
+    3.45,
+    6.0
+   ],
+   "with_base_pairs": 627,
+   "keeping_at_least_one_base_pair": 357
   }
  },
  "checks": {

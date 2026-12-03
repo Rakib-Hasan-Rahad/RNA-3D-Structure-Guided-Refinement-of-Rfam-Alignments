@@ -469,7 +469,7 @@
 ]
 },
 "repo:outputs_realign/r4/evaluation.json": {
-"bytes": 17061,
+"bytes": 16937,
 "dir": false
 },
 "repo:outputs_realign/r4/evaluation_residues.tsv.gz": {
@@ -611,15 +611,27 @@
 "repo:outputs_realign/r6/figures": {
 "bytes": 0,
 "dir": true,
-"entries": 22
+"entries": 34
 },
 "repo:outputs_realign/r6/figures/": {
 "bytes": 0,
 "dir": true,
-"entries": 22
+"entries": 34
 },
 "repo:outputs_realign/r6/figures/fig10_evaluation.png": {
-"bytes": 402145,
+"bytes": 394038,
+"dir": false
+},
+"repo:outputs_realign/r6/figures/fig11_method_comparison.png": {
+"bytes": 324270,
+"dir": false
+},
+"repo:outputs_realign/r6/figures/fig12_method_proximity.png": {
+"bytes": 316990,
+"dir": false
+},
+"repo:outputs_realign/r6/figures/fig13_method_basepairs.png": {
+"bytes": 438522,
 "dir": false
 },
 "repo:outputs_realign/r6/figures/fig_methods_a4.png": {
@@ -683,7 +695,7 @@
 "dir": false
 },
 "repo:scripts/realign/r4c_evaluation.py": {
-"bytes": 17739,
+"bytes": 19298,
 "dir": false
 },
 "repo:scripts/realign/r4d_evaluation_check.py": {
@@ -699,7 +711,7 @@
 "dir": false
 },
 "repo:scripts/realign/r6e_evaluation_figure.py": {
-"bytes": 10044,
+"bytes": 10349,
 "dir": false
 },
 "repo:scripts/step1_inventory.py": {
